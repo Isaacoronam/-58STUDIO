@@ -1,0 +1,16 @@
+{
+  "created_at": "2026-12-14",
+  "skill_id": "58studio-business-suite",
+  "environments": [
+    "OpenCode"
+  ],
+  "skill_path": ".opencode/skills/58studio-business-suite/SKILL.md",
+  "subagent": "unidad-02-diseno",
+  "subagent_path": ".opencode/agents/unidad-02-diseno.md",
+  "source_pdf": "shared/58studio-growth/assets/source-documents/Presentacion_Corporativa_58Studio.pdf",
+  "brand_assets": [
+    "shared/58studio-growth/assets/brand/logotipo-58studio-original.png",
+    "shared/58studio-growth/assets/brand/isotipo-58-original.png"
+  ],
+  "note": "Configuración local del proyecto para OpenCode. El subagente de diseño puede copiarse al directorio global de agentes como se documenta en README.md."
+}
