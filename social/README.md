@@ -5,48 +5,80 @@ Cuentas oficiales creadas por el usuario el 14-12-2026 con el correo `more58stud
 - Instagram: `https://www.instagram.com/more58studio/`
 - TikTok: `https://www.tiktok.com/@more58studio`
 
-El usuario conserva el control de accesos, MFA y publicación. Este kit no guarda contraseñas, códigos OTP ni cookies de sesión. Nada se publica ni se programa automáticamente: cada pieza requiere revisión y aprobación humana.
+El usuario conserva el control de accesos, MFA, borradores y publicación. Este kit no guarda contraseñas, códigos OTP ni cookies de sesión. Nada se publica ni se programa automáticamente: cada pieza requiere revisión humana y subida manual.
 
 ## Contenido del kit
 
-- `setup-cuentas.md`: checklist paso a paso para completar ambos perfiles (avatar, nombre, bio, categoría, contacto, MFA y highlights), con las bios finales de 104/150 y 71/80 caracteres.
-- `content-plan-30d.md`: pilares, cadencia sostenible, calendario, tabla de métricas y registro de aprobaciones.
-- `videos/01-ross-pastry.md`: guion completo del primer video (demostración real de Ross Pastry).
-- `videos/02-comardica.md`: guion del segundo video (demostración real de COMARDICA).
-- `videos/03-tres-senales-web.md`: guion del tercer video (pieza educativa).
-- `assets/avatar-58studio-cream-1080.png`: avatar principal 1080×1080, derivado del isotipo original sin redibujarlo, sobre crema.
-- `assets/avatar-58studio-charcoal-1080.png`: variante sobre carbón para fondos oscuros.
-- `videos/scenes/`: escenas HTML/CSS reproducibles que generan los borradores (1080×1920, 30 fps). Usan fuentes y capturas del propio repositorio; no requieren servicios externos.
-- `audio/README.md`: pipeline Earshot + Real SFX + Openverse, licencias, comandos y QA.
-- `audio/CREDITS.md`: registro de audios de terceros y licencias.
-- `audio/QA-15-12-2026.md`: medición técnica, hallazgos de Earshot y checklist de revisión humana.
-- `exports/`: videos verticales 1080×1920, H.264/MP4, 30 fps:
-  - `01-ross-pastry.mp4` (31 s, con audio) + `01-ross-pastry-portada.jpg`.
-  - `02-comardica.mp4` (31,2 s, con audio) + `02-comardica-portada.jpg`.
-  - `03-tres-senales-web.mp4` (34 s, con audio) + `03-tres-senales-web-portada.jpg`.
-  - `*-borrador.mp4`: versión visual sin audio, conservada como respaldo de montaje.
+- `setup-cuentas.md`: checklist para completar ambos perfiles (avatar, nombre visible, bio, categoría, contacto, MFA y enlaces). Bios finales: Instagram 104/150 y TikTok 71/80.
+- `content-plan-30d.md`: pilares, cadencia diaria (lunes a domingo), primera semana 16–22 dic 2026, backlog y registro de aprobaciones.
+- `neuroventas-hooks.md`: guía de hooks de 3 segundos, disparadores psicológicos éticos, estructura de guion de 26 s, CTA y 10 plantillas rellenables.
+- `herramientas/generador-hooks.html`: herramienta local (sin servidor ni conexión) que convierte tus ideas en 10 hooks y guiones de 26 s. Ábrela desde la raíz con `python -m http.server 8099` o directamente en el navegador.
+- `drafts/semana-1.md`: hoja única para copiar/pegar captions de Instagram y TikTok, rutas de video/portada y checklist de borrador manual.
+- `videos/STYLE-GUIDE.md`: estilo visual «Chamibot cinético» basado en el video de referencia aportado y en el benchmark de referentes.
+- `videos/semana-1/`: guiones individuales de las 7 piezas del primer ciclo.
+- `videos/scenes/`: motor de escenas HTML/CSS/JS.
+  - `scene.html`: reproductor de una pieza (`scene.html?v=<slug>`).
+  - `videos-data.js`: textos, escenas, animaciones y captions de las 7 piezas.
+  - `player.js`: motor determinista (`window.renderFrame(t)` y `window.DURATION`).
+  - `video.css`: sistema visual, tipografía, tarjetas, Chamibot y subtítulos cinéticos.
+- `assets/avatar-58studio-cream-1080.png` y `assets/avatar-58studio-charcoal-1080.png`: avatares derivados del isotipo.
+- `assets/captures/`: capturas reales autorizadas de Ross Pastry y COMARDICA usadas en las piezas de demo.
+- `assets/screens/web-home-desktop.webp` y `web-home-mobile.webp`: capturas de la web local de +58Studio para la pieza «Construir en público».
+- `audio/README.md`: pipeline Earshot + Real SFX + Openverse, comandos, licencias y comandos de mezcla.
+- `audio/CREDITS.md`: créditos de los audios de terceros usados en la semana 1.
+- `audio/QA-15-12-2026.md`: medición técnica, hallazgos y checklist de revisión humana.
+- `audio/cues/`: listas de eventos de sonido por pieza (entrada para Real SFX).
+- `audio/library/`: manifiestos de los audios Openverse (los MP3 no se versionan por ser CC0 de terceros).
+- `exports/`: videos finales 1080×1920, H.264/yuv420p, 30 fps, AAC 48 kHz y portadas JPG.
 
-Los MP4 con audio están mezclados y medidos; falta la revisión auditiva y la aprobación humana antes de publicar. Los créditos están en `audio/CREDITS.md`.
+## Primera semana (16–22 dic 2026)
 
-## Cómo se regenera un borrador
+| Fecha | Pilar | Pieza | Video | Portada |
+|---|---|---|---|---|
+| 16-12 | Resolver | Vendes por Instagram y en Google no apareces | `exports/2026-12-16-vendes-por-instagram.mp4` | `exports/2026-12-16-vendes-por-instagram-portada.jpg` |
+| 17-12 | Construir en público | De PDF corporativo a web local | `exports/2026-12-17-de-pdf-a-web.mp4` | `exports/2026-12-17-de-pdf-a-web-portada.jpg` |
+| 18-12 | Desmitificar | ¿Tu negocio necesita IA? Quizá primero ordenar un formulario | `exports/2026-12-18-ia-o-formulario.mp4` | `exports/2026-12-18-ia-o-formulario-portada.jpg` |
+| 19-12 | Demo | Ross Pastry: pedir sin mil mensajes | `exports/2026-12-19-ross-pastry-demo.mp4` | `exports/2026-12-19-ross-pastry-demo-portada.jpg` |
+| 20-12 | Mito / error + CTA | Una web bonita que no explica qué vendes es solo un adorno | `exports/2026-12-20-web-bonita.mp4` | `exports/2026-12-20-web-bonita-portada.jpg` |
+| 21-12 | Demostrar | COMARDICA: dos caminos claros en una web | `exports/2026-12-21-comardica-demo.mp4` | `exports/2026-12-21-comardica-demo-portada.jpg` |
+| 22-12 | Educar | ¿Qué es una API y cómo sirve a tu negocio? | `exports/2026-12-22-que-es-una-api.mp4` | `exports/2026-12-22-que-es-una-api-portada.jpg` |
 
-1. Servir la raíz del repositorio por HTTP.
-2. Capturar la escena con Playwright cuadro a cuadro usando `window.renderFrame(t)` y `window.DURATION`.
-3. Codificar la secuencia con FFmpeg/libx264 en 1080×1920, 30 fps, yuv420p.
-4. Diseñar el audio con los cues de las escenas: Real SFX coloca sonidos reales; Earshot fabrica o mide lo que falte; Openverse aporta audios CC0/PD/CC BY.
-5. Muxear el audio, medir loudness (referencia ~−14 LUFS si hay música/voz; pico ≤ −1 dBTP) y revisar sincronía, clics y niveles. En piezas solo SFX se prioriza la dinámica y no se fuerza −14 LUFS.
-6. Documentar créditos y estado en `audio/CREDITS.md` y `content-plan-30d.md`.
+Las 7 piezas están renderizadas como borradores manuales. Su estado, mediciones y créditos se documentan en `audio/QA-15-12-2026.md` y `audio/CREDITS.md`. **No se publicaron.**
 
-El guion con voz en off queda en `videos/` por si el fundador decide grabar su voz y sumarla en edición.
+## Cómo se regenera una pieza
+
+Requisitos locales: Python para servir el repositorio, Edge, `playwright-core` (instalado en el entorno de trabajo), FFmpeg 9.1 y Real SFX con Python 3.12.
+
+```powershell
+# 1. Servir la raíz del repositorio en 8099 (dejar corriendo)
+python -m http.server 8099 --bind 127.0.0.1
+
+# 2. Renderizar cuadros, video silencioso y portada
+$env:NODE_PATH = "C:\Users\nexxus\MisProyectos\FalconSYNC\projects\frontend\node_modules"
+$env:FFMPEG = "C:\Users\nexxus\AppData\Local\Microsoft\WinGet\Packages\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\ffmpeg-9.1-full_build\bin\ffmpeg.exe"
+node social/tools/render_videos.js
+
+# 3. Generar cues de audio
+node social/tools/build_audio_cues.js
+
+# 4. Mezclar audio con Real SFX y exportar a social/exports/
+& "C:\Users\nexxus\.local\bin\python3.12.exe" social/tools/build_audio.py
+
+# 5. Regenerar guiones, hoja de borradores, créditos y QA
+node social/tools/build_drafts.js
+python social/tools/build_credits_qa.py
+```
+
+Para regenerar solo una pieza, añade su slug al final de `render_videos.js` o `build_audio.py`. El render completo tarda varios minutos.
 
 ## Reglas editoriales
 
 - Tema cerrado: sistemas y tecnología aplicados a negocios (desarrollo web, software, automatización, UX, rendimiento, seguridad básica, mantenimiento y educación digital). Nada de lifestyle genérico ni promesas de ingresos.
-- Veracidad: no inventar clientes, métricas, testimonios, precios, plazos, resultados ni certificaciones. COMARDICA y Ross Pastry son proyectos web entregados; FalconSync es académico colaborativo.
+- Veracidad: no inventar clientes, métricas, testimonios, precios, plazos, resultados ni certificaciones. COMARDICA y Ross Pastry son proyectos web entregados; FalconSync es académico colaborativo y no se usa en la semana 1.
 - Marcas: +58Studio es la empresa, +58CODE la división activa y +58VISUAL una línea futura marcada “Próximamente”.
-- Referentes: usar patrones de los canales verificados en `shared/58studio-growth/references/creator-benchmark.md` (revisión 14-12-2026). No copiar guiones, edición, branding, voz, prompts, precios, métricas ni funnels.
-- Derechos: usar capturas propias autorizadas, recursos propios o material con licencia. No usar música de YouTube ni audio sin licencia dentro del video; el usuario puede añadir audio de la biblioteca oficial de la plataforma al publicar.
-- Audio de terceros: solo CC0, dominio público o CC BY; nunca NC, ND o SA. Registrar título, autor, enlace y licencia.
-- Voz: recomendada la voz real del fundador con consentimiento propio. No clonar voces ajenas.
-- CTA único por pieza: principalmente “Hablemos de tu proyecto” → `more58studio@gmail.com`. No hay WhatsApp ni web publicada todavía; no inventar enlaces.
-- Publicación manual: el usuario sube el video, elige portada, añade caption, créditos si aplican y responde comentarios. Si añade audio en la app, verificar que sea de la biblioteca licenciada de la plataforma.
+- Chamibot es la mascota original aprobada el 15-12-2026; no sustituye al CEO ni promete resultados. Ver `brand-guidelines.md`.
+- Referentes: usar patrones de `creator-benchmark.md` y `creator-top-content.md`; no copiar guiones, edición, branding, voz, prompts, precios, métricas ni funnels.
+- Derechos: usar capturas propias autorizadas, recursos propios o material con licencia. No usar música de terceros dentro del video; la música opcional se añade al publicar desde la biblioteca oficial de la plataforma.
+- Audio de terceros: solo CC0, dominio público o CC BY; nunca NC, ND o SA. Registrar en `audio/CREDITS.md`.
+- CTA único por pieza: principalmente “Hablemos de tu proyecto” → `more58studio@gmail.com`. No hay WhatsApp empresarial ni web publicada todavía; no inventar enlaces.
+- Publicación manual: el usuario sube el video como borrador, elige portada, añade caption y publica tras aprobar. No conectar APIs ni pedir credenciales en esta etapa.

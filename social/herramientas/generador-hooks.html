@@ -1,0 +1,664 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Generador de hooks de 3 segundos — +58Studio</title>
+  <meta name="description" content="Generador local de hooks y guiones de 26 segundos para Reels y TikTok de +58Studio. 10 plantillas de neuroventas ética con espacios para completar.">
+  <meta name="theme-color" content="#171412">
+  <link rel="icon" href="../../web/assets/brand/favicon-32.png" type="image/png">
+  <style>
+    @font-face {
+      font-family: "Archivo";
+      src: url("../../web/assets/fonts/archivo-latin-normal.woff2") format("woff2");
+      font-weight: 100 900;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Fraunces";
+      src: url("../../web/assets/fonts/fraunces-latin-normal.woff2") format("woff2");
+      font-weight: 100 900;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Fraunces";
+      src: url("../../web/assets/fonts/fraunces-latin-italic.woff2") format("woff2");
+      font-weight: 100 900;
+      font-style: italic;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "IBM Plex Mono";
+      src: url("../../web/assets/fonts/ibm-plex-mono-latin-normal.woff2") format("woff2");
+      font-weight: 100 700;
+      font-style: normal;
+      font-display: swap;
+    }
+    :root {
+      --ink: #171412;
+      --ink-2: #221e1b;
+      --ink-3: #2e2824;
+      --cream: #F4EBDD;
+      --paper: #FAF5ED;
+      --cream-deep: #E8DCC8;
+      --orange: #F28C22;
+      --red: #A8202B;
+      --deep-red: #71131D;
+      --muted: #b8aa98;
+      --line: rgba(23, 20, 18, 0.16);
+      --line-dark: rgba(244, 235, 221, 0.16);
+      --sans: "Archivo", "Segoe UI", sans-serif;
+      --serif: "Fraunces", Georgia, serif;
+      --mono: "IBM Plex Mono", Consolas, monospace;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--ink);
+      color: var(--cream);
+      font-family: var(--sans);
+      font-size: 16px;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+    img { max-width: 100%; height: auto; }
+    button, input, textarea { font: inherit; }
+    button { cursor: pointer; }
+    :focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
+    .skip {
+      position: absolute; left: -9999px; top: 0; background: var(--orange); color: var(--ink);
+      padding: 12px 18px; z-index: 100; font-weight: 700;
+    }
+    .skip:focus { left: 12px; top: 12px; }
+    .wrap { width: min(1380px, calc(100% - 48px)); margin: 0 auto; }
+
+    /* Cabecera */
+    .topbar { border-bottom: 1px solid var(--line-dark); }
+    .topbar__inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 18px 0; }
+    .topbar__brand { display: flex; align-items: center; gap: 16px; text-decoration: none; color: var(--cream); }
+    .topbar__brand img { height: 42px; width: auto; }
+    .topbar__tag {
+      font-family: var(--mono); font-size: 12px; letter-spacing: .09em; text-transform: uppercase;
+      color: var(--muted); border-left: 1px solid var(--line-dark); padding-left: 16px;
+    }
+    .topbar__back { color: var(--cream); text-decoration: none; font-family: var(--mono); font-size: 13px; border-bottom: 1px solid rgba(244,235,221,.35); }
+    .topbar__back:hover { color: var(--orange); border-color: var(--orange); }
+
+    /* Hero */
+    .hero { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(280px, .65fr); gap: 32px; align-items: end; padding: 56px 0 44px; }
+    .hero__eyebrow { font-family: var(--mono); font-size: 13px; text-transform: uppercase; letter-spacing: .12em; color: var(--orange); margin: 0 0 18px; }
+    .hero h1 { font-family: var(--serif); font-weight: 600; font-size: clamp(44px, 6.2vw, 86px); line-height: .98; letter-spacing: -.035em; margin: 0 0 24px; max-width: 14ch; }
+    .hero h1 em { color: var(--orange); }
+    .hero__lead { margin: 0; max-width: 58ch; color: #d4c5b2; font-size: 18px; line-height: 1.55; }
+    .hero__formula { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 26px; }
+    .chip { font-family: var(--mono); font-size: 12px; letter-spacing: .04em; padding: 7px 11px; border: 1px solid var(--line-dark); border-radius: 999px; color: var(--cream); }
+    .chip--accent { background: var(--orange); border-color: var(--orange); color: var(--ink); font-weight: 700; }
+    .hero__mascot { justify-self: end; width: min(100%, 300px); background: var(--cream); border-radius: 30px; padding: 18px 18px 12px; color: var(--ink); position: relative; transform: rotate(1.2deg); }
+    .hero__mascot img { display: block; width: 210px; margin: 0 auto; }
+    .hero__mascot p { margin: 6px 0 4px; font-family: var(--mono); font-size: 12px; text-transform: uppercase; letter-spacing: .07em; text-align: center; }
+    .hero__mascot p strong { background: var(--orange); padding: 2px 5px; }
+
+    /* Mesa de trabajo */
+    .workspace { display: grid; grid-template-columns: 410px minmax(0, 1fr); gap: 26px; align-items: start; padding-bottom: 64px; }
+    .brief { background: var(--paper); color: var(--ink); border-radius: 26px; padding: 26px 24px 22px; position: sticky; top: 16px; }
+    .brief__head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 6px; }
+    .brief h2 { font-family: var(--serif); font-size: 30px; line-height: 1.05; letter-spacing: -.02em; margin: 0; }
+    .brief__count { font-family: var(--mono); font-size: 12px; color: #6a5c4d; white-space: nowrap; }
+    .brief__hint { margin: 0 0 20px; color: #5e5144; font-size: 14px; line-height: 1.45; }
+    .field { margin-bottom: 14px; }
+    .field label { display: block; font-family: var(--mono); font-size: 12px; letter-spacing: .03em; margin-bottom: 5px; color: #3e352d; }
+    .field label span { color: var(--red); }
+    .field input {
+      width: 100%; border: 1.5px solid rgba(23,20,18,.22); border-radius: 12px; background: #fffdf9;
+      padding: 10px 12px; color: var(--ink); font-size: 15px; line-height: 1.35;
+    }
+    .field input::placeholder { color: #9b8d7c; }
+    .field input:focus { border-color: var(--ink); outline: 3px solid rgba(242,140,34,.5); outline-offset: 1px; }
+    .field--compact { margin-bottom: 0; }
+    .extra { border-top: 1px solid var(--line); margin: 16px 0 14px; padding-top: 12px; }
+    .extra summary { cursor: pointer; font-family: var(--mono); font-size: 12px; text-transform: uppercase; letter-spacing: .07em; color: #4c4036; }
+    .extra .field { margin-top: 12px; }
+    .brief__actions { display: flex; flex-direction: column; gap: 10px; margin-top: 18px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px; border-radius: 999px;
+      padding: 13px 20px; font-weight: 700; font-size: 15px; border: 1.5px solid var(--ink); background: transparent; color: var(--ink);
+      transition: transform .15s ease, background .15s ease, color .15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn--primary { background: var(--ink); color: var(--cream); }
+    .btn--primary:hover { background: var(--orange); color: var(--ink); border-color: var(--orange); }
+    .btn--ghost { border-color: rgba(23,20,18,.28); color: #4a3f35; font-weight: 600; font-size: 14px; padding: 10px 16px; }
+    .btn--ghost:hover { background: var(--cream-deep); }
+    .brief__note { margin: 14px 0 0; font-size: 12px; line-height: 1.45; color: #6a5c4d; }
+    .brief__note strong { color: var(--ink); }
+
+    /* Resultados */
+    .results { min-width: 0; }
+    .results__bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin: 4px 0 16px; }
+    .results__title { font-family: var(--mono); font-size: 12px; text-transform: uppercase; letter-spacing: .11em; color: var(--muted); margin: 0; }
+    .results__tools { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tool {
+      border: 1px solid var(--line-dark); background: transparent; color: var(--cream); border-radius: 999px;
+      padding: 8px 13px; font-family: var(--mono); font-size: 12px; letter-spacing: .03em;
+    }
+    .tool:hover { border-color: var(--orange); color: var(--orange); }
+    .hooks { display: grid; gap: 16px; }
+    .hook {
+      background: var(--cream); color: var(--ink); border-radius: 24px; padding: 22px 24px 20px; position: relative; overflow: hidden;
+    }
+    .hook::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 7px; background: var(--orange); }
+    .hook:nth-child(3n+2)::before { background: var(--red); }
+    .hook:nth-child(3n)::before { background: var(--ink); }
+    .hook__top { display: flex; align-items: flex-start; justify-content: space-between; gap: 14px; }
+    .hook__meta { display: flex; flex-wrap: wrap; align-items: center; gap: 9px; }
+    .hook__num { font-family: var(--mono); font-size: 12px; font-weight: 700; background: var(--ink); color: var(--cream); border-radius: 999px; padding: 4px 8px; }
+    .hook__title { font-family: var(--mono); font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: #4e4136; font-weight: 600; }
+    .hook__trigger { font-family: var(--mono); font-size: 11px; color: #6b5b4b; margin: 5px 0 0; }
+    .copy-mini {
+      flex: 0 0 auto; border: 1px solid rgba(23,20,18,.25); background: transparent; color: var(--ink);
+      border-radius: 999px; padding: 6px 11px; font-family: var(--mono); font-size: 11px; white-space: nowrap;
+    }
+    .copy-mini:hover { background: var(--ink); color: var(--cream); border-color: var(--ink); }
+    .hook__text { font-family: var(--serif); font-size: clamp(25px, 2.45vw, 35px); line-height: 1.09; letter-spacing: -.02em; font-weight: 600; margin: 15px 0 16px; text-wrap: balance; }
+    .hook__text .fill { background: linear-gradient(transparent 58%, rgba(242,140,34,.42) 58%); padding: 0 1px; }
+    .hook__text .blank { font-family: var(--mono); font-size: .58em; font-weight: 600; background: rgba(168,32,43,.12); color: var(--deep-red); border: 1px dashed rgba(168,32,43,.5); border-radius: 7px; padding: 2px 6px; vertical-align: middle; letter-spacing: 0; }
+    .hook__details { border-top: 1px solid var(--line); padding-top: 12px; }
+    .hook__details summary { cursor: pointer; font-family: var(--mono); font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: #463b31; list-style: none; display: flex; align-items: center; gap: 8px; }
+    .hook__details summary::-webkit-details-marker { display: none; }
+    .hook__details summary::before { content: "+"; display: inline-grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; background: var(--ink); color: var(--cream); font-size: 14px; line-height: 1; }
+    .hook__details[open] summary::before { content: "−"; }
+    .beats { margin: 14px 0 0; padding: 0; list-style: none; display: grid; gap: 9px; }
+    .beats li { display: grid; grid-template-columns: 74px 1fr; gap: 10px; align-items: start; font-size: 15px; line-height: 1.42; }
+    .beat-time { font-family: var(--mono); font-size: 11px; letter-spacing: .02em; color: var(--ink); background: var(--cream-deep); border-radius: 999px; padding: 4px 7px; text-align: center; margin-top: 2px; font-weight: 600; }
+    .beat-label { display: block; font-family: var(--mono); font-size: 10px; text-transform: uppercase; letter-spacing: .08em; color: #746352; margin-bottom: 1px; }
+    .beats .fill { font-weight: 600; border-bottom: 1.5px solid rgba(242,140,34,.65); }
+    .beats .blank { font-family: var(--mono); font-size: .86em; background: rgba(168,32,43,.1); color: var(--deep-red); border: 1px dashed rgba(168,32,43,.45); border-radius: 5px; padding: 1px 4px; }
+    .hook__visual { margin: 12px 0 0; padding: 10px 12px; border-radius: 12px; background: rgba(23,20,18,.06); font-size: 14px; line-height: 1.45; color: #372e27; }
+    .hook__visual strong { font-family: var(--mono); font-size: 11px; text-transform: uppercase; letter-spacing: .06em; }
+    .hook__foot { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+    .hook__foot .copy-mini { background: var(--ink); color: var(--cream); border-color: var(--ink); }
+    .hook__foot .copy-mini:hover { background: var(--orange); color: var(--ink); border-color: var(--orange); }
+
+    .footnotes { border-top: 1px solid var(--line-dark); padding: 34px 0 54px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+    .footnotes h2 { font-family: var(--serif); font-weight: 600; font-size: 24px; letter-spacing: -.02em; margin: 0 0 8px; }
+    .footnotes p { margin: 0; color: #cbbba7; font-size: 14px; line-height: 1.55; }
+    .footnotes p strong { color: var(--cream); }
+    .status { min-height: 20px; margin: 6px 0 0; font-family: var(--mono); font-size: 12px; color: var(--muted); }
+
+    @media (max-width: 980px) {
+      .hero { grid-template-columns: 1fr; align-items: start; padding: 38px 0 30px; }
+      .hero__mascot { justify-self: start; width: 230px; transform: none; }
+      .hero__mascot img { width: 170px; }
+      .workspace { grid-template-columns: 1fr; }
+      .brief { position: static; }
+      .footnotes { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 600px) {
+      .wrap { width: min(100% - 28px, 1380px); }
+      .topbar__tag { display: none; }
+      .hero { padding-top: 30px; }
+      .hero__lead { font-size: 16px; }
+      .brief { padding: 20px 16px 18px; border-radius: 20px; }
+      .hooks { gap: 12px; }
+      .hook { padding: 18px 16px 16px 20px; border-radius: 20px; }
+      .hook__text { margin-top: 12px; }
+      .beats li { grid-template-columns: 64px 1fr; gap: 8px; font-size: 14px; }
+      .results__bar { align-items: flex-start; }
+      .tool { font-size: 11px; padding: 7px 10px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition: none !important; animation: none !important; }
+    }
+    @media print {
+      body { background: #fff; color: #000; }
+      .topbar, .hero, .brief, .results__bar, .footnotes, .copy-mini { display: none !important; }
+      .workspace { display: block; }
+      .hook { break-inside: avoid; border: 1px solid #999; background: #fff; margin-bottom: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#resultados">Saltar a los hooks</a>
+
+  <header class="topbar">
+    <div class="wrap topbar__inner">
+      <a class="topbar__brand" href="../../web/index.html" aria-label="+58Studio — ir a la web local">
+        <img src="../../web/assets/brand/logotipo-58studio.webp" width="1200" height="470" alt="+58Studio">
+        <span class="topbar__tag">Herramienta local · sin conexión</span>
+      </a>
+      <a class="topbar__back" href="../../shared/58studio-growth/references/creator-top-content.md">Guía de hooks ↗</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="wrap hero" aria-labelledby="titulo">
+      <div>
+        <p class="hero__eyebrow">+58Studio · Laboratorio de contenido</p>
+        <h1 id="titulo">Hooks que <em>detienen</em> el scroll en 3 segundos.</h1>
+        <p class="hero__lead">Escribe tu idea una sola vez. El generador la convierte en <strong>10 hooks</strong> y sus guiones de 26 segundos, con disparador psicológico, tensión, prueba y una sola llamada a la acción. Sin inventar datos: tú pones la materia prima; la herramienta ordena la persuasión.</p>
+        <div class="hero__formula" aria-label="Fórmula del hook">
+          <span class="chip chip--accent">Patrón visual</span>
+          <span class="chip">Creencia o dolor</span>
+          <span class="chip">Promesa específica</span>
+          <span class="chip">Loop abierto</span>
+          <span class="chip">CTA único</span>
+        </div>
+      </div>
+      <div class="hero__mascot" aria-hidden="true">
+        <img src="../../shared/58studio-growth/assets/brand/chamibot/chamibot-senala.svg" width="420" height="480" alt="">
+        <p><strong>Chamibot</strong> te acompaña en el hook</p>
+      </div>
+    </section>
+
+    <section class="wrap workspace" aria-label="Generador de hooks">
+      <form class="brief" id="brief" action="#resultados">
+        <div class="brief__head">
+          <h2>Tu idea</h2>
+          <span class="brief__count" id="field-count">11 campos</span>
+        </div>
+        <p class="brief__hint">Completa lo que ya sabes de tu negocio. Si dejas un campo vacío, aparecerá como espacio para completar entre corchetes.</p>
+
+        <div class="field">
+          <label for="publico">¿A quién le hablas? <span>[PÚBLICO]</span></label>
+          <input id="publico" name="publico" data-label="PÚBLICO" type="text" value="dueños de pymes y emprendimientos" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="tema">Tema central <span>[TEMA]</span></label>
+          <input id="tema" name="tema" data-label="TEMA" type="text" value="web profesional" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="dolor">Dolor o situación <span>[DOLOR]</span></label>
+          <input id="dolor" name="dolor" data-label="DOLOR" type="text" value="vendes por Instagram y en Google no apareces" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="creencia">Creencia a cuestionar <span>[CREENCIA]</span></label>
+          <input id="creencia" name="creencia" data-label="CREENCIA" type="text" value="con Instagram basta para vender" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="coste">Lo que pierde o arriesga <span>[COSTE]</span></label>
+          <input id="coste" name="coste" data-label="COSTE" type="text" value="clientes que te buscan y se van con otro" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="promesa">Promesa específica y verificable <span>[PROMESA]</span></label>
+          <input id="promesa" name="promesa" data-label="PROMESA" type="text" value="una web clara que explique qué haces y cómo te contactan" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="prueba">Prueba real o demo <span>[PRUEBA]</span></label>
+          <input id="prueba" name="prueba" data-label="PRUEBA" type="text" value="capturas reales de Ross Pastry y COMARDICA" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="cta">Llamada a la acción única <span>[CTA]</span></label>
+          <input id="cta" name="cta" data-label="CTA" type="text" value="Escríbenos a more58studio@gmail.com" autocomplete="off">
+        </div>
+
+        <details class="extra">
+          <summary>Más campos para las plantillas 3, 4, 6, 7 y 9</summary>
+          <div class="field">
+            <label for="equivocada">Solución equivocada <span>[SOLUCIÓN EQUIVOCADA]</span></label>
+            <input id="equivocada" name="equivocada" data-label="SOLUCIÓN EQUIVOCADA" type="text" value="mil funciones que nadie va a usar" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="obstaculo">Obstáculo que asusta <span>[OBSTÁCULO]</span></label>
+            <input id="obstaculo" name="obstaculo" data-label="OBSTÁCULO" type="text" value="un equipo enorme" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="excusa">Excusa que se repite <span>[EXCUSA]</span></label>
+            <input id="excusa" name="excusa" data-label="EXCUSA" type="text" value="ya vendas por redes" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="mito">Mito a derribar <span>[MITO]</span></label>
+            <input id="mito" name="mito" data-label="MITO" type="text" value="una web sirve solo si vendes en línea" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="causa">Causa real del problema <span>[CAUSA]</span></label>
+            <input id="causa" name="causa" data-label="CAUSA" type="text" value="nadie explicó qué ofreces, para quién y cómo contactarte" autocomplete="off">
+          </div>
+        </details>
+
+        <div class="brief__actions">
+          <button class="btn btn--primary" type="submit">Generar 10 hooks →</button>
+          <button class="btn btn--ghost" type="button" id="reset">Vaciar para escribir mi idea</button>
+        </div>
+        <p class="brief__note"><strong>Privacidad:</strong> todo funciona en tu navegador. No se envía nada a ningún servidor y no se guarda nada.</p>
+      </form>
+
+      <div class="results" id="resultados" aria-live="polite">
+        <div class="results__bar">
+          <p class="results__title" id="results-title">10 hooks listos para los primeros 3 segundos</p>
+          <div class="results__tools">
+            <button class="tool" type="button" id="copy-all-hooks">Copiar los 10 hooks</button>
+            <button class="tool" type="button" id="copy-all-scripts">Copiar los 10 guiones</button>
+          </div>
+        </div>
+        <p class="status" id="status" role="status" aria-live="polite"></p>
+        <div class="hooks" id="hooks"></div>
+      </div>
+    </section>
+
+    <section class="wrap footnotes" aria-label="Reglas de uso">
+      <div>
+        <h2>Una idea, un video</h2>
+        <p>Si un hook necesita dos explicaciones, son dos piezas. Elige el ángulo que puedas demostrar con material real y que tu cliente entienda sin ser experto en tecnología.</p>
+      </div>
+      <div>
+        <h2>Prueba, no humo</h2>
+        <p>Solo afirmamos lo que podemos mostrar: capturas propias, proyectos entregados, procesos reales. Nada de ingresos garantizados, cifras inventadas, testimonios falsos ni urgencia artificial.</p>
+      </div>
+      <div>
+        <h2>Del hook al borrador</h2>
+        <p>Copia el hook y el guion, pásalos a <strong>social/videos/</strong> y renderiza con el estilo Chamibot. El video se sube como borrador manual; se publica solo con aprobación humana.</p>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      "use strict";
+
+      const form = document.getElementById("brief");
+      const hooksEl = document.getElementById("hooks");
+      const statusEl = document.getElementById("status");
+      const resultsTitle = document.getElementById("results-title");
+      const labels = {
+        publico: "PÚBLICO", tema: "TEMA", dolor: "DOLOR", creencia: "CREENCIA",
+        coste: "COSTE", promesa: "PROMESA", prueba: "PRUEBA", cta: "CTA",
+        equivocada: "SOLUCIÓN EQUIVOCADA", obstaculo: "OBSTÁCULO", excusa: "EXCUSA",
+        mito: "MITO", causa: "CAUSA"
+      };
+
+      const templates = [
+        {
+          id: "creencia",
+          title: "Creencia incómoda",
+          trigger: "Ataque a creencia · costo oculto",
+          hook: "Crees que {{creencia}}. Pero cuando {{dolor}}, el resultado es claro: {{coste}}.",
+          beats: [
+            ["0–3 s", "Hook", "Titular gigante con la creencia tachada en rojo y la palabra clave en caja naranja."],
+            ["3–8 s", "Tensión", "No es que te falte esfuerzo: es que creer que {{creencia}} te está haciendo perder {{coste}}."],
+            ["8–20 s", "Valor", "Muestra {{prueba}} y explica en tres pasos cómo {{promesa}}."],
+            ["20–26 s", "Cierre", "Si esto te suena familiar, {{cta}}."]
+          ],
+          visual: "Chamibot alerta a un lado; tarjeta UI con la creencia tachada y la alternativa en naranja."
+        },
+        {
+          id: "error",
+          title: "Error costoso",
+          trigger: "Aversión a la pérdida · diagnóstico",
+          hook: "El error más común de {{publico}} con su {{tema}} cuesta caro: {{coste}}.",
+          beats: [
+            ["0–3 s", "Hook", "Si haces esto con tu {{tema}}, estás perdiendo {{coste}}."],
+            ["3–8 s", "Tensión", "Escena cotidiana: {{dolor}}. Marca en rojo lo que se pierde."],
+            ["8–20 s", "Valor", "Lo correcto es {{promesa}}. Prueba: {{prueba}}."],
+            ["20–26 s", "Cierre", "¿Lo estás haciendo? {{cta}}."]
+          ],
+          visual: "Alerta roja + tarjeta de error; Chamibot señala la corrección en verde crema."
+        },
+        {
+          id: "mecanismo",
+          title: "Mecanismo en 3 pasos",
+          trigger: "Curiosidad con loop abierto · claridad",
+          hook: "Así se conecta tu {{tema}} para lograr {{promesa}} sin necesidad de {{obstaculo}}.",
+          beats: [
+            ["0–3 s", "Hook", "Titular con tres bloques que empiezan a conectarse; una pieza queda oculta."],
+            ["3–8 s", "Tensión", "No hace falta {{obstaculo}}: el problema real es {{dolor}}."],
+            ["8–20 s", "Valor", "Paso 1: entender {{dolor}}. Paso 2: ordenar con tu {{tema}}. Paso 3: comprobar con {{prueba}}."],
+            ["20–26 s", "Cierre", "Si quieres aplicar esto en tu negocio, {{cta}}."]
+          ],
+          visual: "Diagrama de tres nodos que se ilumina paso a paso; captura real como prueba del paso 3."
+        },
+        {
+          id: "senales",
+          title: "3 señales",
+          trigger: "Lista · autodiagnóstico",
+          hook: "3 señales de que tu {{tema}} te está frenando (aunque {{excusa}}).",
+          beats: [
+            ["0–3 s", "Hook", "Tres marcos vacíos que se llenan con 01, 02 y 03."],
+            ["3–8 s", "Tensión", "Señal 01: {{dolor}}. Si te pasa, no es mala suerte."],
+            ["8–14 s", "Valor", "Señal 02: cada consulta te obliga a explicar lo mismo. Señal 03: {{coste}}."],
+            ["14–22 s", "Prueba", "Si marcaste dos o más, necesitas {{promesa}}. Prueba: {{prueba}}."],
+            ["22–26 s", "Cierre", "{{cta}}."]
+          ],
+          visual: "Tres tarjetas numeradas que se marcan; Chamibot reacciona con cada señal."
+        },
+        {
+          id: "antes-despues",
+          title: "Antes y después",
+          trigger: "Contraste visual · transformación real",
+          hook: "Antes: {{dolor}}. Después: {{promesa}}.",
+          beats: [
+            ["0–3 s", "Hook", "Split vertical con el antes en rojo y el después en naranja."],
+            ["3–8 s", "Tensión", "El punto de partida: {{dolor}}."],
+            ["8–20 s", "Valor", "Qué cambió con tu {{tema}}: estructura clara para {{publico}}. Prueba: {{prueba}}."],
+            ["20–26 s", "Cierre", "No prometemos milagros: ordenamos lo que ya tienes. {{cta}}."]
+          ],
+          visual: "Captura o tarjeta antes/después real; Chamibot señala el cambio."
+        },
+        {
+          id: "espejo",
+          title: "Pregunta espejo",
+          trigger: "Identificación · curiosidad",
+          hook: "Dime si te suena: {{dolor}}… y aun así sientes que {{creencia}}.",
+          beats: [
+            ["0–3 s", "Hook", "Bloques de diálogo que aparecen como mensaje sin responder."],
+            ["3–8 s", "Tensión", "No eres el único: le pasa a {{publico}} por una razón: {{causa}}."],
+            ["8–20 s", "Valor", "Con tu {{tema}} puedes lograr {{promesa}}. Evidencia: {{prueba}}."],
+            ["20–26 s", "Cierre", "Si te pasó, {{cta}}."]
+          ],
+          visual: "Burbujas de chat/notificaciones y luego tarjeta de solución; Chamibot piensa."
+        },
+        {
+          id: "mito-realidad",
+          title: "Mito vs realidad",
+          trigger: "Desmitificación · autoridad",
+          hook: "Mito: {{mito}}. Realidad: {{promesa}}.",
+          beats: [
+            ["0–3 s", "Hook", "Palabra 'Mito' tachada en rojo; 'Realidad' entra en caja naranja."],
+            ["3–8 s", "Tensión", "El mito se repite porque asusta probar otra cosa; mientras tanto, {{dolor}}."],
+            ["8–20 s", "Valor", "En su lugar: tu {{tema}} para {{publico}}. Prueba: {{prueba}}."],
+            ["20–26 s", "Cierre", "Si estabas por caer en el mito, {{cta}}."]
+          ],
+          visual: "Comparativa en dos columnas; captura real; Chamibot con pose de 'alto'."
+        },
+        {
+          id: "demo",
+          title: "Demo real",
+          trigger: "Prueba visual · curiosidad",
+          hook: "Así se ve tu {{tema}} por dentro: {{prueba}} en 20 segundos.",
+          beats: [
+            ["0–3 s", "Hook", "Zoom rápido a la captura real o tarjeta UI con el título encima."],
+            ["3–8 s", "Tensión", "Esto es lo que ve tu cliente cuando {{dolor}}."],
+            ["8–20 s", "Valor", "Recorrido en dos o tres pasos con {{prueba}}. Señala con Chamibot las zonas clave."],
+            ["20–26 s", "Cierre", "¿Quieres algo así para tu negocio? {{cta}}."]
+          ],
+          visual: "Captura real dentro de marco de navegador; zoom moderado; texto que no tapa la interfaz."
+        },
+        {
+          id: "no-necesitas",
+          title: "No necesitas X, necesitas Y",
+          trigger: "Reencuadre · contraste de creencias",
+          hook: "No necesitas {{equivocada}}. Necesitas {{promesa}}.",
+          beats: [
+            ["0–3 s", "Hook", "Tacha {{equivocada}} con una X roja; aparece {{promesa}} en naranja."],
+            ["3–8 s", "Tensión", "{{equivocada}} no resuelve {{dolor}}. El problema real es {{causa}}."],
+            ["8–20 s", "Valor", "Con tu {{tema}} ordenas {{promesa}}. Prueba: {{prueba}}."],
+            ["20–26 s", "Cierre", "Antes de gastar en {{equivocada}}, {{cta}}."]
+          ],
+          visual: "Lista de características que se tachan y se reemplazan por una sola idea clara."
+        },
+        {
+          id: "decision",
+          title: "Decisión con costo de esperar",
+          trigger: "Pérdida · cierre con acción",
+          hook: "{{dolor}}. Y cada semana que pasa, el costo crece: {{coste}}.",
+          beats: [
+            ["0–3 s", "Hook", "Reloj o contador que avanza en silencio mientras el titular entra con impacto."],
+            ["3–8 s", "Tensión", "No es urgencia artificial: es lo que pasa cuando {{dolor}} se vuelve normal."],
+            ["8–20 s", "Valor", "El primer paso es tu {{tema}} para lograr {{promesa}}. Referencia real: {{prueba}}."],
+            ["20–26 s", "Cierre", "Si quieres ordenar esto ahora, {{cta}}."]
+          ],
+          visual: "Reloj minimalista + tres tarjetas de costo; cierre con logo y Chamibot saludando."
+        }
+      ];
+
+      const inputs = () => Array.from(form.querySelectorAll("input[data-label]"));
+      const escapeHtml = (str) => str.replace(/[&<>"']/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch]));
+
+      function getValues() {
+        const values = {};
+        inputs().forEach((input) => { values[input.name] = input.value.trim().replace(/\.+$/, ""); });
+        return values;
+      }
+
+      function renderText(template, values, mode) {
+        let out = "";
+        let last = 0;
+        const rx = /\{\{(\w+)\}\}/g;
+        let match;
+        while ((match = rx.exec(template)) !== null) {
+          const literal = template.slice(last, match.index);
+          out += literal;
+          last = match.index + match[0].length;
+          const key = match[1];
+          const raw = values[key] || "";
+          const label = labels[key] || key.toUpperCase();
+          const isBlank = raw.length === 0;
+          let text = isBlank ? "[" + label + "]" : raw;
+          const before = out.replace(/\s+$/, "");
+          const needsCap = before.length === 0 || /[.?!]$/.test(before);
+          if (needsCap && !isBlank) text = text.charAt(0).toUpperCase() + text.slice(1);
+          if (mode === "plain") {
+            out += text;
+          } else {
+            out += '<span class="' + (isBlank ? "blank" : "fill") + '">' + escapeHtml(text) + "</span>";
+          }
+        }
+        out += template.slice(last);
+        return out;
+      }
+
+      function buildHookCard(tpl, index, values) {
+        const hookHtml = renderText(tpl.hook, values, "html");
+        const hookPlain = renderText(tpl.hook, values, "plain");
+        const beatsHtml = tpl.beats.map(([time, label, text]) =>
+          '<li><span class="beat-time">' + time + '</span><div><span class="beat-label">' + label + '</span>' +
+          renderText(text, values, "html") + "</div></li>"
+        ).join("");
+        const beatsPlain = tpl.beats.map(([time, label, text]) => time + " · " + label + ": " + renderText(text, values, "plain")).join("\n");
+        const scriptPlain = hookPlain + "\n\n" + beatsPlain + "\n\nVisual sugerido: " + renderText(tpl.visual, values, "plain");
+        const scriptHtml = renderText(tpl.visual, values, "html");
+        const num = String(index + 1).padStart(2, "0");
+        const safeHookPlain = escapeHtml(hookPlain);
+        const safeScriptPlain = escapeHtml(scriptPlain);
+        return (
+          '<article class="hook" data-index="' + index + '">' +
+            '<div class="hook__top">' +
+              '<div>' +
+                '<div class="hook__meta"><span class="hook__num">' + num + '</span><span class="hook__title">' + tpl.title + '</span></div>' +
+                '<p class="hook__trigger">' + tpl.trigger + '</p>' +
+              '</div>' +
+              '<button class="copy-mini" type="button" data-copy="hook" data-plain="' + safeHookPlain + '">Copiar hook</button>' +
+            '</div>' +
+            '<p class="hook__text">' + hookHtml + '</p>' +
+            '<details class="hook__details"' + (index === 0 ? " open" : "") + '>' +
+              '<summary>Ver guion de 26 s y visual sugerido</summary>' +
+              '<ol class="beats">' + beatsHtml + '</ol>' +
+              '<p class="hook__visual"><strong>Visual sugerido:</strong> ' + scriptHtml + '</p>' +
+              '<div class="hook__foot">' +
+                '<button class="copy-mini" type="button" data-copy="script" data-plain="' + safeScriptPlain + '">Copiar guion completo</button>' +
+              '</div>' +
+            '</details>' +
+          '</article>'
+        );
+      }
+
+      let currentCards = [];
+
+      function generate(announce) {
+        const values = getValues();
+        currentCards = templates.map((tpl, index) => ({ tpl, index, values }));
+        hooksEl.innerHTML = templates.map((tpl, index) => buildHookCard(tpl, index, values)).join("");
+        const filled = inputs().filter((input) => input.value.trim()).length;
+        resultsTitle.textContent = "10 hooks listos para los primeros 3 segundos";
+        if (announce) setStatus(filled ? "10 hooks generados con tus " + filled + " campos." : "10 plantillas generadas con espacios para completar.");
+      }
+
+      function setStatus(message) {
+        statusEl.textContent = message;
+      }
+
+      async function copyText(text, button) {
+        try {
+          if (navigator.clipboard && window.isSecureContext) {
+            await navigator.clipboard.writeText(text);
+          } else {
+            const area = document.createElement("textarea");
+            area.value = text;
+            area.setAttribute("readonly", "");
+            area.style.position = "fixed";
+            area.style.opacity = "0";
+            document.body.appendChild(area);
+            area.select();
+            document.execCommand("copy");
+            area.remove();
+          }
+          if (button) {
+            const previous = button.textContent;
+            button.textContent = "¡Copiado!";
+            setTimeout(() => { button.textContent = previous; }, 1400);
+          }
+          setStatus("Texto copiado al portapapeles.");
+        } catch (err) {
+          setStatus("No se pudo copiar automáticamente. Selecciona el texto y cópialo manualmente.");
+        }
+      }
+
+      function allPlain(kind) {
+        const values = getValues();
+        return templates.map(function (tpl, i) {
+          const hook = renderText(tpl.hook, values, "plain");
+          if (kind === "hooks") return (i + 1) + ". " + tpl.title + "\n" + hook;
+          const beats = tpl.beats.map(([time, label, text]) => time + " · " + label + ": " + renderText(text, values, "plain")).join("\n");
+          return (i + 1) + ". " + tpl.title + "\nHOOK: " + hook + "\n" + beats + "\nVISUAL: " + renderText(tpl.visual, values, "plain");
+        }).join("\n\n");
+      }
+
+      form.addEventListener("submit", function (event) {
+        event.preventDefault();
+        generate(true);
+        document.getElementById("resultados").scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+      });
+
+      document.getElementById("reset").addEventListener("click", function () {
+        inputs().forEach((input) => { input.value = ""; });
+        const cta = document.getElementById("cta");
+        cta.value = "";
+        cta.placeholder = "Ej.: Escríbenos a more58studio@gmail.com";
+        generate(false);
+        setStatus("Campos vacíos. Escribe tu idea y pulsa «Generar 10 hooks».");
+        document.getElementById("publico").focus();
+      });
+
+      hooksEl.addEventListener("click", function (event) {
+        const button = event.target.closest("button[data-copy]");
+        if (!button) return;
+        copyText(button.getAttribute("data-plain"), button);
+      });
+
+      document.getElementById("copy-all-hooks").addEventListener("click", function (event) {
+        copyText(allPlain("hooks"), event.currentTarget);
+      });
+
+      document.getElementById("copy-all-scripts").addEventListener("click", function (event) {
+        copyText(allPlain("scripts"), event.currentTarget);
+      });
+
+      // Generar al cargar para que la herramienta siempre muestre resultado.
+      generate(false);
+    })();
+  </script>
+</body>
+</html>

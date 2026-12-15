@@ -87,7 +87,19 @@ No introducir fuentes comerciales ni enlazar Google Fonts en producción. Los ar
 - Los borradores verticales usan el logotipo transparente; eliminar el fondo negro de `.brand-logo`.
 - No añadir música de terceros sin licencia. Si se usa música, debe ser de la biblioteca oficial de la plataforma o de una fuente licenciada y documentada.
 - Los efectos de sonido deben estar registrados en `social/audio/CREDITS.md` cuando provengan de Openverse, Freesound, uisfx u otra fuente externa.
-- El avatar de redes se deriva del isotipo; no inventar un personaje, mascota o testimonio.
+- Los videos usan el logotipo transparente dentro de la barra de marca; el avatar de redes se deriva del isotipo.
+- **Chamibot** es la mascota original de +58Studio, aprobada por el usuario el 15-12-2026. No se inventan otros personajes, testimonios ni avatares humanos.
+
+## 6.1 Chamibot — mascota oficial
+
+- **Rol:** anfitrión y guía de los videos de +58Studio. Señala lo importante, reacciona a la tensión y acompaña el CTA. No es un empleado, cliente, portavoz humano ni CEO; no habla en primera persona del fundador.
+- **Diseño:** robot de línea original (Concepto A, «Chamibot clásico»), contorno carbón `#171412`, cuerpo crema `#F4EBDD`, detalles naranja `#F28C22`, ruedas y pinzas; isotipo textual `+58` en el pecho.
+- **Archivos:** `shared/58studio-growth/assets/brand/chamibot/`:
+  - `chamibot.svg` (pose saluda) y `chamibot-{neutral,saluda,senala,piensa,alerta,celebra}.svg` (poses animables).
+  - `chamibot-concepto-a.svg`, `chamibot-concepto-b.svg`, `chamibot-concepto-c.svg` y `chamibot-concepts.png` (exploración visual; el aprobado para producción es el concepto A).
+  - `preview.html` (hoja de revisión).
+- **Uso:** en videos verticales, sobre carbón, crema o rojo; tamaño acompañante 120–260 px y protagonista hasta 360–480 px; nunca tapar texto ni capturas. Animación discreta: flotación, inclinación y escala de entrada.
+- **Prohibido:** deformar el personaje, cambiar el `+58` del pecho, presentarlo como equipo real, usarlo para prometer resultados, combinarlo con marcas ajenas o exportarlo sin fondo transparente.
 
 ## 7. Prohibiciones editoriales
 

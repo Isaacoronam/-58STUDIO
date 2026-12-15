@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 480" role="img" aria-label="Chamibot concepto B, compacto">
+<title>Chamibot — concepto B</title>
+<ellipse cx="210" cy="452" rx="138" ry="16" fill="#171412" opacity="0.10"/>
+<g stroke="#171412" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M210 82 L210 42" fill="none"/><circle cx="210" cy="30" r="16" fill="#F28C22"/>
+  <circle cx="122" cy="402" r="52" fill="#F4EBDD"/><circle cx="122" cy="402" r="24" fill="#F28C22"/><circle cx="122" cy="402" r="8" fill="#171412" stroke="none"/>
+  <circle cx="298" cy="402" r="52" fill="#F4EBDD"/><circle cx="298" cy="402" r="24" fill="#F28C22"/><circle cx="298" cy="402" r="8" fill="#171412" stroke="none"/>
+  <rect x="140" y="288" width="140" height="92" rx="42" fill="#F4EBDD"/>
+  <rect x="170" y="308" width="80" height="42" rx="21" fill="#171412" stroke-width="6"/>
+  <text x="210" y="337" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="25" font-weight="900" fill="#F4EBDD" stroke="none">+58</text>
+  <circle cx="70" cy="170" r="34" fill="#F28C22"/><circle cx="70" cy="170" r="14" fill="#F4EBDD" stroke-width="6"/>
+  <circle cx="350" cy="170" r="34" fill="#F28C22"/><circle cx="350" cy="170" r="14" fill="#F4EBDD" stroke-width="6"/>
+  <rect x="64" y="64" width="292" height="228" rx="104" fill="#F4EBDD"/>
+  <rect x="98" y="104" width="224" height="148" rx="72" fill="#FAF5ED" stroke-width="8"/>
+  <circle cx="164" cy="172" r="42" fill="#FAF5ED" stroke-width="9"/><circle cx="164" cy="172" r="21" fill="#F28C22" stroke-width="8"/><circle cx="172" cy="162" r="6" fill="#171412" stroke="none"/>
+  <circle cx="256" cy="172" r="42" fill="#FAF5ED" stroke-width="9"/><circle cx="256" cy="172" r="21" fill="#F28C22" stroke-width="8"/><circle cx="264" cy="162" r="6" fill="#171412" stroke="none"/>
+  <path d="M182 222 Q210 244 238 222" fill="none" stroke-width="9"/>
+  <path d="M148 292 Q192 330 160 384" fill="none" stroke-width="10"/>
+  <path d="M272 292 Q228 330 260 384" fill="none" stroke-width="10"/>
+  <circle cx="160" cy="384" r="17" fill="#F4EBDD" stroke-width="8"/>
+  <circle cx="260" cy="384" r="17" fill="#F4EBDD" stroke-width="8"/>
+</g>
+</svg>

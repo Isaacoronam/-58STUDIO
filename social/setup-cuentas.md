@@ -77,10 +77,10 @@ No añadir “+100 clientes”, “garantizado”, “líderes”, métricas ni 
 
 ## 6. Publicación manual (lista rápida)
 
-1. Recibir y revisar el borrador en `exports/` junto con guion, caption y créditos de audio.
+1. Recibir y revisar el borrador en `social/exports/` junto con su portada, guion (`social/videos/semana-1/`), caption y checklist (`social/drafts/semana-1.md`).
 2. Aprobar contenido, capturas, afirmaciones y audio (sin métricas ni resultados inventados).
 3. Subir el video vertical 1080×1920; revisar portada, subtítulos y zonas seguras de la interfaz.
 4. Pegar la caption específica de la plataforma y hashtags pertinentes (pocos).
 5. No añadir música de terceros. Si se añade música, elegirla de la biblioteca oficial de la plataforma.
 6. Publicar manualmente, responder comentarios con criterio y registrar métricas en `content-plan-30d.md`.
-7. Si una pieza usa un audio con CC BY, incluir el crédito correspondiente en la descripción o en el material de respaldo.
+7. Si una pieza usa un audio con CC BY, incluir el crédito correspondiente en la descripción o en el material de respaldo. En la semana 1 todos los audios externos son CC0.
