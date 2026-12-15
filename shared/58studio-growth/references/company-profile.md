@@ -132,7 +132,7 @@ GitHub del usuario: `https://github.com/Isaacoronam`.
 
 - Instagram: `https://github.com/Jakeschincariol/instagram-agent-skill`.
 - TikTok: `https://github.com/sergebulaev/tiktok-skills`.
-- Render propio: escenas HTML/CSS + Playwright + FFmpeg, archivos en `social/videos/scenes/` y `social/exports/`.
+- Render propio: escenas HTML/CSS + Playwright + FFmpeg, archivos en `social/videos/scenes/`, videos en `social/exports/videos/` y portadas en `social/exports/imagenes/`.
 - Audio: **Earshot** (`https://github.com/Leonxlnx/earshot`, MIT) para fabricar, medir y escuchar; **Real SFX** (`https://github.com/Clipwing/skills`, scripts MIT y paquete uisfx CC0) para colocar sonidos reales en el fotograma exacto; **Openverse** (`https://openverse.org`, API) para buscar audios con licencia abierta.
 - Licencias permitidas en audio: CC0, dominio público y CC BY. Prohibidas NC, ND y SA. Preferir CC0 y documentar créditos en `social/audio/CREDITS.md`.
 - No usar música de YouTube ni audio sin licencia dentro del video. Si el usuario añade música al publicar, debe provenir de la biblioteca oficial de la plataforma.

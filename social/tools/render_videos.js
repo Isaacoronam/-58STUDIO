@@ -23,7 +23,7 @@ try {
 const ROOT = path.resolve(__dirname, "..", "..");
 const DATA_FILE = path.join(ROOT, "social", "videos", "scenes", "videos-data.js");
 const WORK_ROOT = path.join(ROOT, "social", "audio", "work");
-const EXPORTS = path.join(ROOT, "social", "exports");
+const IMAGES_DIR = path.join(ROOT, "social", "exports", "imagenes");
 const EDGE = process.env.EDGE_PATH || "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe";
 const FFMPEG = process.env.FFMPEG || "ffmpeg";
 const BASE_URL = process.env.SCENE_BASE_URL || "http://127.0.0.1:8099/social/videos/scenes/scene.html?v=";
@@ -48,7 +48,7 @@ async function renderOne(browser, slug, video, coversOnly) {
   const workDir = path.join(WORK_ROOT, slug);
   const framesDir = path.join(workDir, "frames");
   fs.mkdirSync(framesDir, { recursive: true });
-  fs.mkdirSync(EXPORTS, { recursive: true });
+  fs.mkdirSync(IMAGES_DIR, { recursive: true });
   // Limpiar cuadros anteriores para no mezclar duraciones.
   for (const name of fs.readdirSync(framesDir)) {
     if (/^frame-\d+\.jpg$/.test(name)) fs.unlinkSync(path.join(framesDir, name));
@@ -76,7 +76,7 @@ async function renderOne(browser, slug, video, coversOnly) {
     await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
   }, coverTime);
   await page.screenshot({
-    path: path.join(EXPORTS, `${slug}-portada.jpg`),
+    path: path.join(IMAGES_DIR, `${slug}-portada.jpg`),
     type: "jpeg",
     quality: 92,
   });

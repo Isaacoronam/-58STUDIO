@@ -1,6 +1,6 @@
 # Publicador local — APIs oficiales de TikTok e Instagram
 
-**Estado (15-12-2026):** código preparado, pruebas locales en seco aprobadas (18 tests). **No hay apps, tokens, cuentas ni publicación conectados todavía.** Falta que el usuario cree las apps gratuitas, complete OAuth en su navegador, cambie Instagram a Creator y apruebe las piezas. Hasta entonces, la vía es la subida manual desde `social/drafts/semana-1.md`.
+**Estado (15-12-2026):** código preparado y pruebas locales en seco aprobadas (18 tests). La app gratuita de TikTok for Developers ya está creada (Login Kit + Content Posting API con Direct Post) y su página de callback está publicada en https://isaacoronam.github.io/58studio-callback/ (HTTP 200). `config.json` local ya tiene el Client Key y el redirect URI; el icono 1024×1024 está en `social/assets/tiktok-app-icon-1024.png`. **Aún no hay secretos guardados, tokens, cuentas conectadas ni publicación:** falta guardar el Client Secret con `set-secret`, completar OAuth, crear la app de Meta (Instagram ya está en modo Creator, confirmado por el usuario), aprobar las piezas y, para publicación pública directa en TikTok, solicitar la auditoría de Content Posting API. Hasta entonces, la vía es la subida manual desde `social/drafts/semana-1.md`.
 
 **Objetivo:** publicar 1 video diario a las **19:00 America/Caracas (UTC-4)** desde la PC local con APIs oficiales gratuitas, previa aprobación humana semanal. Sin contraseñas, OTP, cookies ni automatización de DMs/comentarios.
 
@@ -43,9 +43,9 @@ Requisitos y pasos oficiales (verificados el 15-12-2026 en `developers.tiktok.co
 
 1. Entra con `more58studio@gmail.com` a https://developers.tiktok.com/ y crea una app gratuita.
 2. Añade **Login Kit** (web) y **Content Posting API**. En la configuración de Content Posting API activa **Direct Post**; solicita el scope `video.publish` (y `user.info.basic` para Login Kit).
-3. Registra un **redirect URI HTTPS** (TikTok exige HTTPS para Login Kit web). Ejemplo: `https://localhost:8443/callback`. Cópialo igual en `config.json` (`tiktok.redirect_uri`).
-4. Copia el **Client Key** en `tiktok.client_key` y guarda el **Client Secret** con `set-secret tiktok_client_secret`.
-5. Ejecuta `python social/publisher/publisher.py auth-url tiktok`. Abre la URL en tu navegador e inicia sesión tú; autoriza los permisos. Aunque la página de callback no cargue, copia la URL completa de la barra de direcciones y ejecuta:
+3. Registra un **redirect URI HTTPS** (TikTok exige HTTPS y rechaza `localhost`). La app ya usa `https://isaacoronam.github.io/58studio-callback/`: página estática publicada en GitHub Pages (repo `Isaacoronam/58studio-callback`) que solo muestra la URL de retorno para copiarla; no usa cookies, analítica, fuentes externas ni peticiones de red. Debe coincidir exactamente con `tiktok.redirect_uri` en `config.json`.
+4. El **Client Key** (`awoym2awobu1mn79`) ya está en `tiktok.client_key`. Guarda el **Client Secret** tú mismo, sin pegarlo en el chat, con `python social/publisher/publisher.py set-secret tiktok_client_secret` (entrada oculta). Si no lo tienes, genera uno nuevo en el portal.
+5. Con el secreto guardado, ejecuta `python social/publisher/publisher.py auth-url tiktok`. Abre la URL en tu navegador e inicia sesión tú; autoriza los permisos. La página de callback mostrará la URL completa: pulsa «Copiar URL» y ejecuta:
    ```powershell
    python social/publisher/publisher.py auth-exchange tiktok --redirect-url "<URL_COPIADA>"
    ```
@@ -54,13 +54,23 @@ Requisitos y pasos oficiales (verificados el 15-12-2026 en `developers.tiktok.co
 7. **Prueba privada primero:** deja `tiktok.privacy_level` en `"SELF_ONLY"` (valor por defecto) y publica una pieza de prueba cuando esté aprobada. Según TikTok, hasta que la app pase la auditoría de Content Posting API, las publicaciones directas quedan restringidas a visualización privada. Para publicación pública diaria hay que **solicitar la auditoría** de la app (gratuita) y, cuando la aprueben, cambiar `privacy_level` a `"PUBLIC_TO_EVERYONE"`.
 8. La API sube el MP4 directamente desde la PC (`FILE_UPLOAD`), sin necesidad de servidor público. Límite de 6 peticiones/minuto por token y topes diarios de publicación de TikTok.
 
+**Datos de la app en el portal de TikTok (`+58Studio`):**
+
+- **App icon:** `social/assets/tiktok-app-icon-1024.png` (PNG 1024×1024, ~255 KB, isotipo oficial sobre crema `#F4EBDD`).
+- **Category:** Business (o Productivity si no aparece).
+- **Description (91 caracteres):** `Herramienta de +58Studio para preparar y publicar contenido propio sobre desarrollo web y automatización.`
+- **Scopes:** deja solo `user.info.basic` y `video.publish`; quita `video.upload` si el portal lo permite (no se usa: el publicador hace Direct Post con `FILE_UPLOAD`, no borradores).
+- **Content Posting API:** Direct Post activado. **Verify domains** no hace falta con `FILE_UPLOAD`; solo sería necesario para `PULL_FROM_URL`.
+- **Web/Desktop URL, Terms of Service URL y Privacy Policy URL:** pendientes hasta publicar la web, el dominio y las páginas legales reales. No inventar URLs.
+- **App review:** no enviar todavía. Requiere explicación de productos/scopes (0/1000), video demo del flujo completo y, si la app nunca fue aprobada, Sandbox. Las URLs legales y la web publicada son requisito previo.
+
 ## 3. Instagram (Meta) — cuenta Creator + app gratuita
 
 Requisitos oficiales (verificados el 15-12-2026 en `developers.facebook.com`):
 
 1. **Cambio de cuenta (lo haces tú en la app):** perfil → ☰ → Configuración y privacidad → Tipo de cuenta y herramientas → Cambiar tipo de cuenta → Profesional → **Creador**. Es gratis y reversible.
 2. Crea una app gratuita en https://developers.facebook.com/apps/ y añade el producto **Instagram** con **Instagram API** (Instagram Login). No requiere página de Facebook según la documentación vigente de Meta para este flujo.
-3. Añade los permisos/scopes `instagram_business_basic` e `instagram_business_content_publish`. Configura el redirect URI HTTPS (el mismo `https://localhost:8443/callback` o el que registres) en `instagram.redirect_uri`.
+3. Añade los permisos/scopes `instagram_business_basic` e `instagram_business_content_publish`. Configura el redirect URI HTTPS (puedes usar la misma página de callback `https://isaacoronam.github.io/58studio-callback/` si la registras igual en Meta) y actualiza `instagram.redirect_uri` en `config.json`.
 4. Copia el **App ID** en `instagram.app_id` y guarda el **App Secret** con `set-secret meta_app_secret`.
 5. Ejecuta `python social/publisher/publisher.py auth-url instagram`, autoriza en el navegador y canjea la URL de redirección con `auth-exchange instagram --redirect-url "..."`. Se obtiene un token de usuario de Instagram de larga duración (~60 días), renovable.
 6. **Modo de subida (`instagram.upload_mode`):**
@@ -122,9 +132,9 @@ La tarea `58Studio Publisher diario` ejecuta `publisher.py publish --due` todos 
 
 ## 7. Qué falta y qué no se pudo probar
 
-- Crear las apps de TikTok y Meta, completar OAuth y guardar secretos: lo hace el usuario; no se conectó nada.
-- Probar una publicación real en TikTok (empezando en `SELF_ONLY`) y en Instagram: pendiente de credenciales y aprobación.
-- Auditar la app de TikTok para publicación pública directa; sin auditoría, TikTok restringe la visibilidad.
-- Confirmar el modo de subida de Instagram (`resumable` vs `public_url`) según el tipo de app de Meta; `public_url` exige hosting HTTPS público del MP4.
-- Instalar la tarea de Task Scheduler y ejecutar una corrida real.
+- **Hecho:** app de TikTok creada, callback publicado y registrado, icono 1024×1024 generado, `config.json` local con Client Key y redirect URI, videos/portadas ordenados en `social/exports/videos/` y `social/exports/imagenes/`. Instagram está en modo Creator (confirmado por el usuario).
+- **Pendiente del usuario:** guardar `tiktok_client_secret` con `set-secret` y completar OAuth de TikTok; crear la app gratuita de Meta y guardar `meta_app_secret`; aprobar cada pieza tras revisarla.
+- **Pendiente de publicación:** probar una publicación real en TikTok empezando en `SELF_ONLY` y una en Instagram; confirmar el modo de subida de Instagram (`resumable` requiere Facebook Login for Business; `public_url` exige hosting HTTPS público del MP4).
+- **Pendiente de portal/revisión:** publicar web, dominio y páginas legales reales para completar Web/Desktop URL, Terms of Service URL y Privacy Policy URL; pedir la auditoría de Content Posting API para publicación pública directa en TikTok; preparar explicación y video demo de revisión; no enviar la app a revisión todavía.
+- **Pendiente de automatización:** instalar la tarea de Task Scheduler con `setup_scheduler.ps1 -Install` y ejecutar una corrida real cuando existan tokens y aprobaciones.
 - Las APIs y permisos pueden cambiar; revisa la documentación oficial antes de configurar y tras cada cambio de versión.

@@ -3,8 +3,8 @@
 - **Slug:** `2026-12-19-ross-pastry-demo`
 - **Pilar:** Demo
 - **Duración:** 30,0 s
-- **Video:** `social/exports/2026-12-19-ross-pastry-demo.mp4`
-- **Portada:** `social/exports/2026-12-19-ross-pastry-demo-portada.jpg`
+- **Video:** `social/exports/videos/2026-12-19-ross-pastry-demo.mp4`
+- **Portada:** `social/exports/imagenes/2026-12-19-ross-pastry-demo-portada.jpg`
 - **Voz:** Piper TTS 1.9.1 local, modelo `es_MX-ald-medium` (length_scale 0.95); guion hablado alineado a las escenas.
 - **Música:** «Unpretentious Reveal (no drums)» de Drakensson (CC0 1.0), cama instrumental con ducking bajo la voz.
 - **SFX:** biblioteca Openverse CC0 + uisfx CC0 colocados con Real SFX.

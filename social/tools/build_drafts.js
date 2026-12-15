@@ -116,7 +116,7 @@ draftLines.push("|---|---|---|---|---|---|");
 for (const [slug, video] of Object.entries(VIDEOS)) {
   const date = new Date(video.date + "T12:00:00Z");
   const dayName = dayNames[date.getUTCDay()];
-  draftLines.push(`| ${dayName} ${video.date.slice(8)}/12 | ${video.title} | \`social/exports/${slug}.mp4\` | \`social/exports/${slug}-portada.jpg\` | IG + TikTok | Borrador listo para revisión |`);
+  draftLines.push(`| ${dayName} ${video.date.slice(8)}/12 | ${video.title} | \`social/exports/videos/${slug}.mp4\` | \`social/exports/imagenes/${slug}-portada.jpg\` | IG + TikTok | Borrador listo para revisión |`);
 }
 
 for (const [slug, video] of Object.entries(VIDEOS)) {
@@ -129,8 +129,8 @@ for (const [slug, video] of Object.entries(VIDEOS)) {
   lines.push(`- **Slug:** \`${slug}\``);
   lines.push(`- **Pilar:** ${video.pillar}`);
   lines.push(`- **Duración:** ${video.duration.toFixed(1).replace(".", ",")} s`);
-  lines.push(`- **Video:** \`social/exports/${slug}.mp4\``);
-  lines.push(`- **Portada:** \`social/exports/${slug}-portada.jpg\``);
+  lines.push(`- **Video:** \`social/exports/videos/${slug}.mp4\``);
+  lines.push(`- **Portada:** \`social/exports/imagenes/${slug}-portada.jpg\``);
   lines.push(`- **Voz:** Piper TTS 1.9.1 local, modelo \`${VOICE_CONFIG.model}\` (length_scale ${VOICE_CONFIG.lengthScale}); guion hablado alineado a las escenas.`);
   lines.push("- **Música:** «Unpretentious Reveal (no drums)» de Drakensson (CC0 1.0), cama instrumental con ducking bajo la voz.");
   lines.push("- **SFX:** biblioteca Openverse CC0 + uisfx CC0 colocados con Real SFX.");
@@ -197,8 +197,8 @@ for (const [slug, video] of Object.entries(VIDEOS)) {
   const dayName = dayNames[date.getUTCDay()];
   draftLines.push(`## ${dayName} ${video.date.slice(8)}/12 — ${video.title}`);
   draftLines.push("");
-  draftLines.push(`- **Video:** \`social/exports/${slug}.mp4\``);
-  draftLines.push(`- **Portada:** \`social/exports/${slug}-portada.jpg\``);
+  draftLines.push(`- **Video:** \`social/exports/videos/${slug}.mp4\``);
+  draftLines.push(`- **Portada:** \`social/exports/imagenes/${slug}-portada.jpg\``);
   draftLines.push(`- **Guion:** \`social/videos/semana-1/${slug}.md\``);
   draftLines.push(`- **Horario objetivo:** 19:00 America/Caracas (UTC-4) — ${video.date}T${PUBLISH_TIME}${PUBLISH_OFFSET}`);
   draftLines.push("");
@@ -226,8 +226,8 @@ for (const [slug, video] of Object.entries(VIDEOS)) {
     title: video.title,
     pillar: video.pillar,
     duration: video.duration,
-    video: `social/exports/${slug}.mp4`,
-    cover: `social/exports/${slug}-portada.jpg`,
+    video: `social/exports/videos/${slug}.mp4`,
+    cover: `social/exports/imagenes/${slug}-portada.jpg`,
     captions: { instagram: IG[slug], tiktok: TT[slug] },
   });
 }

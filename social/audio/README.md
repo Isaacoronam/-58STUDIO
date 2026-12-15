@@ -29,8 +29,8 @@ Comprobaciones locales:
 3. **Cues de SFX:** `node social/tools/build_audio_cues.js` lee las escenas y crea `social/audio/cues/<slug>.json`.
 4. **Voz:** `node social/tools/build_voice_plan.js` exporta `social/audio/voice/plan.json`; `python social/tools/build_voice.py` sintetiza cada escena con Piper, valida que quepa antes del corte y arma `social/audio/work/<slug>/voice-track.wav` + `voice-report.json`.
 5. **Música:** `python social/tools/prepare_music.py` descarga la pista CC0 si falta (según manifiesto), recorta con fades y normaliza la cama a −22 LUFS (`music-bed.wav`).
-6. **SFX + mezcla + máster:** `python social/tools/build_audio.py` ejecuta Real SFX `from_cues.py`, luego `mix.py --base-audio voice-track.wav music-bed.wav --duck-music --target-lufs -14 --ceiling-db -1 --stems` y normaliza el video a H.264 yuv420p/bt709 en `social/exports/<slug>.mp4`.
-7. **QA:** `python social/tools/build_credits_qa.py` regenera `CREDITS.md` y `QA-15-12-2026.md` con loudness, picos, duración, cues, márgenes de voz y silencio máximo. `node social/tools/build_drafts.js` actualiza guiones, borradores, cola y aprobaciones.
+6. **SFX + mezcla + máster:** `python social/tools/build_audio.py` ejecuta Real SFX `from_cues.py`, luego `mix.py --base-audio voice-track.wav music-bed.wav --duck-music --target-lufs -14 --ceiling-db -1 --stems` y normaliza el video a H.264 yuv420p/bt709 en `social/exports/videos/<slug>.mp4`.
+7. **QA:** `python social/tools/build_credits_qa.py` regenera `CREDITS.md` y `QA-15-12-2026.md` con loudness, picos, duración, cues, márgenes de voz y silencio máximo. `node social/tools/build_drafts.js` actualiza guiones, borradores y cola del publicador (no sobrescribe aprobaciones existentes).
 8. **Revisión humana:** el usuario escucha, revisa y aprueba. Sin aprobación no se publica.
 
 Comandos locales:
@@ -52,8 +52,8 @@ python social/tools/build_credits_qa.py
 node social/tools/build_drafts.js
 
 # Medición de una pieza
-earshot measure social/exports/2026-12-16-vendes-por-instagram.mp4
-ffmpeg -hide_banner -i social/exports/2026-12-16-vendes-por-instagram.mp4 -af ebur128=peak=true -f null -
+earshot measure social/exports/videos/2026-12-16-vendes-por-instagram.mp4
+ffmpeg -hide_banner -i social/exports/videos/2026-12-16-vendes-por-instagram.mp4 -af ebur128=peak=true -f null -
 ```
 
 Para cambiar de voz: edita `window.VOICE_CONFIG.model` en `videos-data.js` (o pasa `--model` a `build_voice.py`), vuelve a generar voz y audio, y renderiza de nuevo si cambian los subtítulos. Ver `social/audio/voice/README.md`.
@@ -83,4 +83,4 @@ Cada audio de terceros se registra en `social/audio/CREDITS.md` con: pieza, cue/
 
 ## 6. Medición de la primera semana
 
-Ver `social/audio/QA-15-12-2026.md` para la tabla completa de duración, formato, LUFS, pico real, LRA, silencio máximo, cues, voz y revisión humana. Los archivos finales están en `social/exports/` con nombres `YYYY-MM-DD-slug.mp4` y portada `YYYY-MM-DD-slug-portada.jpg`.
+Ver `social/audio/QA-15-12-2026.md` para la tabla completa de duración, formato, LUFS, pico real, LRA, silencio máximo, cues, voz y revisión humana. Los archivos finales están en `social/exports/videos/` con nombres `YYYY-MM-DD-slug.mp4` y las portadas en `social/exports/imagenes/` como `YYYY-MM-DD-slug-portada.jpg`.

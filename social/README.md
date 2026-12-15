@@ -5,7 +5,7 @@ Cuentas oficiales creadas por el usuario el 14-12-2026 con el correo `more58stud
 - Instagram: `https://www.instagram.com/more58studio/`
 - TikTok: `https://www.tiktok.com/@more58studio`
 
-El usuario conserva el control de accesos, MFA, borradores y publicación. Este kit no guarda contraseñas, códigos OTP ni cookies de sesión. **Nada se publica ni se programa automáticamente todavía**: cada pieza requiere revisión humana. El publicador oficial local (`social/publisher/`) está preparado y probado en seco, pero faltan las apps gratuitas, el OAuth del usuario y las aprobaciones.
+El usuario conserva el control de accesos, MFA, borradores y publicación. Este kit no guarda contraseñas, códigos OTP ni cookies de sesión. **Nada se publica ni se programa automáticamente todavía**: cada pieza requiere revisión humana. El publicador oficial local (`social/publisher/`) está preparado y probado en seco; la app de TikTok ya está creada y el callback publicado en `https://isaacoronam.github.io/58studio-callback/`, pero faltan Client Secret/OAuth, la app de Meta y las aprobaciones.
 
 ## Contenido del kit
 
@@ -25,6 +25,7 @@ El usuario conserva el control de accesos, MFA, borradores y publicación. Este 
   - `player.js`: motor determinista (`window.renderFrame(t)` y `window.DURATION`); deriva los subtítulos de `voice.segments`.
   - `video.css`: sistema visual, tipografía, tarjetas, Chamibot y subtítulos cinéticos.
 - `assets/avatar-58studio-cream-1080.png` y `assets/avatar-58studio-charcoal-1080.png`: avatares derivados del isotipo.
+- `assets/tiktok-app-icon-1024.png`: icono 1024×1024 para la app de TikTok for Developers (isotipo oficial sobre fondo crema `#F4EBDD`).
 - `assets/captures/`: capturas reales autorizadas de Ross Pastry y COMARDICA usadas en las piezas de demo.
 - `assets/screens/web-home-desktop.webp` y `web-home-mobile.webp`: capturas de la web local de +58Studio para la pieza «Construir en público».
 - `audio/README.md`: pipeline Piper TTS + música CC0 + Real SFX/Openverse, comandos y licencias.
@@ -33,19 +34,19 @@ El usuario conserva el control de accesos, MFA, borradores y publicación. Este 
 - `audio/QA-15-12-2026.md`: medición técnica (LUFS, pico real, LRA, silencios, voz) y checklist de revisión humana.
 - `audio/cues/`: listas de eventos de sonido por pieza (entrada para Real SFX).
 - `audio/library/`: manifiestos de audios Openverse y de la música CC0 (los MP3 no se versionan).
-- `exports/`: videos finales 1080×1920, H.264/yuv420p, 30 fps, AAC 48 kHz y portadas JPG.
+- `exports/videos/`: videos finales 1080×1920, H.264/yuv420p, 30 fps, AAC 48 kHz; `exports/imagenes/`: portadas JPG 1080×1920.
 
 ## Primera semana (16–22 dic 2026)
 
 | Fecha | Pilar | Pieza | Video | Portada |
 |---|---|---|---|---|
-| 16-12 | Resolver | Vendes por Instagram y en Google no apareces | `exports/2026-12-16-vendes-por-instagram.mp4` | `exports/2026-12-16-vendes-por-instagram-portada.jpg` |
-| 17-12 | Construir en público | De PDF corporativo a web local | `exports/2026-12-17-de-pdf-a-web.mp4` | `exports/2026-12-17-de-pdf-a-web-portada.jpg` |
-| 18-12 | Desmitificar | ¿Tu negocio necesita IA? Quizá primero ordenar un formulario | `exports/2026-12-18-ia-o-formulario.mp4` | `exports/2026-12-18-ia-o-formulario-portada.jpg` |
-| 19-12 | Demo | Ross Pastry: pedir sin mil mensajes | `exports/2026-12-19-ross-pastry-demo.mp4` | `exports/2026-12-19-ross-pastry-demo-portada.jpg` |
-| 20-12 | Mito / error + CTA | Una web bonita que no explica qué vendes es solo un adorno | `exports/2026-12-20-web-bonita.mp4` | `exports/2026-12-20-web-bonita-portada.jpg` |
-| 21-12 | Demostrar | COMARDICA: dos caminos claros en una web | `exports/2026-12-21-comardica-demo.mp4` | `exports/2026-12-21-comardica-demo-portada.jpg` |
-| 22-12 | Educar | ¿Qué es una API y cómo sirve a tu negocio? | `exports/2026-12-22-que-es-una-api.mp4` | `exports/2026-12-22-que-es-una-api-portada.jpg` |
+| 16-12 | Resolver | Vendes por Instagram y en Google no apareces | `exports/videos/2026-12-16-vendes-por-instagram.mp4` | `exports/imagenes/2026-12-16-vendes-por-instagram-portada.jpg` |
+| 17-12 | Construir en público | De PDF corporativo a web local | `exports/videos/2026-12-17-de-pdf-a-web.mp4` | `exports/imagenes/2026-12-17-de-pdf-a-web-portada.jpg` |
+| 18-12 | Desmitificar | ¿Tu negocio necesita IA? Quizá primero ordenar un formulario | `exports/videos/2026-12-18-ia-o-formulario.mp4` | `exports/imagenes/2026-12-18-ia-o-formulario-portada.jpg` |
+| 19-12 | Demo | Ross Pastry: pedir sin mil mensajes | `exports/videos/2026-12-19-ross-pastry-demo.mp4` | `exports/imagenes/2026-12-19-ross-pastry-demo-portada.jpg` |
+| 20-12 | Mito / error + CTA | Una web bonita que no explica qué vendes es solo un adorno | `exports/videos/2026-12-20-web-bonita.mp4` | `exports/imagenes/2026-12-20-web-bonita-portada.jpg` |
+| 21-12 | Demostrar | COMARDICA: dos caminos claros en una web | `exports/videos/2026-12-21-comardica-demo.mp4` | `exports/imagenes/2026-12-21-comardica-demo-portada.jpg` |
+| 22-12 | Educar | ¿Qué es una API y cómo sirve a tu negocio? | `exports/videos/2026-12-22-que-es-una-api.mp4` | `exports/imagenes/2026-12-22-que-es-una-api-portada.jpg` |
 
 Las 7 piezas están renderizadas como borradores con voz sintética local + música CC0 + SFX (26,2–30,0 s; ~−14 LUFS; pico ≤ −1 dBTP). Su estado, mediciones y créditos se documentan en `audio/QA-15-12-2026.md`, `audio/CREDITS.md` y `audio/voice/report.json`. **No se publicaron.**
 

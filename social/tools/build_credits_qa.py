@@ -15,7 +15,7 @@ import subprocess
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-EXPORTS = ROOT / "social" / "exports"
+VIDEOS = ROOT / "social" / "exports" / "videos"
 CUES = ROOT / "social" / "audio" / "cues"
 WORK = ROOT / "social" / "audio" / "work"
 LIB = ROOT / "social" / "audio" / "library"
@@ -111,7 +111,7 @@ def main() -> int:
     rows = []
     credits_by_slug = {}
     for slug in slugs:
-        video = EXPORTS / f"{slug}.mp4"
+        video = VIDEOS / f"{slug}.mp4"
         if not video.exists():
             print("Falta", video)
             continue
@@ -258,7 +258,7 @@ def main() -> int:
             f"{r['acodec']} {r['arate']} Hz {r['channels']} ch | {r['size_mb']:.2f} MB | {r['cues']} | {r['lufs']} | {r['tp']} dBTP | {r['lra']} LU | {r['max_silence']:.1f} s |"
         )
     q.append("")
-    q.append("**Video:** H.264, yuv420p, 1080×1920, 30 fps. **Audio:** AAC 48 kHz estéreo. **Portadas:** JPG 1080×1920 en `social/exports/<slug>-portada.jpg`.")
+    q.append("**Video:** H.264, yuv420p, 1080×1920, 30 fps. **Audio:** AAC 48 kHz estéreo. **Portadas:** JPG 1080×1920 en `social/exports/imagenes/<slug>-portada.jpg`.")
     q.append("")
     q.append("## 2. Voz sintética por pieza")
     q.append("")
@@ -298,15 +298,15 @@ def main() -> int:
     q.append("")
     q.append("## 6. Archivos relacionados")
     q.append("")
-    q.append("- Videos finales: `social/exports/<slug>.mp4` (7 archivos).")
-    q.append("- Portadas: `social/exports/<slug>-portada.jpg` (7 archivos).")
+    q.append("- Videos finales: `social/exports/videos/<slug>.mp4` (7 archivos).")
+    q.append("- Portadas: `social/exports/imagenes/<slug>-portada.jpg` (7 archivos).")
     q.append("- Cues: `social/audio/cues/*.json`.")
     q.append("- Voz: `social/audio/voice/README.md`, `plan.json`, `report.json`, `samples/` y `muestras-voces.html`.")
     q.append("- Créditos y licencias: `social/audio/CREDITS.md`.")
     q.append("- Hojas de borrador y cola del publicador: `social/drafts/semana-1.md`, `social/publisher/queue.json`, `social/publisher/approvals.json`.")
     q.append("- Guiones: `social/videos/semana-1/*.md`.")
     q.append("- Estilo: `social/videos/STYLE-GUIDE.md`.")
-    q.append("- Nota: `social/audio/work/`, `social/exports/*` y `social/frames/` son salidas de trabajo; consulta `.gitignore`.")
+    q.append("- Nota: `social/audio/work/` y `social/frames/` son salidas de trabajo ignoradas por Git; los videos y portadas finales versionados están en `social/exports/videos/` y `social/exports/imagenes/`.")
     q.append("")
     (ROOT / "social" / "audio" / "QA-15-12-2026.md").write_text("\n".join(q), encoding="utf-8")
     print("CREDITS.md y QA-15-12-2026.md generados para", len(rows), "piezas")

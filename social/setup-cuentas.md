@@ -77,7 +77,7 @@ No añadir “+100 clientes”, “garantizado”, “líderes”, métricas ni 
 
 ## 6. Publicación manual (lista rápida)
 
-1. Recibir y revisar el borrador en `social/exports/` junto con su portada, guion (`social/videos/semana-1/`), caption y checklist (`social/drafts/semana-1.md`).
+1. Recibir y revisar el borrador en `social/exports/videos/` junto con su portada en `social/exports/imagenes/`, guion (`social/videos/semana-1/`), caption y checklist (`social/drafts/semana-1.md`).
 2. Aprobar contenido, capturas, afirmaciones y audio (sin métricas ni resultados inventados).
 3. Subir el video vertical 1080×1920; revisar portada, subtítulos y zonas seguras de la interfaz.
 4. Pegar la caption específica de la plataforma y hashtags pertinentes (pocos).

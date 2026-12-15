@@ -10,7 +10,7 @@ Incluye la web corporativa local (todavía sin publicar), la skill `58studio-bus
 - `social/`: kit de redes para `@more58studio` (perfiles, avatares, plan diario, guía de hooks, generador local, guiones, escenas Chamibot, borradores y videos). Ver `social/README.md`.
 - `social/audio/`: pipeline de voz Piper TTS + música CC0 + SFX con Real SFX/Openverse, comandos, licencias, créditos y QA.
 - `social/audio/voice/`: instalación local de Piper (fuera del repo), muestras de 3 voces, plan y reporte de narración.
-- `social/publisher/`: publicador local para APIs oficiales gratuitas de TikTok e Instagram (código y pruebas; sin apps/tokens conectados todavía), cola semanal, aprobaciones y programador de Windows.
+- `social/publisher/`: publicador local para APIs oficiales gratuitas de TikTok e Instagram (app de TikTok creada y callback publicado; pendientes Client Secret/OAuth, app de Meta y aprobaciones), cola semanal, aprobaciones y programador de Windows.
 - `social/tools/`: scripts reproducibles para generar Chamibot, renderizar escenas, voz, música, cues, mezcla, borradores, cola, QA y herramientas de revisión en español (`hookscore_es.py`, `beats_es.py`, `caption_lint_es.py`, `estilo_es.py`).
 - `.opencode/skills/58studio-business-suite/SKILL.md`: skill de negocio, web, contenido y video para OpenCode.
 - `.opencode/skills/social-growth-review/SKILL.md`: skill de revisión de hooks, guiones, captions y auditoría orgánica A/B/C.
@@ -62,7 +62,7 @@ El usuario creó las cuentas y conserva el control de accesos, MFA, borradores y
 - **Estilo de video:** `social/videos/STYLE-GUIDE.md` (basado en el video de referencia aportado y en `creator-top-content.md`).
 - **Chamibot:** mascota original aprobada el 15-12-2026; ver `shared/58studio-growth/assets/brand/chamibot/` y `brand-guidelines.md`.
 - **Generador de hooks:** `social/herramientas/generador-hooks.html` (local, sin servidor) + `social/neuroventas-hooks.md` + `social/tools/hooks_es.json`.
-- **Borradores y aprobaciones:** `social/drafts/semana-1.md`, `social/publisher/queue.json` y `social/publisher/approvals.json`; videos y portadas en `social/exports/`.
+- **Borradores y aprobaciones:** `social/drafts/semana-1.md`, `social/publisher/queue.json` y `social/publisher/approvals.json`; videos en `social/exports/videos/` y portadas en `social/exports/imagenes/`.
 - **Publicador oficial:** `social/publisher/README.md` (estado, pasos para TikTok/Meta, OAuth, pruebas en seco, Task Scheduler a las 19:00 America/Caracas).
 - **Guía de auditoría TikTok:** `social/tiktok-audit-guide.md` (evidencia A/B/C, plan 30 días, una CTA, sin MCP de pago).
 
@@ -76,7 +76,7 @@ Pipeline documentado en `social/audio/README.md`:
 - **Openverse** (`openverse.org`): búsqueda de audios con licencia abierta; el helper local filtra CC0, dominio público y CC BY, y rechaza NC, ND y SA.
 - **Earshot** (`github.com/Leonxlnx/earshot`, MIT): disponible para auditoría/medición.
 
-Render 1080×1920, H.264/yuv420p, 30 fps, AAC 48 kHz estéreo. Las 7 piezas de la semana 1 (26,2–30,0 s) están en `social/exports/` con portada y logo transparente; audio final **−14,0 a −14,1 LUFS, pico real −1,2 a −1,4 dBTP, sin silencios > 0,8 s**. Créditos en `social/audio/CREDITS.md`; QA en `social/audio/QA-15-12-2026.md`; guiones y reporte de voz en `social/audio/voice/report.json` y `social/videos/semana-1/`. No se usa música de YouTube ni audio sin licencia. La conexión a APIs oficiales está preparada en `social/publisher/` pero **no conectada**: faltan apps gratuitas, OAuth del usuario, aprobación humana y, en TikTok, auditoría para publicación pública directa.
+Render 1080×1920, H.264/yuv420p, 30 fps, AAC 48 kHz estéreo. Las 7 piezas de la semana 1 (26,2–30,0 s) están en `social/exports/videos/` y sus portadas en `social/exports/imagenes/`; audio final **−14,0 a −14,1 LUFS, pico real −1,2 a −1,4 dBTP, sin silencios > 0,8 s**. Créditos en `social/audio/CREDITS.md`; QA en `social/audio/QA-15-12-2026.md`; guiones y reporte de voz en `social/audio/voice/report.json` y `social/videos/semana-1/`. No se usa música de YouTube ni audio sin licencia. La conexión a APIs oficiales está preparada en `social/publisher/` pero **sin tokens ni cuentas conectadas**: la app de TikTok ya está creada y el callback publicado; faltan Client Secret/OAuth, app de Meta, aprobación humana y, en TikTok, auditoría para publicación pública directa.
 
 ## Uso en OpenCode
 

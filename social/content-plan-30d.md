@@ -39,16 +39,16 @@
 
 | Fecha | Día | Pilar | Pieza | Hook | CTA | Archivo | Estado |
 |---|---|---|---|---|---|---|---|
-| 16-12-2026 | Miércoles | Resolver | Vendes por Instagram y en Google no apareces | “Vendes por Instagram. En Google no apareces.” | `more58studio@gmail.com` | `social/exports/2026-12-16-vendes-por-instagram.mp4` | Borrador manual listo; pendiente revisión humana y publicación |
-| 17-12-2026 | Jueves | Construir en público | De PDF corporativo a web local | “Teníamos un PDF corporativo. Lo convertimos en esta web.” | `more58studio@gmail.com` | `social/exports/2026-12-17-de-pdf-a-web.mp4` | Borrador manual listo; pendiente revisión humana y publicación |
-| 18-12-2026 | Viernes | Desmitificar | ¿Tu negocio necesita IA? Quizá primero ordenar un formulario | “La IA no arregla el desorden: lo acelera.” | `more58studio@gmail.com` | `social/exports/2026-12-18-ia-o-formulario.mp4` | Borrador manual listo; pendiente revisión humana y publicación |
-| 19-12-2026 | Sábado | Demo | Ross Pastry: pedir sin mil mensajes | “Así se ve una web pensada para pedir sin mil mensajes.” | `more58studio@gmail.com` | `social/exports/2026-12-19-ross-pastry-demo.mp4` | Borrador manual listo; pendiente revisión humana y publicación |
-| 20-12-2026 | Domingo | Mito / error + CTA | Una web bonita que no explica qué vendes es solo un adorno | “Un adorno no te consigue clientes.” | `more58studio@gmail.com` | `social/exports/2026-12-20-web-bonita.mp4` | Borrador manual listo; pendiente revisión humana y publicación |
-| 21-12-2026 | Lunes | Demostrar | COMARDICA: dos caminos claros en una web | “Dos negocios. Dos caminos claros en una sola web.” | `more58studio@gmail.com` | `social/exports/2026-12-21-comardica-demo.mp4` | Borrador manual listo; pendiente revisión humana y publicación |
-| 22-12-2026 | Martes | Educar | ¿Qué es una API y cómo sirve a tu negocio? | “Piensa en el mesero entre tu web y tu negocio.” | `more58studio@gmail.com` | `social/exports/2026-12-22-que-es-una-api.mp4` | Borrador manual listo; pendiente revisión humana y publicación |
+| 16-12-2026 | Miércoles | Resolver | Vendes por Instagram y en Google no apareces | “Vendes por Instagram. En Google no apareces.” | `more58studio@gmail.com` | `social/exports/videos/2026-12-16-vendes-por-instagram.mp4` | Borrador manual listo; pendiente revisión humana y publicación |
+| 17-12-2026 | Jueves | Construir en público | De PDF corporativo a web local | “Teníamos un PDF corporativo. Lo convertimos en esta web.” | `more58studio@gmail.com` | `social/exports/videos/2026-12-17-de-pdf-a-web.mp4` | Borrador manual listo; pendiente revisión humana y publicación |
+| 18-12-2026 | Viernes | Desmitificar | ¿Tu negocio necesita IA? Quizá primero ordenar un formulario | “La IA no arregla el desorden: lo acelera.” | `more58studio@gmail.com` | `social/exports/videos/2026-12-18-ia-o-formulario.mp4` | Borrador manual listo; pendiente revisión humana y publicación |
+| 19-12-2026 | Sábado | Demo | Ross Pastry: pedir sin mil mensajes | “Así se ve una web pensada para pedir sin mil mensajes.” | `more58studio@gmail.com` | `social/exports/videos/2026-12-19-ross-pastry-demo.mp4` | Borrador manual listo; pendiente revisión humana y publicación |
+| 20-12-2026 | Domingo | Mito / error + CTA | Una web bonita que no explica qué vendes es solo un adorno | “Un adorno no te consigue clientes.” | `more58studio@gmail.com` | `social/exports/videos/2026-12-20-web-bonita.mp4` | Borrador manual listo; pendiente revisión humana y publicación |
+| 21-12-2026 | Lunes | Demostrar | COMARDICA: dos caminos claros en una web | “Dos negocios. Dos caminos claros en una sola web.” | `more58studio@gmail.com` | `social/exports/videos/2026-12-21-comardica-demo.mp4` | Borrador manual listo; pendiente revisión humana y publicación |
+| 22-12-2026 | Martes | Educar | ¿Qué es una API y cómo sirve a tu negocio? | “Piensa en el mesero entre tu web y tu negocio.” | `more58studio@gmail.com` | `social/exports/videos/2026-12-22-que-es-una-api.mp4` | Borrador manual listo; pendiente revisión humana y publicación |
 
 **Guiones individuales:** `social/videos/semana-1/<slug>.md`.
-**Portadas:** `social/exports/<slug>-portada.jpg`.
+**Portadas:** `social/exports/imagenes/<slug>-portada.jpg`.
 **Hoja de captions y checklist:** `social/drafts/semana-1.md`.
 
 ## 5. Backlog propuesto para las semanas 2–4 (por producir)

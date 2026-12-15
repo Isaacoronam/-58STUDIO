@@ -8,7 +8,8 @@ Pipeline por pieza:
   4. Real SFX `from_cues.py` elige y coloca los SFX reales sobre los cues de la pieza.
   5. Real SFX `mix.py --base-audio voice-track.wav music-bed.wav --duck-music --target-lufs -14`
      mezcla voz + música (con ducking bajo la voz) + SFX, masteriza y muxa el video.
-  6. FFmpeg normaliza el video a yuv420p/bt709 y escribe social/exports/<slug>.mp4.
+  6. FFmpeg normaliza el video a yuv420p/bt709 y escribe social/exports/videos/<slug>.mp4.
+  7. Las portadas JPG se renderizan en social/exports/imagenes/<slug>-portada.jpg.
 
 Uso (Python 3.12 recomendado; FFmpeg en PATH o FFMPEG_BIN):
     python social/tools/build_audio.py [slug ...] [--refresh-voice] [--refresh-music]
@@ -28,7 +29,7 @@ ROOT = Path(__file__).resolve().parents[2]
 REAL_SFX = Path.home() / ".agents" / "skills" / "real-sfx" / "scripts"
 WORK = ROOT / "social" / "audio" / "work"
 CUES = ROOT / "social" / "audio" / "cues"
-EXPORTS = ROOT / "social" / "exports"
+VIDEOS_DIR = ROOT / "social" / "exports" / "videos"
 PLAN = ROOT / "social" / "audio" / "voice" / "plan.json"
 TARGET_LUFS = -14
 CEILING_DB = -1.0
@@ -160,8 +161,8 @@ def main() -> int:
         )
 
         print(f"[{slug}] 3/4 normalizando video a yuv420p/bt709...")
-        EXPORTS.mkdir(parents=True, exist_ok=True)
-        final = EXPORTS / f"{slug}.mp4"
+        VIDEOS_DIR.mkdir(parents=True, exist_ok=True)
+        final = VIDEOS_DIR / f"{slug}.mp4"
         r = subprocess.run(
             [
                 str(ffbin / "ffmpeg.exe"),

@@ -103,23 +103,24 @@
       "social/tools/estilo_es.py"
     ],
     "exports": [
-      "social/exports/2026-12-16-vendes-por-instagram.mp4",
-      "social/exports/2026-12-17-de-pdf-a-web.mp4",
-      "social/exports/2026-12-18-ia-o-formulario.mp4",
-      "social/exports/2026-12-19-ross-pastry-demo.mp4",
-      "social/exports/2026-12-20-web-bonita.mp4",
-      "social/exports/2026-12-21-comardica-demo.mp4",
-      "social/exports/2026-12-22-que-es-una-api.mp4"
+      "social/exports/videos/2026-12-16-vendes-por-instagram.mp4",
+      "social/exports/videos/2026-12-17-de-pdf-a-web.mp4",
+      "social/exports/videos/2026-12-18-ia-o-formulario.mp4",
+      "social/exports/videos/2026-12-19-ross-pastry-demo.mp4",
+      "social/exports/videos/2026-12-20-web-bonita.mp4",
+      "social/exports/videos/2026-12-21-comardica-demo.mp4",
+      "social/exports/videos/2026-12-22-que-es-una-api.mp4"
     ],
     "covers": [
-      "social/exports/2026-12-16-vendes-por-instagram-portada.jpg",
-      "social/exports/2026-12-17-de-pdf-a-web-portada.jpg",
-      "social/exports/2026-12-18-ia-o-formulario-portada.jpg",
-      "social/exports/2026-12-19-ross-pastry-demo-portada.jpg",
-      "social/exports/2026-12-20-web-bonita-portada.jpg",
-      "social/exports/2026-12-21-comardica-demo-portada.jpg",
-      "social/exports/2026-12-22-que-es-una-api-portada.jpg"
-    ]
+      "social/exports/imagenes/2026-12-16-vendes-por-instagram-portada.jpg",
+      "social/exports/imagenes/2026-12-17-de-pdf-a-web-portada.jpg",
+      "social/exports/imagenes/2026-12-18-ia-o-formulario-portada.jpg",
+      "social/exports/imagenes/2026-12-19-ross-pastry-demo-portada.jpg",
+      "social/exports/imagenes/2026-12-20-web-bonita-portada.jpg",
+      "social/exports/imagenes/2026-12-21-comardica-demo-portada.jpg",
+      "social/exports/imagenes/2026-12-22-que-es-una-api-portada.jpg"
+    ],
+    "tiktok_app_icon": "social/assets/tiktok-app-icon-1024.png"
   },
   "audio": {
     "documentation": "social/audio/README.md",
@@ -178,9 +179,10 @@
     "scheduler_script": "social/publisher/setup_scheduler.ps1",
     "tests": "social/publisher/tests/test_publisher.py",
     "local_home": "%LOCALAPPDATA%\\58StudioPublisher",
-    "status": "preparado y probado en seco; sin apps, tokens, aprobaciones ni tarea instalada",
+    "status": "app TikTok creada y callback publicado; pendiente secreto/OAuth, app Meta, aprobaciones y tarea",
     "timezone": "America/Caracas",
-    "publish_time": "19:00"
+    "publish_time": "19:00",
+    "tiktok_callback": "https://isaacoronam.github.io/58studio-callback/"
   },
-  "note": "Kit local para OpenCode. Los originales de marca no se modifican; los derivados transparentes, Chamibot y las reglas de uso se documentan en brand-guidelines.md. No incluye credenciales, CV ni datos privados. Los borradores tienen voz sintética local + música CC0 + SFX y no se publicaron. El publicador oficial está preparado pero sin conectar cuentas."
+  "note": "Kit local para OpenCode. Los originales de marca no se modifican; los derivados transparentes, Chamibot y las reglas de uso se documentan en brand-guidelines.md. No incluye credenciales, CV ni datos privados. Los borradores tienen voz sintética local + música CC0 + SFX y no se publicaron. El publicador oficial tiene la app de TikTok creada y el callback publicado, pero sigue sin tokens ni cuentas conectadas."
 }

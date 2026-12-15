@@ -6,20 +6,20 @@
 
 | Día | Pieza | Video | Portada | Plataformas | Estado |
 |---|---|---|---|---|---|
-| Miércoles 16/12 | Vendes por Instagram y en Google no apareces | `social/exports/2026-12-16-vendes-por-instagram.mp4` | `social/exports/2026-12-16-vendes-por-instagram-portada.jpg` | IG + TikTok | Borrador listo para revisión |
-| Jueves 17/12 | De PDF corporativo a web local | `social/exports/2026-12-17-de-pdf-a-web.mp4` | `social/exports/2026-12-17-de-pdf-a-web-portada.jpg` | IG + TikTok | Borrador listo para revisión |
-| Viernes 18/12 | ¿Tu negocio necesita IA? Quizá primero ordenar un formulario | `social/exports/2026-12-18-ia-o-formulario.mp4` | `social/exports/2026-12-18-ia-o-formulario-portada.jpg` | IG + TikTok | Borrador listo para revisión |
-| Sábado 19/12 | Ross Pastry: una web pensada para pedir sin mil mensajes | `social/exports/2026-12-19-ross-pastry-demo.mp4` | `social/exports/2026-12-19-ross-pastry-demo-portada.jpg` | IG + TikTok | Borrador listo para revisión |
-| Domingo 20/12 | Una web bonita que no explica qué vendes es solo un adorno | `social/exports/2026-12-20-web-bonita.mp4` | `social/exports/2026-12-20-web-bonita-portada.jpg` | IG + TikTok | Borrador listo para revisión |
-| Lunes 21/12 | COMARDICA: dos negocios, dos caminos claros en una web | `social/exports/2026-12-21-comardica-demo.mp4` | `social/exports/2026-12-21-comardica-demo-portada.jpg` | IG + TikTok | Borrador listo para revisión |
-| Martes 22/12 | ¿Qué es una API y cómo sirve a tu negocio? | `social/exports/2026-12-22-que-es-una-api.mp4` | `social/exports/2026-12-22-que-es-una-api-portada.jpg` | IG + TikTok | Borrador listo para revisión |
+| Miércoles 16/12 | Vendes por Instagram y en Google no apareces | `social/exports/videos/2026-12-16-vendes-por-instagram.mp4` | `social/exports/imagenes/2026-12-16-vendes-por-instagram-portada.jpg` | IG + TikTok | Borrador listo para revisión |
+| Jueves 17/12 | De PDF corporativo a web local | `social/exports/videos/2026-12-17-de-pdf-a-web.mp4` | `social/exports/imagenes/2026-12-17-de-pdf-a-web-portada.jpg` | IG + TikTok | Borrador listo para revisión |
+| Viernes 18/12 | ¿Tu negocio necesita IA? Quizá primero ordenar un formulario | `social/exports/videos/2026-12-18-ia-o-formulario.mp4` | `social/exports/imagenes/2026-12-18-ia-o-formulario-portada.jpg` | IG + TikTok | Borrador listo para revisión |
+| Sábado 19/12 | Ross Pastry: una web pensada para pedir sin mil mensajes | `social/exports/videos/2026-12-19-ross-pastry-demo.mp4` | `social/exports/imagenes/2026-12-19-ross-pastry-demo-portada.jpg` | IG + TikTok | Borrador listo para revisión |
+| Domingo 20/12 | Una web bonita que no explica qué vendes es solo un adorno | `social/exports/videos/2026-12-20-web-bonita.mp4` | `social/exports/imagenes/2026-12-20-web-bonita-portada.jpg` | IG + TikTok | Borrador listo para revisión |
+| Lunes 21/12 | COMARDICA: dos negocios, dos caminos claros en una web | `social/exports/videos/2026-12-21-comardica-demo.mp4` | `social/exports/imagenes/2026-12-21-comardica-demo-portada.jpg` | IG + TikTok | Borrador listo para revisión |
+| Martes 22/12 | ¿Qué es una API y cómo sirve a tu negocio? | `social/exports/videos/2026-12-22-que-es-una-api.mp4` | `social/exports/imagenes/2026-12-22-que-es-una-api-portada.jpg` | IG + TikTok | Borrador listo para revisión |
 
 ## Detalle por pieza
 
 ## Miércoles 16/12 — Vendes por Instagram y en Google no apareces
 
-- **Video:** `social/exports/2026-12-16-vendes-por-instagram.mp4`
-- **Portada:** `social/exports/2026-12-16-vendes-por-instagram-portada.jpg`
+- **Video:** `social/exports/videos/2026-12-16-vendes-por-instagram.mp4`
+- **Portada:** `social/exports/imagenes/2026-12-16-vendes-por-instagram-portada.jpg`
 - **Guion:** `social/videos/semana-1/2026-12-16-vendes-por-instagram.md`
 - **Horario objetivo:** 19:00 America/Caracas (UTC-4) — 2026-12-16T19:00:00-04:00
 
@@ -43,8 +43,8 @@ Una web propia explica qué haces, muestra tu carta o servicios y deja un botón
 
 ## Jueves 17/12 — De PDF corporativo a web local
 
-- **Video:** `social/exports/2026-12-17-de-pdf-a-web.mp4`
-- **Portada:** `social/exports/2026-12-17-de-pdf-a-web-portada.jpg`
+- **Video:** `social/exports/videos/2026-12-17-de-pdf-a-web.mp4`
+- **Portada:** `social/exports/imagenes/2026-12-17-de-pdf-a-web-portada.jpg`
 - **Guion:** `social/videos/semana-1/2026-12-17-de-pdf-a-web.md`
 - **Horario objetivo:** 19:00 America/Caracas (UTC-4) — 2026-12-17T19:00:00-04:00
 
@@ -68,8 +68,8 @@ Primero ordenamos la historia, después diseñamos y construimos. ¿Tu negocio s
 
 ## Viernes 18/12 — ¿Tu negocio necesita IA? Quizá primero ordenar un formulario
 
-- **Video:** `social/exports/2026-12-18-ia-o-formulario.mp4`
-- **Portada:** `social/exports/2026-12-18-ia-o-formulario-portada.jpg`
+- **Video:** `social/exports/videos/2026-12-18-ia-o-formulario.mp4`
+- **Portada:** `social/exports/imagenes/2026-12-18-ia-o-formulario-portada.jpg`
 - **Guion:** `social/videos/semana-1/2026-12-18-ia-o-formulario.md`
 - **Horario objetivo:** 19:00 America/Caracas (UTC-4) — 2026-12-18T19:00:00-04:00
 
@@ -93,8 +93,8 @@ Si el proceso está desordenado, la IA solo acelera el desorden. Hablemos de ord
 
 ## Sábado 19/12 — Ross Pastry: una web pensada para pedir sin mil mensajes
 
-- **Video:** `social/exports/2026-12-19-ross-pastry-demo.mp4`
-- **Portada:** `social/exports/2026-12-19-ross-pastry-demo-portada.jpg`
+- **Video:** `social/exports/videos/2026-12-19-ross-pastry-demo.mp4`
+- **Portada:** `social/exports/imagenes/2026-12-19-ross-pastry-demo-portada.jpg`
 - **Guion:** `social/videos/semana-1/2026-12-19-ross-pastry-demo.md`
 - **Horario objetivo:** 19:00 America/Caracas (UTC-4) — 2026-12-19T19:00:00-04:00
 
@@ -118,8 +118,8 @@ Carta, galería y pasos claros. Proyecto entregado por +58Studio. ¿Quieres algo
 
 ## Domingo 20/12 — Una web bonita que no explica qué vendes es solo un adorno
 
-- **Video:** `social/exports/2026-12-20-web-bonita.mp4`
-- **Portada:** `social/exports/2026-12-20-web-bonita-portada.jpg`
+- **Video:** `social/exports/videos/2026-12-20-web-bonita.mp4`
+- **Portada:** `social/exports/imagenes/2026-12-20-web-bonita-portada.jpg`
 - **Guion:** `social/videos/semana-1/2026-12-20-web-bonita.md`
 - **Horario objetivo:** 19:00 America/Caracas (UTC-4) — 2026-12-20T19:00:00-04:00
 
@@ -143,8 +143,8 @@ Responde 3 preguntas: qué haces, para quién y cómo te contactan. ¿Tu web lo 
 
 ## Lunes 21/12 — COMARDICA: dos negocios, dos caminos claros en una web
 
-- **Video:** `social/exports/2026-12-21-comardica-demo.mp4`
-- **Portada:** `social/exports/2026-12-21-comardica-demo-portada.jpg`
+- **Video:** `social/exports/videos/2026-12-21-comardica-demo.mp4`
+- **Portada:** `social/exports/imagenes/2026-12-21-comardica-demo-portada.jpg`
 - **Guion:** `social/videos/semana-1/2026-12-21-comardica-demo.md`
 - **Horario objetivo:** 19:00 America/Caracas (UTC-4) — 2026-12-21T19:00:00-04:00
 
@@ -168,8 +168,8 @@ Así organizamos el sitio corporativo bilingüe de COMARDICA: nosotros, proyecto
 
 ## Martes 22/12 — ¿Qué es una API y cómo sirve a tu negocio?
 
-- **Video:** `social/exports/2026-12-22-que-es-una-api.mp4`
-- **Portada:** `social/exports/2026-12-22-que-es-una-api-portada.jpg`
+- **Video:** `social/exports/videos/2026-12-22-que-es-una-api.mp4`
+- **Portada:** `social/exports/imagenes/2026-12-22-que-es-una-api-portada.jpg`
 - **Guion:** `social/videos/semana-1/2026-12-22-que-es-una-api.md`
 - **Horario objetivo:** 19:00 America/Caracas (UTC-4) — 2026-12-22T19:00:00-04:00
 

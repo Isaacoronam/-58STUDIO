@@ -199,8 +199,8 @@ class PreflightAndScheduleTests(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
         self.root = Path(self.tmp.name)
-        (self.root / "social" / "exports").mkdir(parents=True)
-        (self.root / "social" / "exports" / "v.mp4").write_bytes(b"video-bytes")
+        (self.root / "social" / "exports" / "videos").mkdir(parents=True)
+        (self.root / "social" / "exports" / "videos" / "v.mp4").write_bytes(b"video-bytes")
         (self.root / "social" / "publisher").mkdir(parents=True)
         self.approvals = self.root / "social" / "publisher" / "approvals.json"
         self.approvals.write_text(json.dumps({"pieces": {}}), encoding="utf-8")
@@ -220,7 +220,7 @@ class PreflightAndScheduleTests(unittest.TestCase):
         return {
             "slug": "2026-12-16-demo", "date": "2026-12-16",
             "publish_at": "2026-12-16T19:00:00-04:00", "timezone": "America/Caracas",
-            "video": "social/exports/v.mp4",
+            "video": "social/exports/videos/v.mp4",
             "captions": {"instagram": "Hablemos: more58studio@gmail.com", "tiktok": "Hablemos: more58studio@gmail.com"},
         }
 
