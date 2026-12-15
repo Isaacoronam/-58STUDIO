@@ -34,7 +34,7 @@ El usuario conserva el control de accesos, MFA, borradores y publicación. Este 
 - `audio/QA-15-12-2026.md`: medición técnica (LUFS, pico real, LRA, silencios, voz) y checklist de revisión humana.
 - `audio/cues/`: listas de eventos de sonido por pieza (entrada para Real SFX).
 - `audio/library/`: manifiestos de audios Openverse y de la música CC0 (los MP3 no se versionan).
-- `exports/videos/`: videos finales 1080×1920, H.264/yuv420p, 30 fps, AAC 48 kHz; `exports/imagenes/`: portadas JPG 1080×1920.
+- `exports/videos/`: videos finales 1080×1920, H.264/yuv420p, 30 fps, AAC 48 kHz; `exports/audios/`: audio final separado en MP3 192 kb/s, 48 kHz estéreo; `exports/imagenes/`: portadas JPG 1080×1920.
 
 ## Primera semana (16–22 dic 2026)
 

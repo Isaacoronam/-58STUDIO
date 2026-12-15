@@ -9,7 +9,8 @@ Pipeline por pieza:
   5. Real SFX `mix.py --base-audio voice-track.wav music-bed.wav --duck-music --target-lufs -14`
      mezcla voz + música (con ducking bajo la voz) + SFX, masteriza y muxa el video.
   6. FFmpeg normaliza el video a yuv420p/bt709 y escribe social/exports/videos/<slug>.mp4.
-  7. Las portadas JPG se renderizan en social/exports/imagenes/<slug>-portada.jpg.
+  7. FFmpeg extrae el audio final a MP3 192 kb/s, 48 kHz estéreo en social/exports/audios/<slug>.mp3.
+  8. Las portadas JPG se renderizan en social/exports/imagenes/<slug>-portada.jpg.
 
 Uso (Python 3.12 recomendado; FFmpeg en PATH o FFMPEG_BIN):
     python social/tools/build_audio.py [slug ...] [--refresh-voice] [--refresh-music]
@@ -30,6 +31,7 @@ REAL_SFX = Path.home() / ".agents" / "skills" / "real-sfx" / "scripts"
 WORK = ROOT / "social" / "audio" / "work"
 CUES = ROOT / "social" / "audio" / "cues"
 VIDEOS_DIR = ROOT / "social" / "exports" / "videos"
+AUDIOS_DIR = ROOT / "social" / "exports" / "audios"
 PLAN = ROOT / "social" / "audio" / "voice" / "plan.json"
 TARGET_LUFS = -14
 CEILING_DB = -1.0
@@ -203,7 +205,44 @@ def main() -> int:
         if r.returncode != 0:
             print(r.stderr[-1200:])
             raise SystemExit(f"normalización falló para {slug}")
-        print(f"[{slug}] 4/4 exportado: {final}")
+
+        print(f"[{slug}] 4/4 exportando audio MP3 separado...")
+        AUDIOS_DIR.mkdir(parents=True, exist_ok=True)
+        audio_final = AUDIOS_DIR / f"{slug}.mp3"
+        r = subprocess.run(
+            [
+                str(ffbin / "ffmpeg.exe"),
+                "-y",
+                "-loglevel",
+                "error",
+                "-i",
+                str(final),
+                "-vn",
+                "-c:a",
+                "libmp3lame",
+                "-b:a",
+                "192k",
+                "-ar",
+                "48000",
+                "-ac",
+                "2",
+                "-metadata",
+                "artist=+58Studio",
+                "-metadata",
+                f"title={slug}",
+                str(audio_final),
+            ],
+            cwd=str(ROOT),
+            env=env,
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+            errors="replace",
+        )
+        if r.returncode != 0:
+            print(r.stderr[-1200:])
+            raise SystemExit(f"exportación MP3 falló para {slug}")
+        print(f"[{slug}] exportado: {final} + {audio_final}")
     return 0
 
 
