@@ -15,6 +15,8 @@ Este archivo concentra el contexto estable para la web, el diseño, la estrategi
 - Posicionamiento: accesible, profesional, directo y orientado a resolver problemas reales.
 - Mercado de partida: Venezuela, con intención de poder atender oportunidades internacionales.
 - Audiencia: emprendedores y empresas.
+- Oferta de entrada para la etapa inicial (aprobada para la web): **“Web profesional para tu negocio”**. Software empresarial, automatización, tiendas en línea y mantenimiento se presentan como módulos o proyectos a medida que se evalúan según alcance.
+- En materiales públicos se evita “mini empresa en etapa inicial” y “desarrollo web inteligente”; se usa “desarrollo web” y una propuesta de valor concreta.
 - Contexto operativo interno conocido: etapa inicial, fundador trabajando solo y presupuesto inicial limitado. No convertir esto automáticamente en texto público ni presentarlo como debilidad; usarlo para proponer un alcance y una cadencia realistas.
 
 ## 2. Identidad visual
@@ -83,15 +85,24 @@ No supongas que todos los proyectos usarán toda la pila. Inspecciona el reposit
 
 No describas FalconSync como cliente, venta ni proyecto entregado por +58Studio. No atribuyas resultados, métricas, testimonios, clientes, presupuestos o tecnologías de estos proyectos sin inspeccionar cada web/repositorio o recibir confirmación. No uses mockups como si fueran capturas reales. Distingue capturas reales de imágenes conceptuales.
 
+**Verificación de sitios publicados (14-12-2026):**
+- COMARDICA: sitio corporativo bilingüe (ES/EN) con dos divisiones (Construcción e Ingeniería; Crude Oil Brokers), secciones de presentación, servicios, proyectos ejecutados, equipo y contacto. Capturas reales autorizadas por el usuario para la web y contenido de +58Studio.
+- Ross Pastry: sitio web de repostería artesanal en Coro, Falcón, con carta, galería, preguntas frecuentes, pasos de pedido y contacto por WhatsApp. Capturas reales autorizadas por el usuario.
+- FalconSync: proyecto académico colaborativo; se presenta sin captura y con su naturaleza claramente etiquetada.
+
 GitHub del usuario: https://github.com/Isaacoronam
 
 ## 7. Contacto y cuentas sociales
 
-- Correo destinado por el usuario a crear las cuentas de Instagram y TikTok: **more58studio@gmail.com**.
-- Trátalo como dato operativo para configuración de cuentas, no como correo público de contacto para la web, propuestas o pie de página, salvo autorización expresa.
-- No hay número de WhatsApp empresarial confirmado en este contexto. No inventes uno ni generes un `wa.me` ficticio.
-- No inventes dominio, perfiles sociales, seguidores, teléfono, dirección, RIF/razón social, registro mercantil, datos legales ni horarios.
-- El usuario desea empezar con Instagram y TikTok para contenido del rubro de sistemas y tecnología.
+- Correo **more58studio@gmail.com**: confirmado por el usuario como **contacto público** (web, CTA “Hablemos de tu proyecto”) y como correo de alta/configuración de redes. No usar como contacto público ningún otro correo no confirmado.
+- Perfiles oficiales creados por el usuario el 14-12-2026:
+  - Instagram: `https://www.instagram.com/more58studio/`
+  - TikTok: `https://www.tiktok.com/@more58studio`
+- La configuración de perfil (avatar, bio, enlaces, MFA) y el plan de contenido viven en `social/`; el usuario conserva el control de accesos y publica manualmente.
+- No hay número de WhatsApp empresarial confirmado. No inventes uno ni generes un `wa.me` o botón de WhatsApp.
+- Dominio, teléfono, dirección, RIF/razón social, registro mercantil, datos legales, horarios, seguidores y métricas: pendientes de confirmar. No inventarlos.
+- El usuario indicó que por ahora no se crearán páginas legales; su ausencia es un bloqueo obligatorio antes de publicar el sitio.
+- El usuario desea empezar con Instagram y TikTok para contenido del rubro de sistemas y tecnología, con publicación manual y aprobación previa.
 
 ## 8. Proyectos de marketing y video
 
@@ -110,3 +121,11 @@ Distingue siempre:
 - **No disponible:** dato que no se pudo verificar.
 
 No conviertas capacidades futuras en capacidades actuales. No publiques afirmaciones sobre certificaciones, equipo, volumen de clientes, años de experiencia, resultados, rankings o satisfacción sin evidencia.
+
+## 10. Estado del sitio y redes (15-12-2026)
+
+- **Web:** implementación estática local en `web/`, todavía **no publicada**. El despliegue previsto es en Vercel cuando el usuario lo autorice. Sin analítica ni cookies no esenciales.
+- **Pendientes antes de publicar:** páginas legales (aviso legal, privacidad y cookies), dominio definitivo, canonical/`og:url`/`og:image` absolutos, `sitemap.xml`, revisión legal y decisión de analítica si se instala.
+- **Redes:** cuentas `@more58studio` creadas en Instagram y TikTok. Kit de perfil, calendario y guiones en `social/`. Publicación y configuración sensible las realiza el usuario.
+- **Repositorio:** remoto `origin` → `https://github.com/Isaacoronam/-58STUDIO` (público).
+- **Referentes:** verificación de canales y patrones en `creator-benchmark.md` (revisión 14-12-2026).
