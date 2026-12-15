@@ -179,7 +179,7 @@
     "scheduler_script": "social/publisher/setup_scheduler.ps1",
     "tests": "social/publisher/tests/test_publisher.py",
     "local_home": "%LOCALAPPDATA%\\58StudioPublisher",
-    "status": "app TikTok creada y callback publicado; pendiente secreto/OAuth, app Meta, aprobaciones y tarea",
+    "status": "OAuth de TikTok Sandbox completado con token cifrado; pendiente aprobación humana para prueba privada, app Meta y revisión de TikTok",
     "timezone": "America/Caracas",
     "publish_time": "19:00",
     "tiktok_callback": "https://isaacoronam.github.io/58studio-callback/"
