@@ -4,11 +4,11 @@
 
 **Alcance:** 7 piezas verticales de +58Studio (16–22 dic 2026) con voz sintética local + cama musical CC0 + efectos de sonido.
 
-**Decisión:** narración con voz sintética (Piper TTS, `es_MX-ald-medium`), música instrumental CC0 de fondo con ducking bajo la voz y SFX reales CC0/uisfx. No se clonó ninguna voz real. No se usó música comercial ni de YouTube/TikTok.
+**Decisión:** narración con voz sintética (Piper TTS, `es_ES-davefx-medium`), música instrumental CC0 de fondo con ducking bajo la voz y SFX reales CC0/uisfx. No se clonó ninguna voz real. No se usó música comercial ni de YouTube/TikTok.
 
 ## 1. Fuentes y licencias
 
-- **Piper TTS 1.9.1 (`OHF-Voice/piper1-gpl`, MIT):** instalado fuera del repo en `C:\Users\nexxus\.local\piper-tts` (~308 MB con 3 voces). Se usó el modelo `es_MX-ald-medium` (español de México; Piper voices MIT; dataset `Ald_Mexican_Spanish_speech_dataset`, Unlicense) con `length_scale 0.95` y `sentence_silence 0.08`. Voz 100 % sintética y local, sin clonación. Muestras y notas en `social/audio/voice/README.md`.
+- **Piper TTS 1.9.1 (`OHF-Voice/piper1-gpl`, MIT):** instalado fuera del repo en `C:\Users\nexxus\.local\piper-tts` (~308 MB con 3 voces). Se usó el modelo `es_ES-davefx-medium` (español de España; Piper voices MIT; dataset `OHF-Voice/voice-datasets`, CC0) con `length_scale 0.92` y `sentence_silence 0.08`. Voz 100 % sintética y local, sin clonación. Muestras y notas en `social/audio/voice/README.md`.
 - **Música de fondo:** «Unpretentious Reveal (no drums)» de Drakensson (`CC0 1.0`), fuente freesound: https://freesound.org/people/Drakensson/sounds/529381. Archivo local `social/audio/library/music/unpretentious-reveal-no-drums.mp3` (MP3 no versionado). Se usa como cama instrumental, recortada con fades y normalizada a −22 LUFS antes del ducking. No exige atribución por ser CC0; se acredita cortesía.
 - **Openverse / Freesound (biblioteca local `social/audio/library/openverse/`):** grabaciones **CC0 1.0**. Se usaron para whooshes/transiciones, impactos, cámara y papel. Los MP3 no se versionan; sí los manifiestos y estos créditos.
 - **uisfx (`studio` pack):** 78 cues de interfaz CC0; código MIT. Se usaron `select`, `press`, `progress-step` y `notification` para pops, clics, ticks y chime.
@@ -93,7 +93,7 @@
 
 ## 5. Voz sintética y guiones
 
-- Modelo: `es_MX-ald-medium` (Piper TTS 1.9.1 local, fuera del repo). Reporte de duración y márgenes: `social/audio/voice/report.json`.
+- Modelo: `es_ES-davefx-medium` (Piper TTS 1.9.1 local, fuera del repo). Reporte de duración y márgenes: `social/audio/voice/report.json`.
 - Guiones hablados y subtítulos: `social/videos/scenes/videos-data.js` (`voice.segments`), exportados a `social/audio/voice/plan.json`.
 - Carácter sintético declarado: no imita la voz de una persona real; el usuario autorizó voz sintética al no poder grabar la suya.
 
@@ -106,4 +106,4 @@
 
 ## 7. Créditos sugeridos (cortesía; no obligatorios)
 
-«Voz sintética: Piper TTS (es_MX-ald-medium). Música: «Unpretentious Reveal (no drums)» de Drakensson (CC0 1.0). SFX CC0 de Freesound/Openverse, uisfx CC0 y mezcla Real SFX.»
+«Voz sintética: Piper TTS (es_ES-davefx-medium). Música: «Unpretentious Reveal (no drums)» de Drakensson (CC0 1.0). SFX CC0 de Freesound/Openverse, uisfx CC0 y mezcla Real SFX.»

@@ -1,8 +1,8 @@
 {
   "generated_by": "social/tools/build_voice_plan.js",
   "config": {
-    "model": "es_MX-ald-medium",
-    "lengthScale": 0.95,
+    "model": "es_ES-davefx-medium",
+    "lengthScale": 0.92,
     "lead": 0.12,
     "sentenceSilence": 0.08
   },

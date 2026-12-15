@@ -159,7 +159,7 @@
       "samples_manifest": "social/audio/voice/samples/manifest.json",
       "plan": "social/audio/voice/plan.json",
       "report": "social/audio/voice/report.json",
-      "default_model": "es_MX-ald-medium",
+      "default_model": "es_ES-davefx-medium",
       "install_dir": "C:\\Users\\nexxus\\.local\\piper-tts",
       "size_mb": 308.5
     },

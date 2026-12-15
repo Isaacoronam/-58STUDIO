@@ -5,7 +5,7 @@
     {
       "id": "es_MX-ald-medium",
       "label": "Voz A · México · media",
-      "status": "default",
+      "status": "alternative",
       "sample": "samples/muestra-es_MX-ald-medium.mp3",
       "duration_seconds": 12.4,
       "model_size_mb": 60.3,
@@ -25,7 +25,7 @@
     {
       "id": "es_ES-davefx-medium",
       "label": "Voz C · España · media",
-      "status": "alternative",
+      "status": "default",
       "sample": "samples/muestra-es_ES-davefx-medium.mp3",
       "duration_seconds": 10.4,
       "model_size_mb": 60.3,

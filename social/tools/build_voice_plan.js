@@ -17,7 +17,7 @@ const window = {};
 new Function("window", fs.readFileSync(DATA_FILE, "utf8"))(window);
 const VIDEOS = window.VIDEOS || {};
 const config = Object.assign(
-  { model: "es_MX-ald-medium", lengthScale: 0.95, lead: 0.12, sentenceSilence: 0.22 },
+  { model: "es_ES-davefx-medium", lengthScale: 0.92, lead: 0.12, sentenceSilence: 0.08 },
   window.VOICE_CONFIG || {}
 );
 

@@ -1,63 +1,63 @@
 {
-  "model": "es_MX-ald-medium",
+  "model": "es_ES-davefx-medium",
   "piper_executable": "C:\\Users\\nexxus\\.local\\piper-tts\\venv\\Scripts\\piper.exe",
-  "length_scale": 0.95,
+  "length_scale": 0.92,
   "lead": 0.12,
   "videos": {
     "2026-12-16-vendes-por-instagram": {
-      "model": "es_MX-ald-medium",
-      "length_scale": 0.95,
-      "voice_total_seconds": 26.176,
+      "model": "es_ES-davefx-medium",
+      "length_scale": 0.92,
+      "voice_total_seconds": 22.798,
       "words": 62,
-      "min_margin": 0.148,
+      "min_margin": 0.254,
       "voice_track": "social/audio/work/2026-12-16-vendes-por-instagram/voice-track.wav"
     },
     "2026-12-17-de-pdf-a-web": {
-      "model": "es_MX-ald-medium",
-      "length_scale": 0.95,
-      "voice_total_seconds": 24.959,
+      "model": "es_ES-davefx-medium",
+      "length_scale": 0.92,
+      "voice_total_seconds": 20.234,
       "words": 59,
-      "min_margin": 0.138,
+      "min_margin": 0.949,
       "voice_track": "social/audio/work/2026-12-17-de-pdf-a-web/voice-track.wav"
     },
     "2026-12-18-ia-o-formulario": {
-      "model": "es_MX-ald-medium",
-      "length_scale": 0.95,
-      "voice_total_seconds": 26.908,
+      "model": "es_ES-davefx-medium",
+      "length_scale": 0.92,
+      "voice_total_seconds": 24.18,
       "words": 63,
-      "min_margin": 0.317,
+      "min_margin": 0.172,
       "voice_track": "social/audio/work/2026-12-18-ia-o-formulario/voice-track.wav"
     },
     "2026-12-19-ross-pastry-demo": {
-      "model": "es_MX-ald-medium",
-      "length_scale": 0.95,
-      "voice_total_seconds": 27.849,
+      "model": "es_ES-davefx-medium",
+      "length_scale": 0.92,
+      "voice_total_seconds": 22.764,
       "words": 69,
-      "min_margin": 0.245,
+      "min_margin": 0.287,
       "voice_track": "social/audio/work/2026-12-19-ross-pastry-demo/voice-track.wav"
     },
     "2026-12-20-web-bonita": {
-      "model": "es_MX-ald-medium",
-      "length_scale": 0.95,
-      "voice_total_seconds": 22.861,
+      "model": "es_ES-davefx-medium",
+      "length_scale": 0.92,
+      "voice_total_seconds": 18.774,
       "words": 67,
-      "min_margin": 0.171,
+      "min_margin": 0.786,
       "voice_track": "social/audio/work/2026-12-20-web-bonita/voice-track.wav"
     },
     "2026-12-21-comardica-demo": {
-      "model": "es_MX-ald-medium",
-      "length_scale": 0.95,
-      "voice_total_seconds": 27.545,
+      "model": "es_ES-davefx-medium",
+      "length_scale": 0.92,
+      "voice_total_seconds": 24.016,
       "words": 62,
-      "min_margin": 0.145,
+      "min_margin": 0.405,
       "voice_track": "social/audio/work/2026-12-21-comardica-demo/voice-track.wav"
     },
     "2026-12-22-que-es-una-api": {
-      "model": "es_MX-ald-medium",
-      "length_scale": 0.95,
-      "voice_total_seconds": 23.483,
+      "model": "es_ES-davefx-medium",
+      "length_scale": 0.92,
+      "voice_total_seconds": 21.521,
       "words": 67,
-      "min_margin": 0.226,
+      "min_margin": 0.775,
       "voice_track": "social/audio/work/2026-12-22-que-es-una-api/voice-track.wav"
     }
   }

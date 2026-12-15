@@ -22,7 +22,7 @@ fs.mkdirSync(OUT_PUBLISHER, { recursive: true });
 const window = {};
 new Function("window", fs.readFileSync(DATA_FILE, "utf8"))(window);
 const VIDEOS = window.VIDEOS;
-const VOICE_CONFIG = window.VOICE_CONFIG || { model: "es_MX-ald-medium", lengthScale: 0.95 };
+const VOICE_CONFIG = window.VOICE_CONFIG || { model: "es_ES-davefx-medium", lengthScale: 0.92 };
 const PUBLISH_OFFSET = "-04:00";
 const PUBLISH_TIME = "19:00:00";
 

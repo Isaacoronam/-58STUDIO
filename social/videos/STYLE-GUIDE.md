@@ -74,10 +74,10 @@ El video aportado es una pieza vertical de 57,5 s, con fondo casi negro y un sol
 
 ## 7. Audio
 
-- **Voz sintética local:** Piper TTS 1.9.1 (MIT) con el modelo `es_MX-ald-medium` por defecto, instalado fuera del repo. No se clona la voz del fundador ni de terceros. El guion hablado y los subtítulos viven en `videos-data.js` (`window.VOICE_CONFIG` y `voice.segments`); se sintetiza por escena con `build_voice.py`, que verifica que la voz quepa antes del corte. Muestras para elegir voz en `social/audio/voice/muestras-voces.html`.
+- **Voz sintética local:** Piper TTS 1.9.1 (MIT) con el modelo fijo `es_ES-davefx-medium` (elegido por el usuario, usado siempre), instalado fuera del repo. No se clona la voz del fundador ni de terceros. El guion hablado y los subtítulos viven en `videos-data.js` (`window.VOICE_CONFIG` y `voice.segments`); se sintetiza por escena con `build_voice.py`, que verifica que la voz quepa antes del corte. Muestras de referencia en `social/audio/voice/muestras-voces.html`.
 - **Música:** cama instrumental continua con licencia **CC0 / dominio público / CC BY** (semana 1: «Unpretentious Reveal (no drums)» de Drakensson, CC0 1.0). Se recorta con fades y se mezcla a bajo nivel con ducking bajo la voz. Nunca música comercial, de YouTube ni tendencias de TikTok dentro del archivo.
 - **SFX:** whoosh en cada cambio de escena, pop/tick en aparición de elemento, impacto suave en titular/cierre y tono breve en CTA; sonidos reales de Openverse CC0/uisfx colocados con Real SFX, sin tapar la voz.
-- **Mezcla y máster:** voz + música con ducking + SFX; objetivo **~−14 LUFS integrados y pico real ≤ −1 dBTP**, sin silencios largos (medido con `silencedetect`). En la semana 1: −14,0 a −14,1 LUFS, −1,1 a −1,4 dBTP, sin silencios > 0,8 s.
+- **Mezcla y máster:** voz + música con ducking + SFX; objetivo **~−14 LUFS integrados y pico real ≤ −1 dBTP**, sin silencios largos (medido con `silencedetect`). En la semana 1: −14,3 a −14,5 LUFS, −1,2 a −1,4 dBTP, sin silencios > 0,8 s.
 - **Trazabilidad:** guiones y plan en `social/audio/voice/plan.json`; reporte de voz en `social/audio/voice/report.json`; créditos y licencias en `social/audio/CREDITS.md`; medición en `social/audio/QA-15-12-2026.md`.
 
 ## 8. Portada y publicación

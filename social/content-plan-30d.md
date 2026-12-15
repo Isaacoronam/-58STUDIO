@@ -31,7 +31,7 @@
 - **Duración:** 26,2–30,0 s con voz sintética; una sola idea por pieza.
 - **Formato:** vertical 1080×1920, H.264/yuv420p, 30 fps, AAC 48 kHz estéreo, con subtítulos cinéticos, Chamibot como anfitrión y narración con voz sintética local.
 - **Estilo obligatorio:** `social/videos/STYLE-GUIDE.md`.
-- **Audio:** voz sintética Piper TTS local (`es_MX-ald-medium`) + cama musical CC0 («Unpretentious Reveal (no drums)» de Drakensson) con ducking + SFX CC0/uisfx; mezcla a ~−14 LUFS y pico ≤ −1 dBTP, sin silencios largos. Créditos en `social/audio/CREDITS.md`; QA en `social/audio/QA-15-12-2026.md`.
+- **Audio:** voz sintética Piper TTS local (`es_ES-davefx-medium`) + cama musical CC0 («Unpretentious Reveal (no drums)» de Drakensson) con ducking + SFX CC0/uisfx; mezcla a ~−14 LUFS y pico ≤ −1 dBTP, sin silencios largos. Créditos en `social/audio/CREDITS.md`; QA en `social/audio/QA-15-12-2026.md`.
 - **CTA único por pieza:** normalmente “Hablemos de tu proyecto” → `more58studio@gmail.com`; en piezas educativas puede usarse seguimiento, sin mezclar dos CTA.
 - **Publicación:** manual mientras no se completen apps/OAuth; `social/publisher/` deja preparada la API oficial gratuita de TikTok e Instagram con aprobación humana en `approvals.json`. Captions y checklists en `social/drafts/semana-1.md`.
 

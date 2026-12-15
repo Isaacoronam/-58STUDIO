@@ -5,7 +5,7 @@
 - **Duración:** 29,0 s
 - **Video:** `social/exports/videos/2026-12-16-vendes-por-instagram.mp4`
 - **Portada:** `social/exports/imagenes/2026-12-16-vendes-por-instagram-portada.jpg`
-- **Voz:** Piper TTS 1.9.1 local, modelo `es_MX-ald-medium` (length_scale 0.95); guion hablado alineado a las escenas.
+- **Voz:** Piper TTS 1.9.1 local, modelo `es_ES-davefx-medium` (length_scale 0.92); guion hablado alineado a las escenas.
 - **Música:** «Unpretentious Reveal (no drums)» de Drakensson (CC0 1.0), cama instrumental con ducking bajo la voz.
 - **SFX:** biblioteca Openverse CC0 + uisfx CC0 colocados con Real SFX.
 - **Estado:** borrador; requiere revisión humana antes de aprobar o publicar.

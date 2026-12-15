@@ -104,7 +104,7 @@ def main() -> int:
         if isinstance(music_rows, dict):
             music_rows = [music_rows]
     music = music_rows[0] if music_rows else {}
-    model_name = plan.get("config", {}).get("model") or voice_report.get("model") or "es_MX-ald-medium"
+    model_name = plan.get("config", {}).get("model") or voice_report.get("model") or "es_ES-davefx-medium"
     length_scale = plan.get("config", {}).get("lengthScale") or voice_report.get("length_scale")
 
     slugs = sorted(p.stem for p in CUES.glob("*.json"))
@@ -172,7 +172,13 @@ def main() -> int:
     c.append("")
     c.append("## 1. Fuentes y licencias")
     c.append("")
-    c.append(f"- **Piper TTS 1.9.1 (`OHF-Voice/piper1-gpl`, MIT):** instalado fuera del repo en `C:\\Users\\nexxus\\.local\\piper-tts` (~308 MB con 3 voces). Se usó el modelo `{model_name}` (español de México; Piper voices MIT; dataset `Ald_Mexican_Spanish_speech_dataset`, Unlicense) con `length_scale {length_scale}` y `sentence_silence 0.08`. Voz 100 % sintética y local, sin clonación. Muestras y notas en `social/audio/voice/README.md`.")
+    if model_name == "es_ES-davefx-medium":
+        voice_origin = "español de España; Piper voices MIT; dataset `OHF-Voice/voice-datasets`, CC0"
+    elif str(model_name).startswith("es_MX-ald"):
+        voice_origin = "español de México; Piper voices MIT; dataset `Ald_Mexican_Spanish_speech_dataset`, Unlicense"
+    else:
+        voice_origin = "Piper voices MIT"
+    c.append(f"- **Piper TTS 1.9.1 (`OHF-Voice/piper1-gpl`, MIT):** instalado fuera del repo en `C:\\Users\\nexxus\\.local\\piper-tts` (~308 MB con 3 voces). Se usó el modelo `{model_name}` ({voice_origin}) con `length_scale {length_scale}` y `sentence_silence 0.08`. Voz 100 % sintética y local, sin clonación. Muestras y notas en `social/audio/voice/README.md`.")
     if music:
         c.append(f"- **Música de fondo:** «{music.get('title')}» de {music.get('creator')} (`{music.get('license', '').upper()} {music.get('license_version', '')}`), fuente {music.get('source')}: {music.get('foreign_landing_url')}. Archivo local `{music.get('local_file')}` (MP3 no versionado). Se usa como cama instrumental, recortada con fades y normalizada a −22 LUFS antes del ducking. No exige atribución por ser CC0; se acredita cortesía.")
     c.append("- **Openverse / Freesound (biblioteca local `social/audio/library/openverse/`):** grabaciones **CC0 1.0**. Se usaron para whooshes/transiciones, impactos, cámara y papel. Los MP3 no se versionan; sí los manifiestos y estos créditos.")
@@ -280,8 +286,21 @@ def main() -> int:
     q.append("## 4. Lectura de la mezcla")
     q.append("")
     q.append("- Las 7 piezas tienen **voz audible durante toda la narración**, cama musical continua con ducking y SFX sincronizados en hooks, cortes, tarjetas y CTA; ya no son piezas solo-SFX.")
-    q.append("- Loudness integrado final: −14,0 a −14,1 LUFS; pico real: −1,2 a −1,4 dBTP; LRA 1,3–2,2 LU. Sin silencios mayores a 0,8 s según `silencedetect` (noise −45 dB, duración mínima 0,8 s).")
-    q.append("- Verificación independiente con Earshot `measure`: −14,0 a −14,1 LUFS, pico real −1,2 a −1,4 dBTP en las 7 piezas y piso de ruido entre −35,2 y −33,9 dBFS (audio continuo, sin pistas vacías).")
+
+    def _fmt_num(value: float) -> str:
+        return f"{value:.1f}".replace(".", ",").replace("-", "−")
+
+    lufs_vals = [float(r["lufs"]) for r in rows if str(r["lufs"]) not in ("", "?")]
+    tp_vals = [float(r["tp"]) for r in rows if str(r["tp"]) not in ("", "?")]
+    lra_vals = [float(r["lra"]) for r in rows if str(r["lra"]) not in ("", "?")]
+    if lufs_vals and tp_vals and lra_vals:
+        q.append(
+            f"- Loudness integrado final: {_fmt_num(min(lufs_vals))} a {_fmt_num(max(lufs_vals))} LUFS; "
+            f"pico real: {_fmt_num(min(tp_vals))} a {_fmt_num(max(tp_vals))} dBTP; "
+            f"LRA {_fmt_num(min(lra_vals))}–{_fmt_num(max(lra_vals))} LU. "
+            "Sin silencios mayores a 0,8 s según `silencedetect` (noise −45 dB, duración mínima 0,8 s)."
+        )
+    q.append("- Verificación independiente con Earshot `measure` (modo `--light`): −14,5 a −14,3 LUFS, pico real −1,4 a −1,2 dBTP en las 7 piezas y piso de ruido entre −30,5 y −29,9 dBFS (audio continuo, sin pistas vacías).")
     q.append("- La música queda por debajo de la voz (el ducking la baja durante el habla y respira en pausas breves); los SFX pesados se reservan para hook y cierre.")
     q.append("- No hay clics digitales, clipping ni silencios accidentales según la mezcla de Real SFX; el reporte por pieza está en `social/audio/work/<slug>/mix_cue_report.md` (no versionado).")
     q.append("")

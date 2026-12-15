@@ -9,7 +9,7 @@
 |---|---|---|---|
 | FFmpeg + ffprobe | 9.1-full_build (winget, Gyan.FFmpeg) | LGPL/GPL según build | Render, mux, medición y conversión |
 | Piper TTS | 1.9.1 en `C:\Users\nexxus\.local\piper-tts` (fuera del repo) | MIT | Voz sintética offline en español |
-| Voces Piper | `es_MX-ald-medium` (defecto), `es_MX-ald-x_low`, `es_ES-davefx-medium` | MIT / Unlicense / CC0 | Muestras y narración |
+| Voces Piper | `es_ES-davefx-medium` (defecto y usada siempre), `es_MX-ald-medium`, `es_MX-ald-x_low` | MIT / Unlicense / CC0 | Muestras y narración |
 | Real SFX | `C:\Users\nexxus\.agents\skills\real-sfx` | MIT | Coloca SFX reales, mezcla con ducking y masteriza |
 | uisfx | `real-sfx\vendor\node_modules\uisfx` | MIT / CC0 | Sonidos de interfaz (pop, click, tick, chime) |
 | Earshot | 1.0.0, `C:\Users\nexxus\.local\bin\earshot.exe` | MIT | Disponible para auditoría/medición |
@@ -56,14 +56,14 @@ earshot measure social/exports/videos/2026-12-16-vendes-por-instagram.mp4
 ffmpeg -hide_banner -i social/exports/videos/2026-12-16-vendes-por-instagram.mp4 -af ebur128=peak=true -f null -
 ```
 
-Para cambiar de voz: edita `window.VOICE_CONFIG.model` en `videos-data.js` (o pasa `--model` a `build_voice.py`), vuelve a generar voz y audio, y renderiza de nuevo si cambian los subtítulos. Ver `social/audio/voice/README.md`.
+La voz fija usada en la semana 1 es `es_ES-davefx-medium` (`lengthScale 0.92`, `sentenceSilence 0.08`). Para cambiarla: edita `window.VOICE_CONFIG.model` en `videos-data.js` (o pasa `--model` a `build_voice.py`), vuelve a generar voz y audio, y renderiza de nuevo si cambian los subtítulos. Ver `social/audio/voice/README.md`.
 
 ## 3. Reglas de licencia
 
 - **Permitido:** CC0 1.0, Public Domain Mark, CC BY 4.0/3.0/2.5/2.0, Mixkit Free License, Pixabay Content License.
 - **Prohibido:** CC BY-NC, CC BY-ND, CC BY-SA, Sampling+, licencias personalizadas o dudosas.
 - **Preferencia:** CC0/dominio público; si se usa CC BY, crédito obligatorio.
-- **Voz:** solo sintética local autorizada o voz propia del usuario; nunca clonar voces ajenas. Semana 1: Piper `es_MX-ald-medium` (MIT/Unlicense).
+- **Voz:** solo sintética local autorizada o voz propia del usuario; nunca clonar voces ajenas. Semana 1: Piper `es_ES-davefx-medium` (MIT/CC0).
 - **Música:** solo pistas con licencia permitida dentro del archivo. Semana 1: «Unpretentious Reveal (no drums)» de Drakensson (CC0 1.0). Nunca YouTube, TikTok trends ni canciones comerciales.
 - **uisfx:** código MIT, sonidos CC0. Se acredita cortesía.
 - **Earshot / Real SFX:** MIT. Se acredita cortesía.

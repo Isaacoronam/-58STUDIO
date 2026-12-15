@@ -70,13 +70,13 @@ El usuario creó las cuentas y conserva el control de accesos, MFA, borradores y
 
 Pipeline documentado en `social/audio/README.md`:
 
-- **Piper TTS 1.9.1** (`OHF-Voice/piper1-gpl`, MIT): voz sintética offline en español (`es_MX-ald-medium` por defecto), instalada fuera del repo (`C:\Users\nexxus\.local\piper-tts`, ~308 MB con 3 voces). Muestras para elegir en `social/audio/voice/muestras-voces.html`. No se clona ninguna voz real.
+- **Piper TTS 1.9.1** (`OHF-Voice/piper1-gpl`, MIT): voz sintética offline en español; voz fija `es_ES-davefx-medium` usada siempre en las piezas, instalada fuera del repo (`C:\Users\nexxus\.local\piper-tts`, ~308 MB con 3 voces). Muestras de referencia en `social/audio/voice/muestras-voces.html`. No se clona ninguna voz real.
 - **Música CC0:** «Unpretentious Reveal (no drums)» de Drakensson (CC0 1.0), cama instrumental continua con ducking bajo la voz; manifiesto en `social/audio/library/music/manifest.json`.
 - **Real SFX** (`github.com/Clipwing/skills`): coloca sonidos reales en el fotograma exacto y mezcla voz + música + SFX; incluye uisfx CC0.
 - **Openverse** (`openverse.org`): búsqueda de audios con licencia abierta; el helper local filtra CC0, dominio público y CC BY, y rechaza NC, ND y SA.
 - **Earshot** (`github.com/Leonxlnx/earshot`, MIT): disponible para auditoría/medición.
 
-Render 1080×1920, H.264/yuv420p, 30 fps, AAC 48 kHz estéreo. Las 7 piezas de la semana 1 (26,2–30,0 s) están en `social/exports/videos/`, su audio separado en `social/exports/audios/` (MP3 192 kb/s) y sus portadas en `social/exports/imagenes/`; audio final **−14,0 a −14,1 LUFS, pico real −1,2 a −1,4 dBTP, sin silencios > 0,8 s**. Créditos en `social/audio/CREDITS.md`; QA en `social/audio/QA-15-12-2026.md`; guiones y reporte de voz en `social/audio/voice/report.json` y `social/videos/semana-1/`. No se usa música de YouTube ni audio sin licencia. La conexión a APIs oficiales está preparada en `social/publisher/` pero **sin tokens ni cuentas conectadas**: la app de TikTok ya está creada y el callback publicado; faltan Client Secret/OAuth, app de Meta, aprobación humana y, en TikTok, auditoría para publicación pública directa.
+Render 1080×1920, H.264/yuv420p, 30 fps, AAC 48 kHz estéreo. Las 7 piezas de la semana 1 (26,2–30,0 s) están en `social/exports/videos/`, su audio separado en `social/exports/audios/` (MP3 192 kb/s, 48 kHz estéreo) y sus portadas en `social/exports/imagenes/`; audio final **−14,3 a −14,5 LUFS, pico real −1,2 a −1,4 dBTP, sin silencios > 0,8 s**. Créditos en `social/audio/CREDITS.md`; QA en `social/audio/QA-15-12-2026.md`; guiones y reporte de voz en `social/audio/voice/report.json` y `social/videos/semana-1/`. No se usa música de YouTube ni audio sin licencia. La conexión a APIs oficiales está preparada en `social/publisher/`: **OAuth de TikTok Sandbox completado** con token cifrado; aún sin publicación ni cuenta de Instagram conectada (falta app de Meta, aprobación humana, prueba privada y revisión/auditoría de TikTok para publicación pública).
 
 ## Uso en OpenCode
 

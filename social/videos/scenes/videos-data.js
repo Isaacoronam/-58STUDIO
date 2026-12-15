@@ -1,7 +1,7 @@
 /* Guiones visuales, narración y captions de la primera semana (16–22 dic 2026).
    Generados para el motor player.js; cada pieza dura entre 26,2 y 30,0 s.
    La voz se sintetiza localmente con Piper TTS a partir de voice.segments. */
-window.VOICE_CONFIG = { model: "es_MX-ald-medium", lengthScale: 0.95, lead: 0.12, sentenceSilence: 0.08 };
+window.VOICE_CONFIG = { model: "es_ES-davefx-medium", lengthScale: 0.92, lead: 0.12, sentenceSilence: 0.08 };
 
 window.VIDEOS = {
   "2026-12-16-vendes-por-instagram": {
