@@ -1,6 +1,6 @@
 # Publicador local — APIs oficiales de TikTok e Instagram
 
-**Estado (15-12-2026):** código preparado y pruebas locales en seco aprobadas (18 tests). La app gratuita de TikTok for Developers ya está creada (Login Kit + Content Posting API con Direct Post) y su página de callback está publicada en https://isaacoronam.github.io/58studio-callback/ (HTTP 200). `config.json` local ya tiene el Client Key y el redirect URI; el icono 1024×1024 está en `social/assets/tiktok-app-icon-1024.png`. **Aún no hay secretos guardados, tokens, cuentas conectadas ni publicación:** falta guardar el Client Secret con `set-secret`, completar OAuth, crear la app de Meta (Instagram ya está en modo Creator, confirmado por el usuario), aprobar las piezas y, para publicación pública directa en TikTok, solicitar la auditoría de Content Posting API. Hasta entonces, la vía es la subida manual desde `social/drafts/semana-1.md`.
+**Estado (16-12-2026):** código preparado y pruebas locales en seco aprobadas (18 tests). La app gratuita de TikTok for Developers ya está creada (Login Kit + Content Posting API con Direct Post) y su página de callback está publicada en https://isaacoronam.github.io/58studio-callback/ (HTTP 200). `config.json` local ya tiene el Client Key y el redirect URI; el icono 1024×1024 está en `social/assets/tiktok-app-icon-1024.png`. El Client Secret de producción se guardó, pero TikTok rechazó el OAuth con error `client_key` porque la app sigue en **Draft**: hay que crear un **Sandbox**, añadir la cuenta como Target user y usar las credenciales propias del Sandbox (ver nota en la sección 2). **Aún no hay tokens, cuentas conectadas ni publicación.**
 
 **Objetivo:** publicar 1 video diario a las **19:00 America/Caracas (UTC-4)** desde la PC local con APIs oficiales gratuitas, previa aprobación humana semanal. Sin contraseñas, OTP, cookies ni automatización de DMs/comentarios.
 
@@ -53,6 +53,14 @@ Requisitos y pasos oficiales (verificados el 15-12-2026 en `developers.tiktok.co
 6. `publisher.py` renueva el token de acceso (2 h) con el refresh token (180 días) automáticamente; rota el refresh token en cada renovación. Si no se usa por más de 180 días, hay que repetir el OAuth.
 7. **Prueba privada primero:** deja `tiktok.privacy_level` en `"SELF_ONLY"` (valor por defecto) y publica una pieza de prueba cuando esté aprobada. Según TikTok, hasta que la app pase la auditoría de Content Posting API, las publicaciones directas quedan restringidas a visualización privada. Para publicación pública diaria hay que **solicitar la auditoría** de la app (gratuita) y, cuando la aprueben, cambiar `privacy_level` a `"PUBLIC_TO_EVERYONE"`.
 8. La API sube el MP4 directamente desde la PC (`FILE_UPLOAD`), sin necesidad de servidor público. Límite de 6 peticiones/minuto por token y topes diarios de publicación de TikTok.
+
+**Error `client_key` al iniciar sesión (app en Draft):** TikTok responde «No se pudo iniciar sesión con TikTok… client_key» si se intenta autorizar con el Client Key de **Production** mientras la app no está aprobada. Para probar sin revisión hay que usar **Sandbox**:
+
+1. En el portal de la app, cambia el toggle de **Production** a **Sandbox** y pulsa **Create Sandbox** (puedes clonar la configuración de Production). Si no aparece la opción, crea o únete a una organización en el portal.
+2. En el Sandbox, confirma Login Kit (redirect URI `https://isaacoronam.github.io/58studio-callback/`), Content Posting API con Direct Post, scopes `user.info.basic` y `video.publish`, y pulsa **Apply changes**.
+3. En **Sandbox settings → Target users**, añade la cuenta de TikTok que va a autorizar (inicia sesión y acepta los términos de desarrollador). Puede tardar hasta 1 hora en mostrarse.
+4. Copia el **Client Key y Client Secret del Sandbox**: son distintos a los de Production (el Client Key de Sandbox suele empezar por `sb`). Actualiza `tiktok.client_key` en `config.json` y guarda el secreto de Sandbox con `set-secret tiktok_client_secret` (sobrescribe el de Production).
+5. Repite `auth-url tiktok` → autorizar → `auth-exchange`. En Sandbox solo se puede publicar en privado (`SELF_ONLY`) y para los Target users; cuando la app sea aprobada y esté **Live**, vuelve a las credenciales de Production y repite OAuth.
 
 **Datos de la app en el portal de TikTok (`+58Studio`):**
 
