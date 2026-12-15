@@ -4,4 +4,14 @@ node_modules/
 .DS_Store
 .venv/
 social/frames/
+social/audio/work/
+social/audio/mix/
+social/audio/library/**/*.mp3
+social/audio/library/**/*.wav
+social/audio/library/**/*.ogg
+social/audio/library/**/*.flac
+social/audio/library/**/*.m4a
 
+
+__pycache__/
+*.pyc

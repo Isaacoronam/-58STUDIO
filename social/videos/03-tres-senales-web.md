@@ -1,8 +1,8 @@
 # Video 03 — 3 señales de que tu negocio necesita una web
 
-**Estado:** borrador renderizado (sin voz ni música): `social/exports/03-tres-senales-web-borrador.mp4` y portada `03-tres-senales-web-portada.jpg`. Pendiente de aprobación del usuario y publicación manual.  
-**Pilar:** Educar / Resolver.  
-**Duración objetivo:** 30–35 segundos.  
+**Estado:** video final con audio (34 s) en `social/exports/03-tres-senales-web.mp4` + portada `03-tres-senales-web-portada.jpg`. Borrador visual sin audio: `03-tres-senales-web-borrador.mp4`. Pendiente de revisión auditiva, aprobación del usuario y publicación manual.
+**Pilar:** Educar / Resolver.
+**Duración objetivo:** 30–35 segundos.
 **Formato:** vertical 1080×1920, escenas tipográficas propias + ejemplos; voz en off opcional con voz propia.
 
 ## Objetivo y público
@@ -87,7 +87,7 @@ Una web bien organizada facilita que el cliente entienda y decida.
 
 - [ ] Todas las escenas e iconos son propios; sin capturas ni logos de terceros.
 - [ ] Sin estadísticas, porcentajes, testimonios ni promesas de resultados.
-- [ ] Sin música de terceros dentro del video; audio opcional desde biblioteca oficial de la plataforma.
+- [x] Efectos de sonido con licencia documentada en `social/audio/CREDITS.md`; sin música de terceros.
 - [ ] Texto legible en móvil, buen contraste y dentro de zonas seguras.
 - [ ] Subtítulos revisados (tildes, puntuación, nombres).
 - [ ] Caption y hashtags revisados; un solo CTA.

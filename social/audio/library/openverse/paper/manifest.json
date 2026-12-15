@@ -1,0 +1,27 @@
+[
+  {
+    "id": "ae81dc37-a10f-46f3-8619-9af22a898885",
+    "title": "Page Turn",
+    "creator": "davidbain",
+    "license": "cc0",
+    "license_version": "1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "freesound",
+    "provider": "freesound",
+    "foreign_landing_url": "https://freesound.org/people/davidbain/sounds/136778",
+    "url": "https://cdn.freesound.org/previews/136/136778_2207512-hq.mp3",
+    "filesize": 43985,
+    "filetype": "mp3",
+    "attribution": "\"Page Turn\" by davidbain is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+    "tags": [
+      "flip",
+      "page",
+      "paper",
+      "turn"
+    ],
+    "local_file": "social\\audio\\library\\openverse\\paper\\Page-Turn.mp3",
+    "downloaded_at": "2026-12-15T02:07:54-0400",
+    "duration_ms": 1975,
+    "duration_seconds": 1.975
+  }
+]

@@ -1,8 +1,8 @@
 # Video 02 — COMARDICA: dos negocios, dos caminos claros
 
-**Estado:** borrador renderizado (sin voz ni música): `social/exports/02-comardica-borrador.mp4` y portada `02-comardica-portada.jpg`. Pendiente de aprobación del usuario y publicación manual.  
-**Pilar:** Demostrar (proyecto entregado).  
-**Duración objetivo:** 30–32 segundos.  
+**Estado:** video final con audio (31,2 s) en `social/exports/02-comardica.mp4` + portada `02-comardica-portada.jpg`. Borrador visual sin audio: `02-comardica-borrador.mp4`. Pendiente de revisión auditiva, aprobación del usuario y publicación manual.
+**Pilar:** Demostrar (proyecto entregado).
+**Duración objetivo:** 30–32 segundos.
 **Formato:** vertical 1080×1920, captura de pantalla real + texto en pantalla; voz en off opcional con voz propia.
 
 ## Objetivo y público
@@ -85,7 +85,7 @@ COMARDICA, proyecto web entregado por +58Studio, es un buen ejemplo:
 - [ ] Capturas de sitio público autorizadas por el usuario.
 - [ ] Etiqueta “Proyecto entregado” visible durante la demo.
 - [ ] Sin PII, conversaciones privadas ni close-ups innecesarios de teléfonos/correos.
-- [ ] Sin música de terceros dentro del video; audio opcional desde biblioteca oficial de la plataforma.
+- [x] Efectos de sonido con licencia documentada en `social/audio/CREDITS.md`; sin música de terceros.
 - [ ] Sin afirmaciones de resultados, ventas, clientes nuevos ni plazos/precios.
 - [ ] Texto en pantalla legible en móvil y dentro de zonas seguras.
 - [ ] Caption y hashtags revisados; un solo CTA.

@@ -1,16 +1,75 @@
 {
   "created_at": "2026-12-14",
-  "skill_id": "58studio-business-suite",
-  "environments": [
-    "OpenCode"
+  "updated_at": "2026-12-15",
+  "environment": "OpenCode",
+  "skills": [
+    ".opencode/skills/58studio-business-suite/SKILL.md",
+    ".opencode/skills/openverse-audio/SKILL.md"
   ],
-  "skill_path": ".opencode/skills/58studio-business-suite/SKILL.md",
-  "subagent": "unidad-02-diseno",
-  "subagent_path": ".opencode/agents/unidad-02-diseno.md",
+  "agents": [
+    ".opencode/agents/auditor.md",
+    ".opencode/agents/unidad-02-analisis.md",
+    ".opencode/agents/unidad-02-arquitectura.md",
+    ".opencode/agents/unidad-02-diseno.md",
+    ".opencode/agents/unidad-02-modelado.md",
+    ".opencode/agents/unidad-03-desarrollo.md",
+    ".opencode/agents/unidad-04-pruebas.md",
+    ".opencode/agents/unidad-05-documentacion.md",
+    ".opencode/agents/unidad-06-despliegue.md",
+    ".opencode/agents/unidad-07-soporte-seguridad.md"
+  ],
   "source_pdf": "shared/58studio-growth/assets/source-documents/Presentacion_Corporativa_58Studio.pdf",
   "brand_assets": [
     "shared/58studio-growth/assets/brand/logotipo-58studio-original.png",
-    "shared/58studio-growth/assets/brand/isotipo-58-original.png"
+    "shared/58studio-growth/assets/brand/isotipo-58-original.png",
+    "shared/58studio-growth/assets/brand/logotipo-58code.png",
+    "shared/58studio-growth/assets/brand/logotipo-58visual.png",
+    "web/assets/brand/logotipo-58studio.png",
+    "web/assets/brand/logotipo-58studio.webp",
+    "web/assets/brand/logotipo-58code.png",
+    "web/assets/brand/logotipo-58code.webp",
+    "web/assets/brand/logotipo-58visual.png",
+    "web/assets/brand/logotipo-58visual.webp",
+    "web/assets/brand/favicon.ico",
+    "web/assets/brand/favicon-32.png",
+    "web/assets/brand/apple-touch-icon.png",
+    "web/assets/brand/icon-192.png",
+    "web/assets/brand/icon-512.png",
+    "web/assets/team/isaac-martinez.webp"
   ],
-  "note": "Configuración local del proyecto para OpenCode. El subagente de diseño puede copiarse al directorio global de agentes como se documenta en README.md."
+  "references": [
+    "shared/58studio-growth/references/company-profile.md",
+    "shared/58studio-growth/references/brand-guidelines.md",
+    "shared/58studio-growth/references/founder-profile.md",
+    "shared/58studio-growth/references/business-strategy-advisor.md",
+    "shared/58studio-growth/references/creator-benchmark.md",
+    "shared/58studio-growth/references/research-sources.md",
+    "shared/58studio-growth/references/social-marketing-playbook.md",
+    "shared/58studio-growth/references/ux-principles.md",
+    "shared/58studio-growth/references/web-quality-gate.md"
+  ],
+  "audio": {
+    "documentation": "social/audio/README.md",
+    "credits": "social/audio/CREDITS.md",
+    "qa": "social/audio/QA-15-12-2026.md",
+    "openverse_helper": "social/audio/openverse_audio.py",
+    "cues": [
+      "social/audio/cues/01-ross-pastry.json",
+      "social/audio/cues/02-comardica.json",
+      "social/audio/cues/03-tres-senales-web.json"
+    ],
+    "exports": [
+      "social/exports/01-ross-pastry.mp4",
+      "social/exports/02-comardica.mp4",
+      "social/exports/03-tres-senales-web.mp4"
+    ],
+    "tools": [
+      "Earshot 1.0.0",
+      "FFmpeg 9.1-full_build",
+      "Real SFX (Clipwing skills)",
+      "uisfx CC0",
+      "Openverse API"
+    ]
+  },
+  "note": "Kit local para OpenCode. Los originales de marca no se modifican; los derivados transparentes se documentan en brand-guidelines.md. No incluye credenciales, CV ni datos privados."
 }

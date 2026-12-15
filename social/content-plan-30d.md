@@ -1,8 +1,8 @@
 # Plan de contenido — primeros 30 días
 
-**Marca:** +58Studio / +58CODE  
-**Canales:** Instagram `@more58studio` y TikTok `@more58studio`  
-**Fecha de preparación:** 14-12-2026  
+**Marca:** +58Studio / +58CODE
+**Canales:** Instagram `@more58studio` y TikTok `@more58studio`
+**Fecha de preparación:** 15-12-2026
 **Estado:** propuesta de trabajo; cada pieza requiere aprobación y publicación manual del usuario.
 
 ## 1. Objetivo y público
@@ -23,18 +23,19 @@
 ## 3. Cadencia y formato (hipótesis inicial)
 
 - **2–3 videos verticales por semana** durante 30 días (empezar con 2 si la semana se complica; mejor sostener el ritmo que prometer de más).
+- **Primeras fechas confirmadas:** 01 Ross Pastry el jueves 17-12-2026 (si la QA de audio se retrasa, viernes 18); 02 COMARDICA el sábado 19-12-2026; 03 Tres señales el martes 22-12-2026. La publicación es manual y requiere aprobación del usuario.
 - Duración objetivo: **25–40 segundos**; hook claro en los primeros 3 segundos, una sola idea por pieza.
 - Formato: captura real o escena propia + texto en pantalla legible + subtítulos; voz real del fundador recomendada, o versión sin voz con texto en pantalla mientras se graba.
-- Sin música de terceros dentro del video; si se añade audio, tomarlo de la biblioteca oficial de la plataforma al publicar.
+- El video final ya lleva efectos de sonido licenciados (ver `audio/CREDITS.md`); no se añade música de terceros. Si el usuario añade música al publicar, debe ser de la biblioteca oficial de la plataforma.
 - CTA único por pieza: “Hablemos de tu proyecto” → `more58studio@gmail.com` (o “Sígueme para más contenido práctico” solo en piezas de pura educación, sin mezclar dos CTA).
 
 ## 4. Calendario propuesto de 30 días (12 piezas)
 
 | # | Semana | Pilar | Título de trabajo | Ángulo / hook | Activos | CTA | Patrón de referencia (no copiar) | Estado |
 |---|---|---|---|---|---|---|---|---|
-| 01 | 1 | Demostrar | Ross Pastry: así se organiza una web para pedir por WhatsApp | “Así se ve una web pensada para que el cliente pida sin escribir mil mensajes” | Capturas/recorrido real de `rosspastry.vercel.app`; guion `videos/01-ross-pastry.md` | Escríbenos: `more58studio@gmail.com` | `@skadia.labs` (concepto → valor), `@capazeroo` (recorrido visual) | Borrador renderizado en `exports/` |
-| 02 | 1 | Demostrar | COMARDICA: dos negocios, dos caminos claros en una web | “Una empresa con dos divisiones necesita que el visitante entienda en segundos dónde entrar” | Capturas/recorrido real de `comardicaweb.vercel.app`; guion `videos/02-comardica.md` | Escríbenos: `more58studio@gmail.com` | `@skadia.labs`, `@sebas.soto222` (mostrar decisiones reales) | Borrador renderizado en `exports/` |
-| 03 | 1 | Educar / Resolver | 3 señales de que tu negocio necesita una web (aunque venda por Instagram) | “Vendes por Instagram, ¿y si mañana te buscan en Google?” | Escenas propias con tipografía y ejemplos; guion `videos/03-tres-senales-web.md` | Escríbenos: `more58studio@gmail.com` | `@soyenriquerocha` / `@miguebaenaia` (problema → pasos), sin FOMO | Borrador renderizado en `exports/` |
+| 01 | 1 | Demostrar | Ross Pastry: así se organiza una web para pedir por WhatsApp | “Así se ve una web pensada para que el cliente pida sin escribir mil mensajes” | Capturas/recorrido real de `rosspastry.vercel.app`; guion `videos/01-ross-pastry.md` | Escríbenos: `more58studio@gmail.com` | `@skadia.labs` (concepto → valor), `@capazeroo` (recorrido visual) | Video con audio listo; pendiente revisión auditiva y aprobación. Publicación prevista: jue 17-12-2026 (o vie 18 si se retrasa la QA) |
+| 02 | 1 | Demostrar | COMARDICA: dos negocios, dos caminos claros en una web | “Una empresa con dos divisiones necesita que el visitante entienda en segundos dónde entrar” | Capturas/recorrido real de `comardicaweb.vercel.app`; guion `videos/02-comardica.md` | Escríbenos: `more58studio@gmail.com` | `@skadia.labs`, `@sebas.soto222` (mostrar decisiones reales) | Video con audio listo; pendiente revisión auditiva y aprobación. Publicación prevista: sáb 19-12-2026 |
+| 03 | 1 | Educar / Resolver | 3 señales de que tu negocio necesita una web (aunque venda por Instagram) | “Vendes por Instagram, ¿y si mañana te buscan en Google?” | Escenas propias con tipografía y ejemplos; guion `videos/03-tres-senales-web.md` | Escríbenos: `more58studio@gmail.com` | `@soyenriquerocha` / `@miguebaenaia` (problema → pasos), sin FOMO | Video con audio listo; pendiente revisión auditiva y aprobación. Publicación prevista: mar 22-12-2026 |
 | 04 | 2 | Educar | ¿Qué es una API y cómo serviría a tu negocio? | “Cada vez que tu negocio conecta dos herramientas, hay una API trabajando” | Escena propia con diagrama simple (formulario → sistema → aviso) | Escríbenos: `more58studio@gmail.com` | `@skadia.labs` (serie “concepto técnico → valor de negocio”) | Propuesto |
 | 05 | 2 | Resolver | ¿Web, sistema o automatización? Cómo saber por dónde empezar | “No todo negocio necesita un sistema a medida; a veces el problema es no tener web” | Escena propia comparando 3 necesidades reales (sin precios) | Escríbenos: `more58studio@gmail.com` | `@adrianviverosopticas` (hablarle a un nicho concreto), `@iamjotaele` (operación) | Propuesto |
 | 06 | 2 | Educar | Tres cosas que tu web debe dejar claras antes de que te escriban | “Si tu web no responde esto, el cliente se va a otra parte” | Capturas propias de la web de +58Studio o recursos gráficos propios | Escríbenos: `more58studio@gmail.com` | `@soydianatech` (explicar simple), `@maricarmen.dev` (profundidad adaptada) | Propuesto |
@@ -56,7 +57,7 @@
 5. Capturas/grabaciones propias: revisar que no haya datos privados ni PII.
 6. Caption distinta para TikTok e Instagram, hashtags pocos y pertinentes.
 7. Checklist de derechos y revisión humana.
-8. Render vertical 1080×1920 (sin música de terceros) → `exports/`.
+8. Render vertical 1080×1920 y diseño de audio con Earshot/Real SFX/Openverse → `exports/`. Documentar créditos en `social/audio/CREDITS.md` y revisar loudness/sincronía.
 9. Aprobación del usuario → publicación manual → registro de métricas.
 
 ## 6. Métricas y aprendizaje
@@ -75,8 +76,8 @@ Preguntas de análisis: ¿qué hook retuvo más?, ¿qué pieza generó guardados
 
 | Pieza | Versión | Guion aprobado | Video aprobado | Fecha | Observaciones |
 |---|---|---|---|---|---|
-| 01 Ross Pastry | 1 | Pendiente | Pendiente | | |
-| 02 COMARDICA | 1 | Pendiente | Pendiente | | |
-| 03 Tres señales | 1 | Pendiente | Pendiente | | |
+| 01 Ross Pastry | 1 | Pendiente | Pendiente | | Audio mezclado; pendiente revisión humana. Publicación prevista 17-12-2026 |
+| 02 COMARDICA | 1 | Pendiente | Pendiente | | Audio mezclado; pendiente revisión humana. Publicación prevista 19-12-2026 |
+| 03 Tres señales | 1 | Pendiente | Pendiente | | Audio mezclado; pendiente revisión humana. Publicación prevista 22-12-2026 |
 
 Publicación, programación, respuestas a comentarios y mensajes directos: solo con acción explícita del usuario.

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "3290f0e3-a217-48c9-bafb-06401b961c21",
+    "title": "Camera Shutter",
+    "creator": "roachpowder",
+    "license": "cc0",
+    "license_version": "1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "freesound",
+    "provider": "freesound",
+    "foreign_landing_url": "https://freesound.org/people/roachpowder/sounds/170229",
+    "url": "https://cdn.freesound.org/previews/170/170229_3133582-hq.mp3",
+    "filesize": 9707,
+    "filetype": "mp3",
+    "attribution": "\"Camera Shutter\" by roachpowder is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+    "tags": [
+      "Camera",
+      "Camera-Shutter",
+      "Shutter"
+    ],
+    "local_file": "social\\audio\\library\\openverse\\camera\\Camera-Shutter.mp3",
+    "downloaded_at": "2026-12-15T02:07:51-0400",
+    "duration_ms": 295,
+    "duration_seconds": 0.295
+  }
+]

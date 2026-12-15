@@ -1,8 +1,8 @@
 # Video 01 — Ross Pastry: una web pensada para facilitar el pedido
 
-**Estado:** borrador renderizado (sin voz ni música): `social/exports/01-ross-pastry-borrador.mp4` y portada `01-ross-pastry-portada.jpg`. Pendiente de aprobación del usuario y publicación manual.  
-**Pilar:** Demostrar (proyecto entregado).  
-**Duración objetivo:** 30–32 segundos.  
+**Estado:** video final con audio (31 s) en `social/exports/01-ross-pastry.mp4` + portada `01-ross-pastry-portada.jpg`. Borrador visual sin audio: `01-ross-pastry-borrador.mp4`. Pendiente de revisión auditiva, aprobación del usuario y publicación manual.
+**Pilar:** Demostrar (proyecto entregado).
+**Duración objetivo:** 30–32 segundos.
 **Formato:** vertical 1080×1920, captura de pantalla real + texto en pantalla; voz en off opcional con voz propia.
 
 ## Objetivo y público
@@ -83,7 +83,7 @@ Este es Ross Pastry, un proyecto web entregado por +58Studio para una reposterí
 - [ ] Capturas tomadas de un sitio público y autorizadas por el usuario para contenido de +58Studio.
 - [ ] Etiqueta “Proyecto entregado” visible durante la demo.
 - [ ] Sin datos privados, conversaciones ni PII; evitar primeros planos de teléfonos/correos del sitio.
-- [ ] Sin música de terceros dentro del video; si se añade audio, tomarlo de la biblioteca oficial de la plataforma.
+- [x] Efectos de sonido con licencia documentada en `social/audio/CREDITS.md`; sin música de terceros.
 - [ ] Sin afirmaciones de resultados (“más ventas”, “más clientes”) ni plazos/precios.
 - [ ] Texto en pantalla legible en móvil, dentro de zonas seguras (evitar bordes superior/inferior y laterales de la UI).
 - [ ] Caption y hashtags revisados; un solo CTA.

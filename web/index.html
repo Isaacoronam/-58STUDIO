@@ -4,31 +4,45 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>+58Studio — Tecnología que impulsa tu crecimiento.</title>
-  <meta name="description" content="Desarrollo web, software empresarial y automatización para emprendedores y empresas. Conoce +58Studio y hablemos de tu proyecto.">
+  <meta name="description" content="+58Studio desarrolla web, software y automatización para emprendedores, comercios y empresas de servicios. Conoce nuestra misión, visión, CEO y divisiones.">
   <meta name="theme-color" content="#171412">
   <link rel="icon" href="assets/brand/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/brand/favicon-32.png">
   <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
   <link rel="preload" href="assets/fonts/fraunces-latin-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/fraunces-latin-italic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/archivo-latin-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" as="image" href="assets/portfolio/comardica-desktop.webp" fetchpriority="high">
   <link rel="stylesheet" href="css/styles.css">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_VE">
   <meta property="og:site_name" content="+58Studio">
   <meta property="og:title" content="+58Studio — Tecnología que impulsa tu crecimiento.">
-  <meta property="og:description" content="Desarrollo web, software empresarial y automatización para emprendedores y empresas. Conoce +58Studio y hablemos de tu proyecto.">
+  <meta property="og:description" content="Web, software y automatización para emprendedores, comercios y empresas de servicios. Conoce +58Studio y hablemos de tu proyecto.">
   <meta property="og:image" content="assets/og-58studio.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <script>document.documentElement.classList.add("js");</script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Organization",
     "name": "+58Studio",
-    "alternateName": "+58CODE",
     "slogan": "Tecnología que impulsa tu crecimiento.",
-    "description": "Desarrollo web, software empresarial, automatización y mantenimiento y soporte para emprendedores y empresas.",
+    "description": "Estudio de soluciones digitales: desarrollo web, software empresarial, automatización y mantenimiento y soporte para emprendedores, comercios y empresas de servicios.",
     "email": "more58studio@gmail.com",
+    "employee": {
+      "@type": "Person",
+      "name": "Isaac Martínez",
+      "jobTitle": "CEO"
+    },
+    "department": [
+      {
+        "@type": "Organization",
+        "name": "+58CODE",
+        "description": "División activa de tecnología y sistemas: desarrollo web, software empresarial, automatización y soporte."
+      }
+    ],
     "sameAs": [
       "https://www.instagram.com/more58studio/",
       "https://www.tiktok.com/@more58studio",
@@ -44,7 +58,7 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="index.html" aria-label="+58Studio, ir al inicio">
-        <img src="assets/brand/logotipo-58studio.webp" width="1200" height="478" alt="+58Studio" loading="eager" decoding="async">
+        <img src="assets/brand/logotipo-58studio.webp" width="1200" height="470" alt="+58Studio" loading="eager" decoding="async">
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-principal" data-nav-toggle>
         <span class="nav-toggle-label" data-nav-label>Menú</span>
@@ -65,35 +79,135 @@
   <main id="contenido" tabindex="-1">
     <section class="hero hero--home" aria-labelledby="hero-titulo">
       <div class="container hero-inner">
-        <p class="eyebrow eyebrow--light">+58Studio / +58CODE · Soluciones digitales</p>
+        <p class="eyebrow eyebrow--light">+58Studio · Estudio de soluciones digitales</p>
         <h1 id="hero-titulo" class="hero-title">Tecnología que impulsa <em>tu crecimiento.</em></h1>
-        <p class="hero-lead">Desarrollo web, software empresarial y automatización para emprendedores y empresas. Alcance claro, entrega por etapas y atención directa de quien construye.</p>
+        <p class="hero-lead">Desarrollamos presencia digital, software y automatización para emprendedores, comercios y empresas de servicios. Entendemos primero el problema, definimos un alcance claro y construimos soluciones útiles, cuidadas y preparadas para evolucionar.</p>
         <div class="hero-actions">
           <a class="btn btn--primary btn--lg" href="mailto:more58studio@gmail.com?subject=Hablemos%20de%20tu%20proyecto">Hablemos de tu proyecto</a>
-          <a class="link-arrow" href="portafolio.html">Ver proyectos <span aria-hidden="true">→</span></a>
+          <a class="link-arrow" href="#divisiones">Conoce nuestras divisiones <span aria-hidden="true">↓</span></a>
         </div>
-        <div class="hero-showcase">
-          <figure class="browser-frame">
-            <div class="browser-bar" aria-hidden="true">
-              <span class="browser-dots"><i></i><i></i><i></i></span>
-              <span class="browser-url">comardicaweb.vercel.app</span>
-            </div>
-            <img src="assets/portfolio/comardica-desktop.webp" width="1280" height="871" alt="Captura de la portada del sitio web de COMARDICA, proyecto web entregado por +58Studio" fetchpriority="high" decoding="async">
-          </figure>
-          <p class="hero-caption">
-            <span class="mono-tag">Proyecto entregado</span>
-            <span>COMARDICA — sitio corporativo bilingüe con dos divisiones.</span>
-          </p>
+        <ul class="hero-pillars" aria-label="Líneas de trabajo de +58Studio">
+          <li><span class="pillar-num">01</span><strong>Presencia web</strong><span>Sitios claros, profesionales y responsive.</span></li>
+          <li><span class="pillar-num">02</span><strong>Software y sistemas</strong><span>Herramientas para ordenar la operación.</span></li>
+          <li><span class="pillar-num">03</span><strong>Automatización</strong><span>Menos tareas repetitivas, más foco.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="estudio" aria-labelledby="enfoque-intro-titulo">
+      <div class="container">
+        <div class="intro-grid" data-reveal>
+          <p class="eyebrow">01 — Enfoque</p>
+          <div>
+            <h2 id="enfoque-intro-titulo" class="display-2">Una solución no empieza por la tecnología. <em>Empieza por entender el problema.</em></h2>
+            <p class="lead">+58Studio desarrolla soluciones digitales para emprendedores, comercios y empresas de servicios: desde una presencia web profesional hasta sistemas que apoyan la operación diaria. Trabajamos con alcance definido, prioridades claras y soluciones preparadas para evolucionar.</p>
+          </div>
+        </div>
+        <div class="purpose-grid" data-reveal>
+          <article class="purpose-card">
+            <p class="card-index">Misión</p>
+            <h3>Ayudar a crecer con herramientas útiles.</h3>
+            <p>Desarrollar soluciones tecnológicas que ayuden a emprendedores y empresas a mejorar su presencia digital, organizar sus procesos y crecer con herramientas adaptadas a sus necesidades.</p>
+          </article>
+          <article class="purpose-card purpose-card--dark">
+            <p class="card-index">Visión</p>
+            <h3>Ser una marca de referencia en soluciones digitales.</h3>
+            <p>Consolidar a +58Studio como marca de referencia en soluciones digitales, comenzando en el mercado local y construyendo capacidades para atender proyectos de mayor alcance.</p>
+          </article>
+          <article class="purpose-card purpose-card--values">
+            <p class="card-index">Valores</p>
+            <h3>La forma en que trabajamos.</h3>
+            <ul class="tag-list" aria-label="Valores de +58Studio">
+              <li>Compromiso</li>
+              <li>Adaptabilidad</li>
+              <li>Claridad</li>
+              <li>Mejora continua</li>
+              <li>Innovación práctica</li>
+              <li>Responsabilidad</li>
+              <li>Comunicación</li>
+              <li>Calidad</li>
+            </ul>
+          </article>
         </div>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="enfoque-intro-titulo">
-      <div class="container intro-grid" data-reveal>
-        <p class="eyebrow">01 — Enfoque</p>
-        <div>
-          <h2 id="enfoque-intro-titulo" class="display-2">Una solución no empieza por la tecnología. <em>Empieza por entender el problema.</em></h2>
-          <p class="lead">+58Studio desarrolla soluciones digitales para emprendedores y empresas: desde una presencia web profesional hasta sistemas que apoyan la operación diaria. Trabajamos con alcance definido, prioridades claras y soluciones preparadas para evolucionar.</p>
+    <section class="section section--alt" aria-labelledby="ceo-titulo">
+      <div class="container ceo-grid">
+        <figure class="ceo-portrait" data-reveal>
+          <div class="ceo-photo">
+            <img src="assets/team/isaac-martinez.webp" width="860" height="1169" loading="lazy" decoding="async" alt="Retrato de Isaac Martínez, CEO de +58Studio">
+          </div>
+          <figcaption>
+            <span class="mono-tag">CEO</span>
+            <strong>Isaac Martínez</strong>
+            <span>Ingeniería de Sistemas · UNEFA</span>
+          </figcaption>
+        </figure>
+        <div class="ceo-copy" data-reveal>
+          <p class="eyebrow">02 — Sobre el CEO</p>
+          <h2 id="ceo-titulo" class="display-2">Detrás de +58Studio hay una forma <em>clara de trabajar.</em></h2>
+          <blockquote class="ceo-letter">
+            <p>Soy Isaac Martínez, CEO de +58Studio. Estudio Ingeniería de Sistemas en la UNEFA y orienté mi formación al desarrollo web y la gestión de sistemas, con proyectos académicos en PHP, MySQL, Python, Django, PostgreSQL y React.</p>
+            <p>En +58Studio trabajo con una idea sencilla: entender primero el problema, definir un alcance claro y construir soluciones útiles, cuidadas y preparadas para evolucionar. Me gusta el trabajo en equipo, el aprendizaje continuo y la comunicación directa con quien confía en nosotros.</p>
+          </blockquote>
+          <p class="ceo-sign">Isaac Martínez <span>CEO de +58Studio</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="divisiones" aria-labelledby="divisiones-titulo">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">03 — Marcas</p>
+          <h2 id="divisiones-titulo" class="display-2">Una empresa. <em>Divisiones con propósito claro.</em></h2>
+          <p class="section-desc">+58Studio integra y da dirección a nuestro trabajo. +58CODE concentra hoy la operación tecnológica; +58VISUAL se prepara para el futuro.</p>
+        </div>
+        <div class="brand-grid" data-reveal>
+          <article class="brand-card brand-card--studio">
+            <p class="card-index">Empresa</p>
+            <div class="brand-card-logo">
+              <img src="assets/brand/logotipo-58studio.webp" width="1200" height="470" alt="+58Studio" loading="lazy" decoding="async">
+            </div>
+            <h3>+58Studio</h3>
+            <p>Marca principal y estándar de calidad. Define la visión, la estrategia y el acompañamiento de cada proyecto.</p>
+            <ul class="tag-list" aria-label="Rol de +58Studio">
+              <li>Dirección</li>
+              <li>Estrategia</li>
+              <li>Estándares</li>
+            </ul>
+          </article>
+          <article class="brand-card brand-card--code">
+            <p class="card-index">División activa</p>
+            <div class="brand-card-logo">
+              <img src="assets/brand/logotipo-58code.webp" width="1200" height="332" alt="+58CODE" loading="lazy" decoding="async">
+            </div>
+            <h3>+58CODE</h3>
+            <p>Tecnología y sistemas. Desarrollo web, software empresarial, automatización de procesos y mantenimiento.</p>
+            <ul class="tag-list" aria-label="Servicios de +58CODE">
+              <li>Web</li>
+              <li>Software</li>
+              <li>Automatización</li>
+              <li>Soporte</li>
+            </ul>
+            <div class="brand-card-foot">
+              <a class="link-arrow" href="servicios.html">Ver servicios +58CODE <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="brand-card brand-card--visual">
+            <p class="card-index">Próximamente</p>
+            <div class="brand-card-logo">
+              <img src="assets/brand/logotipo-58visual.webp" width="1200" height="303" alt="+58VISUAL" loading="lazy" decoding="async">
+            </div>
+            <h3>+58VISUAL</h3>
+            <p>Marketing, artes audiovisuales y fotografía. Una línea en preparación que todavía no forma parte de la oferta activa.</p>
+            <ul class="tag-list" aria-label="Áreas previstas de +58VISUAL">
+              <li>Marketing</li>
+              <li>Audiovisual</li>
+              <li>Fotografía</li>
+            </ul>
+            <p class="brand-coming">En preparación · Próximamente</p>
+          </article>
         </div>
       </div>
     </section>
@@ -102,7 +216,7 @@
       <div class="container">
         <div class="entry-offer" data-reveal>
           <div>
-            <p class="eyebrow eyebrow--light">Oferta de entrada</p>
+            <p class="eyebrow eyebrow--light">04 — Oferta de entrada</p>
             <h2 id="oferta-entrada-titulo" class="display-2">Web profesional para <em>tu negocio</em></h2>
             <p class="lead">Una presencia digital clara, profesional y enfocada en facilitar el contacto. Pensada para emprendedores, comercios y empresas de servicios que necesitan explicar bien lo que hacen.</p>
             <a class="btn btn--primary" href="servicios.html">Conocer la oferta web <span aria-hidden="true">→</span></a>
@@ -119,10 +233,41 @@
       </div>
     </section>
 
+    <section class="section section--alt" aria-labelledby="senales-titulo">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">05 — Señales</p>
+          <h2 id="senales-titulo" class="display-2">¿Tu negocio necesita una web? <em>Estas señales te lo dicen.</em></h2>
+          <p class="section-desc">Vender por redes sociales es válido y útil. Una web propia no reemplaza tus redes: ordena la información, responde lo esencial y facilita que un cliente decida contactarte.</p>
+        </div>
+        <ol class="signals-grid" data-reveal>
+          <li>
+            <span class="signal-num">01</span>
+            <h3>Te buscan y no te encuentran</h3>
+            <p>Tu negocio aparece en redes, pero no hay un sitio propio que explique qué haces, dónde estás y cómo contactarte.</p>
+          </li>
+          <li>
+            <span class="signal-num">02</span>
+            <h3>Respondes lo mismo por DM</h3>
+            <p>Precios, horarios, formas de pago o cómo pedir: la misma conversación se repite todos los días.</p>
+          </li>
+          <li>
+            <span class="signal-num">03</span>
+            <h3>Tu catálogo vive solo en una red</h3>
+            <p>Si la información depende de publicaciones e historias, cuesta encontrarla y se pierde con el tiempo.</p>
+          </li>
+        </ol>
+        <div class="signals-cta" data-reveal>
+          <p>Si te reconociste en alguna señal, revisemos tu caso y veamos por dónde empezar.</p>
+          <a class="btn btn--dark" href="mailto:more58studio@gmail.com?subject=Hablemos%20de%20tu%20proyecto">Hablemos de tu proyecto</a>
+        </div>
+      </div>
+    </section>
+
     <section class="section" aria-labelledby="servicios-titulo">
       <div class="container">
         <div class="section-head" data-reveal>
-          <p class="eyebrow">02 — Servicios +58CODE</p>
+          <p class="eyebrow">06 — Servicios +58CODE</p>
           <h2 id="servicios-titulo" class="display-2">Cuatro líneas de servicio. <em>Un mismo criterio: resolver.</em></h2>
           <p class="section-desc">La oferta inicial de +58CODE abarca presencia digital, operación, automatización y continuidad. El alcance de cada proyecto se define según la necesidad real del negocio.</p>
         </div>
@@ -178,72 +323,10 @@
       </div>
     </section>
 
-    <section class="section section--alt" aria-labelledby="proyectos-titulo">
+    <section class="section section--alt" aria-labelledby="diferenciales-titulo">
       <div class="container">
         <div class="section-head" data-reveal>
-          <p class="eyebrow">03 — Proyectos</p>
-          <h2 id="proyectos-titulo" class="display-2">Experiencia en práctica.</h2>
-          <p class="section-desc">Proyectos web entregados y experiencia colaborativa, presentados con su naturaleza y alcance correctamente identificados.</p>
-        </div>
-        <div class="project-list">
-          <article class="project-row" data-reveal>
-            <div class="project-media">
-              <figure class="browser-frame">
-                <div class="browser-bar" aria-hidden="true">
-                  <span class="browser-dots"><i></i><i></i><i></i></span>
-                  <span class="browser-url">comardicaweb.vercel.app</span>
-                </div>
-                <img src="assets/portfolio/comardica-desktop.webp" width="1280" height="871" loading="lazy" decoding="async" alt="Captura de la portada del sitio web de COMARDICA">
-              </figure>
-              <figure class="phone-frame">
-                <img src="assets/portfolio/comardica-mobile.webp" width="480" height="1039" loading="lazy" decoding="async" alt="Vista móvil del sitio web de COMARDICA">
-              </figure>
-            </div>
-            <div class="project-info">
-              <span class="mono-tag">Proyecto web entregado</span>
-              <h3>COMARDICA</h3>
-              <p>Sitio corporativo bilingüe (ES/EN) para una empresa venezolana de construcción e ingeniería con una segunda división de comercialización internacional de crudo y derivados.</p>
-              <div class="project-links">
-                <a class="link-arrow" href="https://comardicaweb.vercel.app" target="_blank" rel="noopener noreferrer">Visitar sitio <span aria-hidden="true">↗</span><span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>
-                <a class="link-arrow" href="portafolio.html#comardica">Ver en portafolio <span aria-hidden="true">→</span></a>
-              </div>
-            </div>
-          </article>
-          <article class="project-row project-row--reverse" data-reveal>
-            <div class="project-media">
-              <figure class="browser-frame">
-                <div class="browser-bar" aria-hidden="true">
-                  <span class="browser-dots"><i></i><i></i><i></i></span>
-                  <span class="browser-url">rosspastry.vercel.app</span>
-                </div>
-                <img src="assets/portfolio/rosspastry-desktop.webp" width="1280" height="871" loading="lazy" decoding="async" alt="Captura de la portada del sitio web de Ross Pastry">
-              </figure>
-              <figure class="phone-frame">
-                <img src="assets/portfolio/rosspastry-mobile.webp" width="480" height="1039" loading="lazy" decoding="async" alt="Vista móvil del sitio web de Ross Pastry">
-              </figure>
-            </div>
-            <div class="project-info">
-              <span class="mono-tag">Proyecto web entregado</span>
-              <h3>Ross Pastry</h3>
-              <p>Sitio web para Ross Pastry, repostería artesanal en Coro, Falcón: carta, galería de trabajos, preguntas frecuentes y un proceso de pedido que dirige a WhatsApp.</p>
-              <div class="project-links">
-                <a class="link-arrow" href="https://rosspastry.vercel.app" target="_blank" rel="noopener noreferrer">Visitar sitio <span aria-hidden="true">↗</span><span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>
-                <a class="link-arrow" href="portafolio.html#ross-pastry">Ver en portafolio <span aria-hidden="true">→</span></a>
-              </div>
-            </div>
-          </article>
-        </div>
-        <p class="project-note">Capturas tomadas de los sitios publicados el 14 de diciembre de 2026. FalconSync, proyecto académico colaborativo, se presenta en el portafolio con su naturaleza y alcance.</p>
-        <div class="section-foot">
-          <a class="link-arrow" href="portafolio.html">Ver portafolio completo <span aria-hidden="true">→</span></a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" aria-labelledby="diferenciales-titulo">
-      <div class="container">
-        <div class="section-head" data-reveal>
-          <p class="eyebrow">04 — Por qué +58Studio</p>
+          <p class="eyebrow">07 — Por qué +58Studio</p>
           <h2 id="diferenciales-titulo" class="display-2">Un enfoque cercano, práctico <em>y orientado al negocio.</em></h2>
         </div>
         <ul class="values-grid" data-reveal>
@@ -271,10 +354,10 @@
       </div>
     </section>
 
-    <section class="section section--alt" aria-labelledby="proceso-titulo">
+    <section class="section" aria-labelledby="proceso-titulo">
       <div class="container">
         <div class="section-head" data-reveal>
-          <p class="eyebrow">05 — Metodología</p>
+          <p class="eyebrow">08 — Metodología</p>
           <h2 id="proceso-titulo" class="display-2">Un proceso claro, <em>de la idea a la entrega.</em></h2>
           <p class="section-desc">Trabajamos con un proceso colaborativo, transparente y adaptado al alcance de cada proyecto.</p>
         </div>
@@ -303,9 +386,51 @@
       </div>
     </section>
 
+    <section class="section section--alt" aria-labelledby="faq-home-titulo">
+      <div class="container faq-home-grid">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">09 — Preguntas frecuentes</p>
+          <h2 id="faq-home-titulo" class="display-2">Lo que suele surgir <em>antes de empezar.</em></h2>
+          <p class="section-desc">Respuestas directas para dar el primer paso con claridad. Si tu duda no está aquí, escríbenos por correo.</p>
+        </div>
+        <div class="faq-list" data-reveal>
+          <details>
+            <summary>¿Cómo empiezo un proyecto con +58Studio?</summary>
+            <div class="faq-answer">
+              <p>Escríbenos a <a href="mailto:more58studio@gmail.com">more58studio@gmail.com</a> con una idea de tu negocio y lo que necesitas resolver. Revisamos el caso y te respondemos por correo.</p>
+            </div>
+          </details>
+          <details>
+            <summary>¿Qué incluye la oferta web de entrada?</summary>
+            <div class="faq-answer">
+              <p>Diagnóstico inicial, estructura de contenido, diseño responsive, CTA y canal de contacto, SEO técnico básico, publicación acompañada y entrega documentada. El alcance se ajusta a cada negocio.</p>
+            </div>
+          </details>
+          <details>
+            <summary>¿Puedo contratar solo una parte o un módulo?</summary>
+            <div class="faq-answer">
+              <p>Sí. La oferta de entrada es la web profesional; software, automatización y mantenimiento se evalúan como módulos o proyectos a medida según el problema y los procesos de tu negocio.</p>
+            </div>
+          </details>
+          <details>
+            <summary>¿Trabajan con negocios fuera de Venezuela?</summary>
+            <div class="faq-answer">
+              <p>El mercado de partida es Venezuela. También evaluamos oportunidades internacionales según el alcance, la modalidad de trabajo y la comunicación disponible para cada proyecto.</p>
+            </div>
+          </details>
+          <details>
+            <summary>¿Cómo se definen el precio y los plazos?</summary>
+            <div class="faq-answer">
+              <p>Se establecen después de conocer el alcance del proyecto. No publicamos tarifas cerradas porque cada solución depende de lo que el negocio necesite resolver.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
     <section class="cta-band" aria-labelledby="cta-titulo">
       <div class="container cta-inner">
-        <p class="eyebrow">06 — Contacto</p>
+        <p class="eyebrow">10 — Contacto</p>
         <h2 id="cta-titulo" class="display-2 cta-title">Hablemos de tu proyecto.</h2>
         <p class="cta-lead">Cuéntanos qué necesita tu negocio. Podemos revisar el reto, definir prioridades y plantear una solución digital acorde con tu realidad.</p>
         <div class="cta-actions">
@@ -320,9 +445,10 @@
     <div class="container footer-grid">
       <div class="footer-brand">
         <a class="brand" href="index.html" aria-label="+58Studio, ir al inicio">
-          <img src="assets/brand/logotipo-58studio.webp" width="1200" height="478" alt="+58Studio" loading="lazy" decoding="async">
+          <img src="assets/brand/logotipo-58studio.webp" width="1200" height="470" alt="+58Studio" loading="lazy" decoding="async">
         </a>
         <p class="footer-tagline">Tecnología que impulsa tu crecimiento.</p>
+        <p class="footer-brands">+58Studio · +58CODE · +58VISUAL <span>próximamente</span></p>
       </div>
       <nav class="footer-nav" aria-label="Navegación del pie de página">
         <p class="footer-title">Navegación</p>
@@ -336,6 +462,8 @@
       <div class="footer-contact">
         <p class="footer-title">Contacto</p>
         <a class="footer-email" href="mailto:more58studio@gmail.com">more58studio@gmail.com</a>
+        <a href="https://www.instagram.com/more58studio/" target="_blank" rel="noopener noreferrer">Instagram <span aria-hidden="true">↗</span><span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>
+        <a href="https://www.tiktok.com/@more58studio" target="_blank" rel="noopener noreferrer">TikTok <span aria-hidden="true">↗</span><span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>
         <a href="https://github.com/Isaacoronam" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span><span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>
       </div>
     </div>
