@@ -1,0 +1,147 @@
+{
+  "version": "1.0-es",
+  "adapted_from": "Jakeschincariol/instagram-agent-skill (MIT), skills/ig-reel/hooks.json",
+  "note": "12 fórmulas de hook en español adaptadas a +58Studio. Un Reel tiene dos hooks a la vez: lo que se dice y lo que se lee en pantalla. El hablado tiene 3–5 s; el visual debe entenderse en el primer fotograma. Cada fórmula trae plantilla, ejemplo, versión en pantalla, para qué sirve y cómo se arruina. No inventes cifras, clientes, testimonios, precios ni plazos: si la fórmula pide un dato, usa solo uno propio y verificado o cámbiala.",
+  "rules": [
+    "Escribe por separado la línea hablada y la de pantalla. En pantalla: corta, directa, sin puntuación innecesaria.",
+    "Sin preámbulo: el video empieza en la frase a la que normalmente llegarías en el segundo seis.",
+    "Si dices un número, que sea real y comprobable. Si no tienes número, usa un nombre, un objeto o una escena concreta.",
+    "El primer fotograma ya es hook: titular legible, Chamibot presente y movimiento desde el frame 0.",
+    "Si el hook sirve para cualquier negocio, no es de +58Studio. Mete lo que solo tú puedes decir.",
+    "El hook promete algo; cúmplelo antes de la mitad o la retención se devuelve."
+  ],
+  "hooks": [
+    {
+      "id": 1,
+      "name": "Costo de la inacción",
+      "original_id": 1,
+      "template": "{Situación real que ya te cuesta algo} te está costando {consecuencia concreta y verificable}.",
+      "example": "Cada cliente que te pregunta el precio por mensaje te está costando una venta que nunca ves.",
+      "on_screen": "TE CUESTA VENTAS",
+      "best_for": "Resolver. Despierta conciencia con una escena reconocible, sin inventar cifras.",
+      "trap": "Inventar un monto o una cifra de pérdida. +58Studio no publica números que no pueda respaldar.",
+      "match": "\\bte (?:está|estan) costando\\b|\\b(?:pierdes|estás perdiendo)\\b[^.!?]{0,40}\\b(?:ventas?|clientes?|tiempo|dinero)\\b"
+    },
+    {
+      "id": 2,
+      "name": "Orden negativo",
+      "original_id": 2,
+      "template": "No {acción común}. {Alternativa concreta}.",
+      "example": "No compres inteligencia artificial para un proceso desordenado. Ordena primero el formulario.",
+      "on_screen": "NO COMPRES IA TODAVÍA",
+      "best_for": "Desmitificar. El imperativo gana atención que una afirmación no consigue.",
+      "trap": "Decirle a la gente que deje de hacer algo que nadie hace. La acción tiene que ser reconocible.",
+      "match": "^\\s*(?:no|nunca|deja de|evita|para de)\\b[^.!?]{4,50}"
+    },
+    {
+      "id": 3,
+      "name": "Nadie te lo dice",
+      "original_id": 3,
+      "template": "Nadie te dice que {verdad incómoda sobre lo que el cliente quiere}.",
+      "example": "Nadie te dice que una web bonita que no explica qué vendes es solo un adorno.",
+      "on_screen": "TU WEB ES UN ADORNO",
+      "best_for": "Mito / error. Te posiciona como quien dice lo que otros callan.",
+      "trap": "Elegir una verdad que todo el mundo ya repite. Si el comentario la completa antes de terminar, no era un secreto.",
+      "match": "\\b(?:nadie|nadie te|nadie se)\\s+(?:te\\s+)?(?:dice|dijo|cuenta|contó|enseña|enseñó|advierte)\\b"
+    },
+    {
+      "id": 4,
+      "name": "Reemplazo visible",
+      "original_id": 4,
+      "template": "{Lo que tenías antes} se convirtió en {lo que tienes ahora}. {Una sola palanca}.",
+      "example": "Teníamos un PDF corporativo. Lo convertimos en esta web. Misma identidad, otra forma de leerla.",
+      "on_screen": "PDF → WEB",
+      "best_for": "Construir en público y demos. El corte entre dos estados hace el trabajo.",
+      "trap": "Exagerar la transformación o mostrar tres palancas a la vez. Nombra un solo cambio real.",
+      "match": "\\b(?:se convirtió|lo convertimos|pasó de|pasamos de|reemplazó|reemplazamos)\\b"
+    },
+    {
+      "id": 5,
+      "name": "Pregunta que frena",
+      "original_id": 16,
+      "template": "¿{Pregunta frecuente y concreta del cliente}?",
+      "example": "¿Tu negocio necesita IA? Primero, ordena un formulario.",
+      "on_screen": "¿IA O FORMULARIO?",
+      "best_for": "Resolver y Educar. Una pregunta real abre curiosidad y posiciona búsqueda.",
+      "trap": "Inventar la pregunta o hacerla tan amplia que no califique a nadie. Debe ser una duda real y reconocible.",
+      "match": "^\\s*¿[^?]{8,90}\\?"
+    },
+    {
+      "id": 6,
+      "name": "Error sin culpa",
+      "original_id": 7,
+      "template": "Estás haciendo {cosa} mal, y no es tu culpa. {El arreglo}.",
+      "example": "Estás vendiendo por Instagram, pero en Google no apareces. Y no es tu culpa: nadie te mostró la diferencia.",
+      "on_screen": "NO ES TU CULPA",
+      "best_for": "Resolver. La absolución evita que se lea como regaño.",
+      "trap": "Saltarte la absolución. «Estás haciendo esto mal» a secas hace que la gente se vaya.",
+      "match": "\\b(?:estás|están) haciendo\\b[^.!?]{0,50}\\bmal\\b|\\bno es tu culpa\\b"
+    },
+    {
+      "id": 7,
+      "name": "Llamado específico",
+      "original_id": 14,
+      "template": "{Grupo concreto}, esto es lo que te está frenando.",
+      "example": "Si tu negocio vive en hojas de cálculo y mensajes sueltos, esto es para ti.",
+      "on_screen": "¿HOJAS DE CÁLCULO?",
+      "best_for": "Resolver y Convertir. Reduce la audiencia a la que sí convierte.",
+      "trap": "Un grupo tan amplio que no llama a nadie («emprendedores»). Tiene que ser una situación reconocible.",
+      "match": "^\\s*(?:si\\s+)?(?:tu|su|eres|tienes|vives|trabajas)\\b[^.!?]{4,70}"
+    },
+    {
+      "id": 8,
+      "name": "Permiso",
+      "original_id": 20,
+      "template": "No necesitas {lo que todos dicen que necesitas}. Necesitas {lo que sí resuelve}.",
+      "example": "No necesitas comprar IA. Necesitas ordenar el proceso que hoy vive en mensajes sueltos.",
+      "on_screen": "NO NECESITAS IA",
+      "best_for": "Desmitificar. Quita un bloqueo y entrega una alternativa concreta.",
+      "trap": "Quitar el bloqueo y no poner nada en su lugar. La segunda mitad es todo el video.",
+      "match": "\\bno necesitas\\b[^.!?]{3,60}[.!?]"
+    },
+    {
+      "id": 9,
+      "name": "Demostración en frío",
+      "original_id": 18,
+      "template": "{Acción ya en marcha}. Mira lo que hace.",
+      "example": "Alguien llena este formulario. Mira lo que pasa después.",
+      "on_screen": "MIRA QUÉ PASA",
+      "best_for": "Demo. Grabación de pantalla o pieza con resultado visible, sin introducción.",
+      "trap": "Un resultado que tarda doce segundos en llegar. Corta directo al pago y explica después.",
+      "match": "^\\s*(?:mira|observa|fíjate)\\s+(?:lo que|qué)\\b|^\\s*(?:alguien|esto|así)\\s+(?:llena|hace|se ve)\\b"
+    },
+    {
+      "id": 10,
+      "name": "Antes y después en pantalla",
+      "original_id": 13,
+      "template": "{Muestra lo viejo}. {Muestra lo nuevo}. {Una frase sobre la palanca}.",
+      "example": "Así se ve una web pensada para pedir sin mil mensajes. Carta, galería y pasos claros.",
+      "on_screen": "ANTES / AHORA",
+      "best_for": "Demo y casos entregados. El corte visual es el hook; las palabras acompañan.",
+      "trap": "Mostrar la transformación sin decir qué cambió. Nombra una sola palanca.",
+      "match": "\\b(?:así se ve|así se veía|antes|después|ahora)\\b"
+    },
+    {
+      "id": 11,
+      "name": "Pregunta literal del cliente",
+      "original_id": 12,
+      "template": "«{Objeción o duda tal como la dicen}». {Respuesta concreta}.",
+      "example": "«¿Y cómo hago el pedido?». El sitio guía el pedido paso a paso.",
+      "on_screen": "¿Y CÓMO PIDO?",
+      "best_for": "Resolver. Conecta con una objeción que el cliente ya tiene en la cabeza.",
+      "trap": "Inventar la objeción o pulirla tanto que suene a guion. Usa una duda real y frecuente.",
+      "match": "^\\s*[«\"“'][^»\"”']{4,100}[»\"”'][,.]?\\s*"
+    },
+    {
+      "id": 12,
+      "name": "Comparación con criterio",
+      "original_id": 17,
+      "template": "{A} vs. {B}. {Criterio honesto para elegir}.",
+      "example": "¿IA o formulario? Si el proceso está desordenado, la IA solo acelera el desorden.",
+      "on_screen": "IA vs. FORMULARIO",
+      "best_for": "Desmitificar y Educar. La gente llega con una opinión y se queda a comparar.",
+      "trap": "Comparar sin concluir o inventar un ganador absoluto. Da un criterio claro y honesto.",
+      "match": "\\b(?:vs\\.?|versus)\\b|\\b(?:o|y)\\s+(?:formulario|web|pdf|ia|instagram|google)\\b"
+    }
+  ]
+}

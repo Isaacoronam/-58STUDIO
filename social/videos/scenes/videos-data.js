@@ -1,15 +1,18 @@
-/* Guiones visuales y captions de la primera semana (16–22 dic 2026).
-   Generados para el motor player.js; cada pieza dura entre 23 y 24,5 s. */
+/* Guiones visuales, narración y captions de la primera semana (16–22 dic 2026).
+   Generados para el motor player.js; cada pieza dura entre 26,2 y 30,0 s.
+   La voz se sintetiza localmente con Piper TTS a partir de voice.segments. */
+window.VOICE_CONFIG = { model: "es_MX-ald-medium", lengthScale: 0.95, lead: 0.12, sentenceSilence: 0.08 };
+
 window.VIDEOS = {
   "2026-12-16-vendes-por-instagram": {
     title: "Vendes por Instagram y en Google no apareces",
     pillar: "Resolver",
     date: "2026-12-16",
-    duration: 24.0,
+    duration: 29.0,
     coverTime: 2.4,
     scenes: [
       {
-        start: 0, end: 3.3, theme: "dark", className: "hook", tag: "Resolver · 01/07",
+        start: 0, end: 3.6, theme: "dark", className: "hook", tag: "Resolver · 01/07",
         chamibot: "alerta", chamibotPos: "hero",
         html: `
           <p class="kicker" data-anim="up" data-delay="0.05">Resolver · 01/07</p>
@@ -20,7 +23,7 @@ window.VIDEOS = {
           </div>`
       },
       {
-        start: 3.3, end: 8.4, theme: "cream", tag: "La escena cotidiana", ghost: "01",
+        start: 3.6, end: 9.1, theme: "cream", tag: "La escena cotidiana", ghost: "01",
         chamibot: "piensa", chamibotPos: "corner",
         html: `
           <div class="row row--top" style="gap:24px">
@@ -52,7 +55,7 @@ window.VIDEOS = {
           </div>`
       },
       {
-        start: 8.4, end: 15.8, theme: "dark", tag: "Cómo se resuelve", ghost: "02",
+        start: 9.1, end: 17.3, theme: "dark", tag: "Cómo se resuelve", ghost: "02",
         chamibot: "senala", chamibotPos: "corner",
         html: `
           <p class="kicker" data-anim="up" data-delay="0.05">Una web hace el trabajo repetido</p>
@@ -64,7 +67,7 @@ window.VIDEOS = {
           </div>`
       },
       {
-        start: 15.8, end: 21.0, theme: "cream", tag: "Prueba real · Ross Pastry",
+        start: 17.3, end: 22.5, theme: "cream", tag: "Prueba real · Ross Pastry",
         chamibot: "senala", chamibotPos: "corner",
         html: `
           <p class="kicker" data-anim="up" data-delay="0.05">Así se ve en la práctica</p>
@@ -76,7 +79,7 @@ window.VIDEOS = {
           <p class="lede lede--sm" style="max-width:680px" data-anim="up" data-delay="0.52">Carta, galería y pasos de pedido claros. Proyecto entregado por +58Studio.</p>`
       },
       {
-        start: 21.0, end: 24.0, theme: "red", tag: "Siguiente paso",
+        start: 22.5, end: 29, theme: "red", tag: "Siguiente paso",
         chamibot: "saluda", chamibotPos: "hero",
         html: `
           <div class="cta-wrap">
@@ -87,29 +90,26 @@ window.VIDEOS = {
           </div>`
       }
     ],
-    captions: [
-      { start: 0.0, end: 2.8, text: "Vendes por *Instagram*.\nEn Google *no apareces*." },
-      { start: 2.8, end: 5.3, text: "Te escriben y respondes\nlo mismo *una y otra vez*." },
-      { start: 5.3, end: 8.4, text: "Precios, horarios, cómo comprar:\nsiempre *lo mismo*." },
-      { start: 8.4, end: 11.1, text: "Una web propia hace ese\ntrabajo *por ti*." },
-      { start: 11.1, end: 13.4, text: "*Explica* qué haces y para quién." },
-      { start: 13.4, end: 15.8, text: "Muestra tu carta o servicios\ny un *botón claro*." },
-      { start: 15.8, end: 18.2, text: "Así se ve una web pensada\npara *pedir sin mil mensajes*." },
-      { start: 18.2, end: 21.0, text: "Ross Pastry: carta, galería\ny pasos de pedido *claros*." },
-      { start: 21.0, end: 22.4, text: "Tu web no necesita ser enorme." },
-      { start: 22.4, end: 24.0, text: "Necesita ser *clara*.\nHablemos de tu proyecto." }
-    ]
+    voice: {
+      segments: [
+        { scene: 0, text: "Vendes por Instagram. Pero en Google no apareces.", captions: ["Vendes por *Instagram*.\nPero en Google *no apareces*."] },
+        { scene: 1, text: "Tu negocio vive respondiendo mensajes: precios, horarios, cómo comprar.", captions: ["Tu negocio vive respondiendo mensajes.", "Precios, horarios, *cómo comprar*."] },
+        { scene: 2, text: "Una web propia ordena lo que repites: qué haces, tu carta o servicios y un botón claro para contactarte.", captions: ["Una web propia ordena\nlo que *repites*.", "Qué haces, tu carta o servicios\ny un *botón claro* para contactarte."] },
+        { scene: 3, text: "Así se ve en Ross Pastry: carta, galería y pasos de pedido claros.", captions: ["Así se ve en *Ross Pastry*:\ncarta, galería y pasos de pedido claros."] },
+        { scene: 4, text: "Tu web no necesita ser enorme. Necesita ser clara. Hablemos de tu proyecto.", captions: ["Tu web no necesita ser enorme.\nNecesita ser *clara*.", "Hablemos de tu *proyecto*.\nmore58studio@gmail.com"] }
+      ]
+    }
   },
 
   "2026-12-17-de-pdf-a-web": {
     title: "De PDF corporativo a web local",
     pillar: "Construir en público",
     date: "2026-12-17",
-    duration: 24.0,
+    duration: 27.8,
     coverTime: 2.4,
     scenes: [
       {
-        start: 0, end: 3.3, theme: "dark", className: "hook", tag: "Construir en público · 02/07",
+        start: 0, end: 5.2, theme: "dark", className: "hook", tag: "Construir en público · 02/07",
         ghost: "PDF", chamibot: "senala", chamibotPos: "hero",
         html: `
           <p class="kicker" data-anim="up" data-delay="0.05">Construir en público · 02/07</p>
@@ -117,7 +117,7 @@ window.VIDEOS = {
           <p class="hero-lede" data-anim="up" data-delay="0.52">Misma identidad. Otra forma de leerla.</p>`
       },
       {
-        start: 3.3, end: 8.4, theme: "cream", tag: "Antes · PDF corporativo", ghost: "01",
+        start: 5.2, end: 10.1, theme: "cream", tag: "Antes · PDF corporativo", ghost: "01",
         chamibot: "piensa", chamibotPos: "corner",
         html: `
           <div class="row" style="gap:28px">
@@ -136,7 +136,7 @@ window.VIDEOS = {
           </div>`
       },
       {
-        start: 8.4, end: 14.6, theme: "dark", tag: "Después · Web local",
+        start: 10.1, end: 16.4, theme: "dark", tag: "Después · Web local",
         chamibot: "senala", chamibotPos: "corner",
         html: `
           <p class="kicker" data-anim="up" data-delay="0.05">El resultado</p>
@@ -148,7 +148,7 @@ window.VIDEOS = {
           <p class="lede lede--sm" style="max-width:690px" data-anim="up" data-delay="0.55">Quién eres, qué haces y cómo contactarte, sin perderse en páginas.</p>`
       },
       {
-        start: 14.6, end: 20.3, theme: "cream", tag: "Cómo lo hicimos",
+        start: 16.4, end: 23.1, theme: "cream", tag: "Cómo lo hicimos",
         chamibot: "senala", chamibotPos: "corner",
         html: `
           <p class="kicker" data-anim="up" data-delay="0.05">Del PDF a la web</p>
@@ -160,7 +160,7 @@ window.VIDEOS = {
           </div>`
       },
       {
-        start: 20.3, end: 24.0, theme: "red", tag: "Siguiente paso",
+        start: 23.1, end: 27.8, theme: "red", tag: "Siguiente paso",
         chamibot: "saluda", chamibotPos: "hero",
         html: `
           <div class="cta-wrap">
@@ -171,28 +171,26 @@ window.VIDEOS = {
           </div>`
       }
     ],
-    captions: [
-      { start: 0.0, end: 2.8, text: "Teníamos un *PDF corporativo*.\nLo convertimos en *esta web*." },
-      { start: 2.8, end: 5.2, text: "Un PDF está pensado para imprimir,\nno para *navegar en el celular*." },
-      { start: 5.2, end: 8.4, text: "La información estaba.\nFaltaba *ordenarla* para la web." },
-      { start: 8.4, end: 11.2, text: "Una portada que responde\nen *3 segundos*:" },
-      { start: 11.2, end: 14.6, text: "Quién eres, qué haces\ny cómo *contactarte*." },
-      { start: 14.6, end: 17.0, text: "Antes de diseñar, ordenamos la *historia*." },
-      { start: 17.0, end: 20.3, text: "Experiencia, construcción\ny pruebas *reales*." },
-      { start: 20.3, end: 22.0, text: "¿Solo tienes un PDF o un perfil?" },
-      { start: 22.0, end: 24.0, text: "Hablemos de tu *proyecto*.\nEscríbenos: more58studio@gmail.com" }
-    ]
+    voice: {
+      segments: [
+        { scene: 0, text: "Teníamos un PDF corporativo. Lo convertimos en esta web.", captions: ["Teníamos un *PDF corporativo*.\nLo convertimos en *esta web*."] },
+        { scene: 1, text: "Un PDF está pensado para imprimir, no para navegar en el celular.", captions: ["Un PDF está pensado para imprimir,\nno para *navegar en el celular*."] },
+        { scene: 2, text: "Una portada que responde en tres segundos: quién eres, qué haces y cómo contactarte.", captions: ["Una portada que responde\nen *3 segundos*.", "Quién eres, qué haces\ny cómo *contactarte*."] },
+        { scene: 3, text: "Ordenamos, diseñamos, construimos y probamos. La web sigue en vista previa local.", captions: ["Ordenamos, diseñamos,\nconstruimos y *probamos*.", "La web sigue en *vista previa local*."] },
+        { scene: 4, text: "Si solo tienes un PDF o un perfil, hablemos de tu proyecto.", captions: ["¿Solo tienes un PDF o un perfil?", "Hablemos de tu *proyecto*.\nmore58studio@gmail.com"] }
+      ]
+    }
   },
 
   "2026-12-18-ia-o-formulario": {
     title: "¿Tu negocio necesita IA? Quizá primero ordenar un formulario",
     pillar: "Desmitificar",
     date: "2026-12-18",
-    duration: 24.0,
+    duration: 29.4,
     coverTime: 2.4,
     scenes: [
       {
-        start: 0, end: 3.3, theme: "dark", className: "hook", tag: "Desmitificar · 03/07",
+        start: 0, end: 5.3, theme: "dark", className: "hook", tag: "Desmitificar · 03/07",
         ghost: "IA", chamibot: "piensa", chamibotPos: "hero",
         html: `
           <p class="kicker" data-anim="up" data-delay="0.05">Desmitificar · 03/07</p>
@@ -200,7 +198,7 @@ window.VIDEOS = {
           <p class="hero-lede" data-anim="up" data-delay="0.54">La IA no arregla el desorden: lo acelera.</p>`
       },
       {
-        start: 3.3, end: 8.4, theme: "cream", tag: "Mito vs realidad", ghost: "01",
+        start: 5.3, end: 9.4, theme: "cream", tag: "Mito vs realidad", ghost: "01",
         chamibot: "alerta", chamibotPos: "corner",
         html: `
           <p class="kicker" data-anim="up" data-delay="0.05">Mito vs realidad</p>
@@ -219,7 +217,7 @@ window.VIDEOS = {
           </div>`
       },
       {
-        start: 8.4, end: 15.4, theme: "dark", tag: "Así se ve",
+        start: 9.4, end: 16.3, theme: "dark", tag: "Así se ve",
         chamibot: "senala", chamibotPos: "corner",
         html: `
           <p class="kicker" data-anim="up" data-delay="0.05">Automatización sencilla</p>
@@ -237,7 +235,7 @@ window.VIDEOS = {
           </div>`
       },
       {
-        start: 15.4, end: 20.4, theme: "cream", tag: "La regla",
+        start: 16.3, end: 24.2, theme: "cream", tag: "La regla",
         chamibot: "piensa", chamibotPos: "corner",
         html: `
           <p class="kicker" data-anim="up" data-delay="0.05">Antes de la IA</p>
@@ -249,7 +247,7 @@ window.VIDEOS = {
           </div>`
       },
       {
-        start: 20.4, end: 24.0, theme: "red", tag: "Hablemos claro",
+        start: 24.2, end: 29.4, theme: "red", tag: "Hablemos claro",
         chamibot: "saluda", chamibotPos: "hero",
         html: `
           <div class="cta-wrap">
@@ -259,29 +257,26 @@ window.VIDEOS = {
           </div>`
       }
     ],
-    captions: [
-      { start: 0.0, end: 2.8, text: "¿Tu negocio necesita *IA*?\nQuizá primero necesita *orden*." },
-      { start: 2.8, end: 5.3, text: "Si el proceso está desordenado,\nla IA solo *acelera el desorden*." },
-      { start: 5.3, end: 8.4, text: "Mito: comprar IA\ny esperar *magia*." },
-      { start: 8.4, end: 11.0, text: "Un formulario, un registro\ny un *aviso claro*." },
-      { start: 11.0, end: 13.2, text: "El dato llega completo\na la persona *correcta*." },
-      { start: 13.2, end: 15.4, text: "Sin copiar y pegar\nen *cinco lugares*." },
-      { start: 15.4, end: 17.8, text: "Primero ordena el *proceso*." },
-      { start: 17.8, end: 20.4, text: "Después evalúa si necesitas *IA*." },
-      { start: 20.4, end: 22.0, text: "Si vives en hojas de cálculo\ny mensajes sueltos…" },
-      { start: 22.0, end: 24.0, text: "Hablemos de *ordenarlo*.\nEscríbenos: more58studio@gmail.com" }
-    ]
+    voice: {
+      segments: [
+        { scene: 0, text: "¿Tu negocio necesita inteligencia artificial? Primero, ordena un formulario.", captions: ["¿Tu negocio necesita *IA*?\nPrimero, ordena un *formulario*."] },
+        { scene: 1, text: "La inteligencia artificial no arregla el desorden: lo acelera.", captions: ["La IA no arregla el desorden:\nlo *acelera*."] },
+        { scene: 2, text: "Captura el dato, guárdalo y avisa. Llega completo, a la persona correcta, sin copiar y pegar.", captions: ["Captura el dato, guárdalo y *avisa*.", "Llega completo, a la persona correcta,\nsin *copiar y pegar*."] },
+        { scene: 3, text: "Ordena el proceso: qué dato entra y quién recibe el aviso. Después evalúa si necesitas inteligencia artificial.", captions: ["Ordena el proceso:\nqué dato entra y quién recibe el *aviso*.", "Después evalúa si necesitas *IA*."] },
+        { scene: 4, text: "Si vives en hojas de cálculo y mensajes sueltos, hablemos de ordenarlo.", captions: ["Si vives en hojas de cálculo\ny mensajes sueltos…", "*Hablemos de ordenarlo*.\nmore58studio@gmail.com"] }
+      ]
+    }
   },
 
   "2026-12-19-ross-pastry-demo": {
     title: "Ross Pastry: una web pensada para pedir sin mil mensajes",
     pillar: "Demo",
     date: "2026-12-19",
-    duration: 24.0,
+    duration: 30.0,
     coverTime: 2.4,
     scenes: [
       {
-        start: 0, end: 3.3, theme: "dark", className: "hook", tag: "Demo · Proyecto entregado",
+        start: 0, end: 3.6, theme: "dark", className: "hook", tag: "Demo · Proyecto entregado",
         ghost: "58", chamibot: "senala", chamibotPos: "hero",
         html: `
           <p class="kicker" data-anim="up" data-delay="0.05">Demo · 04/07</p>
@@ -289,7 +284,7 @@ window.VIDEOS = {
           <p class="hero-lede" data-anim="up" data-delay="0.54">Ross Pastry · Repostería artesanal en Coro, Falcón.</p>`
       },
       {
-        start: 3.3, end: 8.2, theme: "cream", tag: "Ross Pastry · 01 Carta y galería",
+        start: 3.6, end: 10.8, theme: "cream", tag: "Ross Pastry · 01 Carta y galería",
         chamibot: "neutral", chamibotPos: "corner",
         html: `
           <div class="row" style="gap:28px; align-items:center">
@@ -304,7 +299,7 @@ window.VIDEOS = {
           </div>`
       },
       {
-        start: 8.2, end: 14.4, theme: "dark", tag: "Ross Pastry · 02 Pasos claros",
+        start: 10.8, end: 17.4, theme: "dark", tag: "Ross Pastry · 02 Pasos claros",
         chamibot: "piensa", chamibotPos: "corner",
         html: `
           <div class="row" style="gap:26px; align-items:center">
@@ -322,7 +317,7 @@ window.VIDEOS = {
           </div>`
       },
       {
-        start: 14.4, end: 20.2, theme: "cream", tag: "Ross Pastry · 03 Contacto",
+        start: 17.4, end: 23.1, theme: "cream", tag: "Ross Pastry · 03 Contacto",
         chamibot: "senala", chamibotPos: "corner",
         html: `
           <div class="row" style="gap:28px; align-items:center">
@@ -338,7 +333,7 @@ window.VIDEOS = {
           </div>`
       },
       {
-        start: 20.2, end: 24.0, theme: "red", tag: "Proyecto entregado por +58Studio",
+        start: 23.1, end: 30, theme: "red", tag: "Proyecto entregado por +58Studio",
         chamibot: "celebra", chamibotPos: "hero",
         html: `
           <div class="cta-wrap">
@@ -349,28 +344,26 @@ window.VIDEOS = {
           </div>`
       }
     ],
-    captions: [
-      { start: 0.0, end: 2.8, text: "Así se ve una web pensada\npara *pedir sin mil mensajes*." },
-      { start: 2.8, end: 5.1, text: "Ross Pastry, repostería artesanal\nen *Coro, Falcón*." },
-      { start: 5.1, end: 8.2, text: "Carta y galería:\nel cliente ve antes de *escribir*." },
-      { start: 8.2, end: 11.1, text: "Qué celebrar, fecha, tema,\ntamaño o *referencia*." },
-      { start: 11.1, end: 14.4, text: "El sitio guía el pedido\n*sin vueltas innecesarias*." },
-      { start: 14.4, end: 17.0, text: "Botón de WhatsApp en la portada\ny en *los puntos de contacto*." },
-      { start: 17.0, end: 20.2, text: "Carta + galería + pasos + contacto:\nuna ruta *clara* para pedir." },
-      { start: 20.2, end: 22.0, text: "Proyecto entregado por *+58Studio*." },
-      { start: 22.0, end: 24.0, text: "¿Quieres una web así?\nEscríbenos: more58studio@gmail.com" }
-    ]
+    voice: {
+      segments: [
+        { scene: 0, text: "Así se ve una web pensada para pedir sin mil mensajes.", captions: ["Así se ve una web pensada\npara *pedir sin mil mensajes*."] },
+        { scene: 1, text: "Ross Pastry, repostería artesanal en Coro, Falcón. Carta y galería para ver antes de escribir.", captions: ["Ross Pastry, repostería artesanal\nen *Coro, Falcón*.", "Carta y galería para ver\nantes de *escribir*."] },
+        { scene: 2, text: "El sitio guía el pedido: celebración, fecha, tema, tamaño o referencia.", captions: ["El sitio guía el pedido:\ncelebración, fecha y tema.", "Tamaño o *referencia*."] },
+        { scene: 3, text: "Botón de WhatsApp para iniciar el pedido, en la portada y en los puntos de contacto.", captions: ["Botón de *WhatsApp*\npara iniciar el pedido,", "en la portada y en los\n*puntos de contacto*."] },
+        { scene: 4, text: "Proyecto entregado por más cincuenta y ocho Studio. ¿Quieres una web así? Hablemos de tu proyecto.", captions: ["Proyecto entregado por *+58Studio*.", "¿Quieres una web así?\nHablemos de tu *proyecto*.", "more58studio@gmail.com"] }
+      ]
+    }
   },
 
   "2026-12-20-web-bonita": {
     title: "Una web bonita que no explica qué vendes es solo un adorno",
     pillar: "Mito / error + CTA",
     date: "2026-12-20",
-    duration: 23.0,
+    duration: 26.2,
     coverTime: 2.4,
     scenes: [
       {
-        start: 0, end: 3.3, theme: "dark", className: "hook", tag: "Mito / error · 05/07",
+        start: 0, end: 4.4, theme: "dark", className: "hook", tag: "Mito / error · 05/07",
         ghost: "web", chamibot: "alerta", chamibotPos: "hero",
         html: `
           <p class="kicker" data-anim="up" data-delay="0.05">Error frecuente</p>
@@ -378,7 +371,7 @@ window.VIDEOS = {
           <p class="hero-lede" data-anim="up" data-delay="0.52">Y un adorno no te consigue clientes.</p>`
       },
       {
-        start: 3.3, end: 8.3, theme: "cream", tag: "Decide en segundos", ghost: "01",
+        start: 4.4, end: 11, theme: "cream", tag: "Decide en segundos", ghost: "01",
         chamibot: "piensa", chamibotPos: "corner",
         html: `
           <p class="kicker" data-anim="up" data-delay="0.05">Tu visitante decide rápido</p>
@@ -390,7 +383,7 @@ window.VIDEOS = {
           </div>`
       },
       {
-        start: 8.3, end: 14.7, theme: "dark", tag: "Web que trabaja",
+        start: 11, end: 17.7, theme: "dark", tag: "Web que trabaja",
         chamibot: "senala", chamibotPos: "corner",
         html: `
           <p class="kicker" data-anim="up" data-delay="0.05">Una web que trabaja tiene</p>
@@ -402,7 +395,7 @@ window.VIDEOS = {
           </div>`
       },
       {
-        start: 14.7, end: 19.6, theme: "cream", tag: "Adorno vs herramienta",
+        start: 17.7, end: 21.3, theme: "cream", tag: "Adorno vs herramienta",
         chamibot: "saluda", chamibotPos: "corner",
         html: `
           <div class="compare">
@@ -420,7 +413,7 @@ window.VIDEOS = {
           <p class="lede mt-24 center" data-anim="up" data-delay="0.46">La diferencia no es más diseño: es <span class="strong">claridad</span>.</p>`
       },
       {
-        start: 19.6, end: 23.0, theme: "red", tag: "Revisión sin rodeos",
+        start: 21.3, end: 26.2, theme: "red", tag: "Revisión sin rodeos",
         chamibot: "saluda", chamibotPos: "hero",
         html: `
           <div class="cta-wrap">
@@ -430,30 +423,26 @@ window.VIDEOS = {
           </div>`
       }
     ],
-    captions: [
-      { start: 0.0, end: 2.8, text: "Una web *bonita* que no explica\nqué vendes es solo un *adorno*." },
-      { start: 2.8, end: 5.2, text: "Y un adorno no te\nconsigue *clientes*." },
-      { start: 5.2, end: 6.7, text: "Tu visitante decide en *segundos*." },
-      { start: 6.7, end: 8.3, text: "¿Qué haces, para quién\ny cómo *contactarte*?" },
-      { start: 8.3, end: 11.0, text: "Una promesa clara\nen la *portada*." },
-      { start: 11.0, end: 13.0, text: "Prueba visual real\ny un solo *botón*." },
-      { start: 13.0, end: 14.7, text: "El siguiente paso,\n*sin laberinto*." },
-      { start: 14.7, end: 17.2, text: "Adorno: bonito,\npero no explica qué *vendes*." },
-      { start: 17.2, end: 19.6, text: "Herramienta: claridad\npara que te *contacten*." },
-      { start: 19.6, end: 21.0, text: "Si tu web no responde eso…" },
-      { start: 21.0, end: 23.0, text: "*Hablemos* de tu proyecto.\nmore58studio@gmail.com" }
-    ]
+    voice: {
+      segments: [
+        { scene: 0, text: "Una web bonita que no explica qué vendes es solo un adorno.", captions: ["Una web *bonita* que no explica\nqué vendes es solo un *adorno*."] },
+        { scene: 1, text: "Si no responde qué haces, para quién es y cómo contactarte, el cliente se va a otra parte.", captions: ["Si tu web no responde qué haces,\npara quién es y cómo *contactarte*…", "el cliente se va a *otra parte*."] },
+        { scene: 2, text: "Una web que trabaja tiene una promesa clara, prueba visual real y un solo botón para contactarte.", captions: ["Una web que trabaja tiene\nuna promesa *clara*.", "Prueba visual real y un solo botón\npara *contactarte*."] },
+        { scene: 3, text: "La diferencia no es más diseño: es claridad.", captions: ["La diferencia no es más diseño:\nes *claridad*."] },
+        { scene: 4, text: "Si tu web no responde esas tres preguntas, hablemos de tu proyecto.", captions: ["Si tu web no responde esas 3 preguntas…", "*Hablemos* de tu proyecto.\nmore58studio@gmail.com"] }
+      ]
+    }
   },
 
   "2026-12-21-comardica-demo": {
     title: "COMARDICA: dos negocios, dos caminos claros en una web",
     pillar: "Demostrar",
     date: "2026-12-21",
-    duration: 24.5,
+    duration: 29.7,
     coverTime: 2.4,
     scenes: [
       {
-        start: 0, end: 3.3, theme: "dark", className: "hook", tag: "Demo · Proyecto entregado",
+        start: 0, end: 4.1, theme: "dark", className: "hook", tag: "Demo · Proyecto entregado",
         ghost: "2", chamibot: "senala", chamibotPos: "hero",
         html: `
           <p class="kicker" data-anim="up" data-delay="0.05">Demo · 06/07</p>
@@ -461,7 +450,7 @@ window.VIDEOS = {
           <p class="hero-lede" data-anim="up" data-delay="0.52">COMARDICA · Sitio corporativo bilingüe (ES / EN).</p>`
       },
       {
-        start: 3.3, end: 8.6, theme: "cream", tag: "COMARDICA · Dos divisiones", ghost: "01",
+        start: 4.1, end: 12.2, theme: "cream", tag: "COMARDICA · Dos divisiones", ghost: "01",
         chamibot: "piensa", chamibotPos: "corner",
         html: `
           <p class="kicker" data-anim="up" data-delay="0.05">El reto</p>
@@ -472,7 +461,7 @@ window.VIDEOS = {
           </div>`
       },
       {
-        start: 8.6, end: 14.8, theme: "dark", tag: "COMARDICA · Estructura",
+        start: 12.2, end: 17.8, theme: "dark", tag: "COMARDICA · Estructura",
         chamibot: "senala", chamibotPos: "corner",
         html: `
           <p class="kicker" data-anim="up" data-delay="0.05">Un sitio corporativo completo</p>
@@ -485,7 +474,7 @@ window.VIDEOS = {
           </div>`
       },
       {
-        start: 14.8, end: 20.4, theme: "cream", tag: "COMARDICA · Sitio publicado",
+        start: 17.8, end: 24.1, theme: "cream", tag: "COMARDICA · Sitio publicado",
         chamibot: "senala", chamibotPos: "corner",
         html: `
           <p class="kicker" data-anim="up" data-delay="0.05">Proyecto entregado por +58Studio</p>
@@ -496,7 +485,7 @@ window.VIDEOS = {
           </div>`
       },
       {
-        start: 20.4, end: 24.5, theme: "red", tag: "Tu empresa, clara desde el primer clic",
+        start: 24.1, end: 29.7, theme: "red", tag: "Tu empresa, clara desde el primer clic",
         chamibot: "celebra", chamibotPos: "hero",
         html: `
           <div class="cta-wrap">
@@ -507,28 +496,26 @@ window.VIDEOS = {
           </div>`
       }
     ],
-    captions: [
-      { start: 0.0, end: 2.8, text: "Dos negocios.\n*Dos caminos claros* en una sola web." },
-      { start: 2.8, end: 5.2, text: "COMARDICA: dos divisiones,\nuna sola *empresa*." },
-      { start: 5.2, end: 8.6, text: "El visitante debe entender\nen segundos *dónde entrar*." },
-      { start: 8.6, end: 11.4, text: "Construcción e Ingeniería\ny *Crude Oil Brokers*." },
-      { start: 11.4, end: 14.8, text: "Bilingüe ES / EN:\nnosotros, proyectos, equipo y *contacto*." },
-      { start: 14.8, end: 17.4, text: "Así se ve la portada\nen *escritorio*." },
-      { start: 17.4, end: 20.4, text: "Proyecto entregado\npor *+58Studio*." },
-      { start: 20.4, end: 22.2, text: "¿Tu empresa necesita ordenar\nsu *presencia digital*?" },
-      { start: 22.2, end: 24.5, text: "Hablemos de tu *proyecto*.\nmore58studio@gmail.com" }
-    ]
+    voice: {
+      segments: [
+        { scene: 0, text: "Dos negocios. Dos caminos claros en una sola web.", captions: ["Dos negocios.\n*Dos caminos claros* en una sola web."] },
+        { scene: 1, text: "COMARDICA tiene dos divisiones: Construcción e Ingeniería y Crude Oil Brokers. El visitante sabe dónde entrar.", captions: ["COMARDICA tiene dos divisiones:", "Construcción e Ingeniería\ny *Crude Oil Brokers*.", "El visitante sabe\n*dónde entrar*."] },
+        { scene: 2, text: "Bilingüe en español e inglés: ordena nosotros, proyectos, equipo y contacto.", captions: ["Bilingüe *ES / EN*:\nnosotros, proyectos, equipo y *contacto*."] },
+        { scene: 3, text: "Así se ve la portada en escritorio. Proyecto entregado por más cincuenta y ocho Studio.", captions: ["Así se ve la portada\nen *escritorio*.", "Proyecto entregado por *+58Studio*."] },
+        { scene: 4, text: "¿Tu empresa necesita ordenar su presencia digital? Hablemos de tu proyecto.", captions: ["¿Tu empresa necesita ordenar\nsu *presencia digital*?", "Hablemos de tu *proyecto*.\nmore58studio@gmail.com"] }
+      ]
+    }
   },
 
   "2026-12-22-que-es-una-api": {
     title: "¿Qué es una API y cómo sirve a tu negocio?",
     pillar: "Educar",
     date: "2026-12-22",
-    duration: 24.0,
+    duration: 26.7,
     coverTime: 2.4,
     scenes: [
       {
-        start: 0, end: 3.3, theme: "dark", className: "hook", tag: "Educar · 07/07",
+        start: 0, end: 5.1, theme: "dark", className: "hook", tag: "Educar · 07/07",
         ghost: "API", chamibot: "piensa", chamibotPos: "hero",
         html: `
           <p class="kicker" data-anim="up" data-delay="0.05">Educar · 07/07</p>
@@ -536,7 +523,7 @@ window.VIDEOS = {
           <p class="hero-lede" data-anim="up" data-delay="0.54">Tú pides algo; alguien lo lleva, lo procesa y te trae la respuesta.</p>`
       },
       {
-        start: 3.3, end: 8.5, theme: "cream", tag: "La idea en una frase", ghost: "01",
+        start: 5.1, end: 10, theme: "cream", tag: "La idea en una frase", ghost: "01",
         chamibot: "senala", chamibotPos: "corner",
         html: `
           <p class="kicker" data-anim="up" data-delay="0.05">En palabras simples</p>
@@ -550,7 +537,7 @@ window.VIDEOS = {
           </div>`
       },
       {
-        start: 8.5, end: 15.0, theme: "dark", tag: "Ejemplo cotidiano",
+        start: 10, end: 16.1, theme: "dark", tag: "Ejemplo cotidiano",
         chamibot: "piensa", chamibotPos: "corner",
         html: `
           <p class="kicker" data-anim="up" data-delay="0.05">Un ejemplo sencillo</p>
@@ -562,7 +549,7 @@ window.VIDEOS = {
           </div>`
       },
       {
-        start: 15.0, end: 20.4, theme: "cream", tag: "Lo importante",
+        start: 16.1, end: 21.7, theme: "cream", tag: "Lo importante",
         chamibot: "senala", chamibotPos: "corner",
         html: `
           <p class="kicker" data-anim="up" data-delay="0.05">No necesitas ser técnico</p>
@@ -573,7 +560,7 @@ window.VIDEOS = {
           </div>`
       },
       {
-        start: 20.4, end: 24.0, theme: "red", tag: "+58CODE · Tecnología y sistemas",
+        start: 21.7, end: 26.7, theme: "red", tag: "+58CODE · Tecnología y sistemas",
         chamibot: "saluda", chamibotPos: "hero",
         html: `
           <div class="cta-wrap">
@@ -584,17 +571,14 @@ window.VIDEOS = {
           </div>`
       }
     ],
-    captions: [
-      { start: 0.0, end: 2.8, text: "¿Qué es una *API*?\nPiensa en el *mesero* de tu negocio." },
-      { start: 2.8, end: 5.2, text: "Tú pides algo; la API lo lleva,\nlo procesa y te trae *la respuesta*." },
-      { start: 5.2, end: 8.5, text: "Cada vez que tu web conecta\ncon otra herramienta, hay una *API*." },
-      { start: 8.5, end: 11.0, text: "Alguien llena un formulario\ny pasan *tres cosas*." },
-      { start: 11.0, end: 13.0, text: "La API envía los datos\na tu *registro*." },
-      { start: 13.0, end: 15.0, text: "Y te llega un *aviso ordenado*." },
-      { start: 15.0, end: 17.6, text: "No necesitas entender la *jerga*." },
-      { start: 17.6, end: 20.4, text: "Necesitas saber qué proceso\nquieres *ordenar*." },
-      { start: 20.4, end: 22.2, text: "¿Quieres conectar tus *herramientas*?" },
-      { start: 22.2, end: 24.0, text: "Hablemos de tu *proyecto*.\nmore58studio@gmail.com" }
-    ]
+    voice: {
+      segments: [
+        { scene: 0, text: "¿Qué es una API? Piensa en el mesero entre tu web y tu negocio.", captions: ["¿Qué es una *API*?\nPiensa en el *mesero* entre tu web y tu negocio."] },
+        { scene: 1, text: "Cada vez que tu web conecta con otra herramienta, hay una API trabajando.", captions: ["Cada vez que tu web conecta\ncon otra herramienta…", "hay una *API* trabajando."] },
+        { scene: 2, text: "Alguien llena un formulario: la API envía los datos a tu registro y te llega un aviso ordenado.", captions: ["Alguien llena un formulario:", "La API envía los datos\na tu *registro*…", "…y te llega un *aviso ordenado*."] },
+        { scene: 3, text: "No necesitas entender la jerga. Necesitas saber qué proceso quieres ordenar.", captions: ["No necesitas entender la *jerga*.", "Necesitas saber qué proceso\nquieres *ordenar*."] },
+        { scene: 4, text: "¿Tienes una idea para conectar tus herramientas? Hablemos de tu proyecto.", captions: ["¿Tienes una idea para conectar\ntus *herramientas*?", "Hablemos de tu *proyecto*.\nmore58studio@gmail.com"] }
+      ]
+    }
   }
 };

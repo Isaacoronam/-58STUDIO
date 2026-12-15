@@ -1,18 +1,23 @@
 #!/usr/bin/env python3
-"""Coloca SFX reales con Real SFX y mezcla el audio de cada video.
+"""Construye el audio final de cada video: voz sintética + cama musical CC0 + SFX.
 
-Uso (con Python 3.12 y ffmpeg disponibles):
-    C:\\Users\\nexxus\\.local\\bin\\python3.12.exe social/tools/build_audio.py [slug ...]
+Pipeline por pieza:
+  1. `build_voice_plan.js` exporta la narración de videos-data.js (si falta el plan).
+  2. `build_voice.py` sintetiza la voz con Piper TTS local (si falta la pista o con --refresh-voice).
+  3. `prepare_music.py` recorta y normaliza la cama musical CC0 (si falta o con --refresh-music).
+  4. Real SFX `from_cues.py` elige y coloca los SFX reales sobre los cues de la pieza.
+  5. Real SFX `mix.py --base-audio voice-track.wav music-bed.wav --duck-music --target-lufs -14`
+     mezcla voz + música (con ducking bajo la voz) + SFX, masteriza y muxa el video.
+  6. FFmpeg normaliza el video a yuv420p/bt709 y escribe social/exports/<slug>.mp4.
 
-Entrada:
-  - social/audio/cues/<slug>.json
-  - social/audio/work/<slug>/video-silent.mp4 (generado por render_videos.js)
-Salida:
-  - social/audio/work/<slug>/cues-real.json
-  - social/audio/work/<slug>/mix.mp4
-  - social/exports/<slug>.mp4
+Uso (Python 3.12 recomendado; FFmpeg en PATH o FFMPEG_BIN):
+    python social/tools/build_audio.py [slug ...] [--refresh-voice] [--refresh-music]
 """
+from __future__ import annotations
+
+import argparse
 import glob
+import json
 import os
 import shutil
 import subprocess
@@ -24,77 +29,182 @@ REAL_SFX = Path.home() / ".agents" / "skills" / "real-sfx" / "scripts"
 WORK = ROOT / "social" / "audio" / "work"
 CUES = ROOT / "social" / "audio" / "cues"
 EXPORTS = ROOT / "social" / "exports"
+PLAN = ROOT / "social" / "audio" / "voice" / "plan.json"
+TARGET_LUFS = -14
+CEILING_DB = -1.0
 
 
-def find_ffmpeg_bin():
+def find_ffmpeg_bin() -> Path:
     env = os.environ.get("FFMPEG_BIN")
     if env and (Path(env) / "ffmpeg.exe").exists():
-        return env
-    cands = glob.glob(str(Path(os.environ["LOCALAPPDATA"]) / "Microsoft" / "WinGet" / "Packages" / "*FFmpeg*" / "**" / "ffmpeg.exe"), recursive=True)
+        return Path(env)
+    cands = glob.glob(
+        str(
+            Path(os.environ["LOCALAPPDATA"])
+            / "Microsoft"
+            / "WinGet"
+            / "Packages"
+            / "*FFmpeg*"
+            / "**"
+            / "ffmpeg.exe"
+        ),
+        recursive=True,
+    )
     if cands:
-        return str(Path(cands[0]).parent)
+        return Path(cands[0]).parent
     which = shutil.which("ffmpeg")
     if which:
-        return str(Path(which).parent)
+        return Path(which).parent
     raise SystemExit("No se encontró ffmpeg. Define FFMPEG_BIN con la carpeta que contiene ffmpeg.exe")
 
 
-def main():
+def run_logged(cmd: list[str], log_path: Path, env: dict, label: str) -> None:
+    r = subprocess.run(cmd, cwd=str(ROOT), env=env, capture_output=True, text=True, encoding="utf-8", errors="replace")
+    log_path.write_text(r.stdout + "\n---STDERR---\n" + r.stderr, encoding="utf-8")
+    lines = [ln for ln in r.stdout.strip().splitlines() if ln.strip()]
+    if lines:
+        print("\n".join(lines[-8:]))
+    if r.returncode != 0:
+        print(r.stderr[-1800:])
+        raise SystemExit(f"{label} falló (código {r.returncode})")
+
+
+def ensure_voice_and_music(slugs: list[str], refresh_voice: bool, refresh_music: bool, env: dict) -> None:
+    if not PLAN.exists():
+        print("Plan de voz ausente: generando plan.json...")
+        r = subprocess.run(["node", str(ROOT / "social/tools/build_voice_plan.js")], cwd=str(ROOT), env=env)
+        if r.returncode != 0:
+            raise SystemExit("Falló build_voice_plan.js")
+    missing_voice = refresh_voice or any(not (WORK / s / "voice-track.wav").exists() for s in slugs)
+    if missing_voice:
+        cmd = [sys.executable, str(ROOT / "social/tools/build_voice.py"), *slugs]
+        r = subprocess.run(cmd, cwd=str(ROOT), env=env)
+        if r.returncode != 0:
+            raise SystemExit("Falló build_voice.py")
+    missing_music = refresh_music or any(not (WORK / s / "music-bed.wav").exists() for s in slugs)
+    if missing_music:
+        cmd = [sys.executable, str(ROOT / "social/tools/prepare_music.py"), *slugs]
+        r = subprocess.run(cmd, cwd=str(ROOT), env=env)
+        if r.returncode != 0:
+            raise SystemExit("Falló prepare_music.py")
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("slugs", nargs="*")
+    ap.add_argument("--refresh-voice", action="store_true", help="Regenera la voz aunque exista")
+    ap.add_argument("--refresh-music", action="store_true", help="Regenera las camas musicales aunque existan")
+    args = ap.parse_args()
+
     ffbin = find_ffmpeg_bin()
     env = os.environ.copy()
-    env["PATH"] = ffbin + os.pathsep + str(Path.home() / ".local" / "bin") + os.pathsep + env.get("PATH", "")
+    env["PATH"] = str(ffbin) + os.pathsep + str(Path.home() / ".local" / "bin") + os.pathsep + env.get("PATH", "")
     py = sys.executable
-    slugs = sys.argv[1:]
+    slugs = args.slugs or sorted(p.stem for p in CUES.glob("*.json"))
     if not slugs:
-        slugs = sorted(p.stem for p in CUES.glob("*.json"))
+        raise SystemExit("No hay cues en social/audio/cues/")
+    ensure_voice_and_music(slugs, args.refresh_voice, args.refresh_music, env)
+
     for slug in slugs:
         cues_in = CUES / f"{slug}.json"
         work = WORK / slug
         silent = work / "video-silent.mp4"
-        if not cues_in.exists():
-            print(f"[{slug}] sin cues; se omite")
-            continue
-        if not silent.exists():
-            print(f"[{slug}] sin video-silent.mp4; renderiza primero")
-            continue
+        voice = work / "voice-track.wav"
+        music = work / "music-bed.wav"
+        missing = [str(p.relative_to(ROOT)) for p in (cues_in, silent, voice, music) if not p.exists()]
+        if missing:
+            raise SystemExit(f"[{slug}] faltan insumos: {', '.join(missing)}. Renderiza primero con render_videos.js.")
         resolved = work / "cues-real.json"
         mix_out = work / "mix.mp4"
-        log1 = work / "from_cues.log"
-        log2 = work / "mix.log"
-        cmd1 = [py, str(REAL_SFX / "from_cues.py"), str(cues_in), "--video", str(silent), "--out", str(resolved), "--ui", "auto", "--no-stems"]
-        print(f"\n[{slug}] from_cues...")
-        r1 = subprocess.run(cmd1, cwd=str(ROOT), env=env, capture_output=True, text=True, encoding="utf-8", errors="replace")
-        log1.write_text(r1.stdout + "\n---STDERR---\n" + r1.stderr, encoding="utf-8")
-        print("\n".join(r1.stdout.strip().splitlines()[-8:]))
-        if r1.returncode != 0:
-            print(r1.stderr[-1500:])
-            raise SystemExit(f"from_cues falló para {slug}")
-        cmd2 = [py, str(REAL_SFX / "mix.py"), str(resolved), "--out", str(mix_out), "--target-lufs", "-14", "--stems"]
-        print(f"[{slug}] mix...")
-        r2 = subprocess.run(cmd2, cwd=str(ROOT), env=env, capture_output=True, text=True, encoding="utf-8", errors="replace")
-        log2.write_text(r2.stdout + "\n---STDERR---\n" + r2.stderr, encoding="utf-8")
-        print("\n".join(r2.stdout.strip().splitlines()[-10:]))
-        if r2.returncode != 0:
-            print(r2.stderr[-1500:])
-            raise SystemExit(f"mix falló para {slug}")
+
+        print(f"\n[{slug}] 1/4 Real SFX from_cues (elige y coloca SFX)...")
+        run_logged(
+            [
+                py,
+                str(REAL_SFX / "from_cues.py"),
+                str(cues_in),
+                "--video",
+                str(silent),
+                "--out",
+                str(resolved),
+                "--ui",
+                "auto",
+                "--no-stems",
+            ],
+            work / "from_cues.log",
+            env,
+            f"from_cues ({slug})",
+        )
+
+        print(f"[{slug}] 2/4 Real SFX mix (voz + música con ducking + SFX → {TARGET_LUFS} LUFS / {CEILING_DB} dBTP)...")
+        run_logged(
+            [
+                py,
+                str(REAL_SFX / "mix.py"),
+                str(resolved),
+                "--out",
+                str(mix_out),
+                "--base-audio",
+                str(voice),
+                str(music),
+                "--duck-music",
+                "--target-lufs",
+                str(TARGET_LUFS),
+                "--ceiling-db",
+                str(CEILING_DB),
+                "--stems",
+            ],
+            work / "mix.log",
+            env,
+            f"mix ({slug})",
+        )
+
+        print(f"[{slug}] 3/4 normalizando video a yuv420p/bt709...")
         EXPORTS.mkdir(parents=True, exist_ok=True)
         final = EXPORTS / f"{slug}.mp4"
-        # Normalizar el video a yuv420p limitado (los cuadros JPEG de origen son full-range)
-        # conservando el audio AAC ya mezclado.
-        cmd3 = [
-            str(Path(ffbin) / "ffmpeg.exe"), "-y", "-loglevel", "error", "-i", str(mix_out),
-            "-c:v", "libx264", "-preset", "medium", "-crf", "18",
-            "-vf", "scale=in_range=full:out_range=tv:in_color_matrix=bt601:out_color_matrix=bt709,format=yuv420p",
-            "-color_range", "tv", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
-            "-c:a", "copy", "-movflags", "+faststart", str(final),
-        ]
-        print(f"[{slug}] normalizando video a yuv420p...")
-        r3 = subprocess.run(cmd3, cwd=str(ROOT), env=env, capture_output=True, text=True, encoding="utf-8", errors="replace")
-        if r3.returncode != 0:
-            print(r3.stderr[-1000:])
+        r = subprocess.run(
+            [
+                str(ffbin / "ffmpeg.exe"),
+                "-y",
+                "-loglevel",
+                "error",
+                "-i",
+                str(mix_out),
+                "-c:v",
+                "libx264",
+                "-preset",
+                "medium",
+                "-crf",
+                "18",
+                "-vf",
+                "scale=in_range=full:out_range=tv:in_color_matrix=bt601:out_color_matrix=bt709,format=yuv420p",
+                "-color_range",
+                "tv",
+                "-colorspace",
+                "bt709",
+                "-color_primaries",
+                "bt709",
+                "-color_trc",
+                "bt709",
+                "-c:a",
+                "copy",
+                "-movflags",
+                "+faststart",
+                str(final),
+            ],
+            cwd=str(ROOT),
+            env=env,
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+            errors="replace",
+        )
+        if r.returncode != 0:
+            print(r.stderr[-1200:])
             raise SystemExit(f"normalización falló para {slug}")
-        print(f"[{slug}] exportado: {final}")
+        print(f"[{slug}] 4/4 exportado: {final}")
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())

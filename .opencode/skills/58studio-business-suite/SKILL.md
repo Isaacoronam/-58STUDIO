@@ -164,29 +164,33 @@ Lee `social-marketing-playbook.md` y `creator-benchmark.md`.
 - Audita los perfiles de referencia y el enlace TikTok antes de extraer patrones. Marca como pendientes los que no se puedan comprobar.
 - El contenido debe ser exclusivamente sistemas y tecnología.
 - Crea pilares, calendario, guiones, hooks, storyboard, texto en pantalla, captions independientes por plataforma, fuentes y CTA único.
+- Para revisar hooks, guiones, captions y plan de 30 días usa también la skill `social-growth-review` y las herramientas locales `social/tools/hookscore_es.py`, `beats_es.py`, `caption_lint_es.py` y `estilo_es.py` (atribución MIT en `social/tools/THIRD-PARTY-NOTICES.md`). La auditoría orgánica con evidencia A/B/C está en `social/tiktok-audit-guide.md`, sin KSS MCP ni APIs de pago.
 - Revisa métricas con fecha y datos visibles; optimiza por retención, guardados, compartidos, clics y leads cualificados, no por seguidores únicamente.
 - Proporciona un plan sostenible de 30 días acorde a la capacidad real.
 - No clonar la identidad, voz o vídeos de creadores. No usar material, música o voces sin licencia/consentimiento.
-- Mantén revisión humana y aprobación explícita antes de publicar o programar cualquier contenido.
+- Mantén revisión humana y aprobación explícita antes de publicar o programar cualquier contenido. La publicación oficial preparada vive en `social/publisher/` y solo actúa con aprobación en `approvals.json` y OAuth del usuario.
 
 ## Modo video — escenas HTML + audio licenciado
 
 Pipeline actual en `social/`:
 
-1. Guion y captions en `social/videos/*.md`.
-2. Escenas verticales 1080×1920 en `social/videos/scenes/` con `window.DURATION` y `window.renderFrame(t)`.
-3. Render cuadro a cuadro con Playwright/Edge y codificación H.264 con FFmpeg.
-4. Diseño de sonido: cues desde los tiempos de escena; **Real SFX** coloca sonidos reales en el fotograma exacto; **Earshot** fabrica los SFX que falten y mide/escucha; **Openverse** aporta audios con licencia abierta.
-5. Licencias permitidas: CC0, dominio público y CC BY. Prohibidas NC, ND y SA. Registrar créditos en `social/audio/CREDITS.md`.
-6. QA: sincronía, duración, loudness ~−14 LUFS, pico ≤ −1 dBTP, ausencia de clics y clipping, revisión humana.
-7. Entrega MP4 + portada + guion + caption + fuentes + créditos. No publicar ni programar automáticamente.
+1. Guion, narración hablada y captions en `social/videos/scenes/videos-data.js` (`voice.segments`); documentación generada en `social/videos/semana-1/` y `social/drafts/semana-1.md`.
+2. Escenas verticales 1080×1920 en `social/videos/scenes/` con `window.DURATION` y `window.renderFrame(t)`; los subtítulos se derivan de la narración.
+3. Render cuadro a cuadro con Playwright/Edge y codificación H.264 con FFmpeg (`social/tools/render_videos.js`).
+4. **Voz sintética local:** Piper TTS 1.9.1 (MIT, fuera del repo, `es_MX-ald-medium` por defecto). `build_voice_plan.js` + `build_voice.py` sintetizan por escena y verifican que cada frase quepa antes del corte. Muestras de voz en `social/audio/voice/muestras-voces.html`. No clonar voces.
+5. **Música:** cama instrumental continua CC0/PD/CC BY elegida en `social/audio/library/music/` (semana 1: «Unpretentious Reveal (no drums)» de Drakensson, CC0 1.0); `prepare_music.py` la recorta y normaliza; `build_audio.py` la mezcla con ducking bajo la voz.
+6. **SFX:** cues desde las escenas; **Real SFX** coloca sonidos reales en el fotograma exacto y masteriza a ~−14 LUFS / pico ≤ −1 dBTP. **Earshot** está disponible para medir/auditar; **Openverse** aporta audios con licencia abierta.
+7. Licencias permitidas: CC0, dominio público y CC BY. Prohibidas NC, ND y SA. Registrar créditos en `social/audio/CREDITS.md`.
+8. QA: sincronía, duración, loudness ~−14 LUFS, pico ≤ −1 dBTP, sin silencios largos, voz clara, música con ducking, revisión humana. Medición en `social/audio/QA-15-12-2026.md`.
+9. Entrega MP4 + portada + guion + caption + fuentes + créditos. No publicar por iniciativa propia; la vía manual está en `social/drafts/semana-1.md` y la API oficial preparada en `social/publisher/` exige aprobación y OAuth.
 
 Reglas:
 
-- No usar música de YouTube ni audio sin licencia dentro del video. La música opcional se elige en la biblioteca oficial de la plataforma al publicar.
-- No clonar voz. Solo usar voz del usuario con consentimiento o voz sintética autorizada.
+- No usar música de YouTube, TikTok trends ni audio sin licencia dentro del video; la música del archivo debe ser CC0/PD/CC BY y estar acreditada.
+- No clonar voz. Solo usar voz propia con consentimiento o voz sintética autorizada (Piper TTS local).
 - No instalar Earshot, Real SFX, FFmpeg, modelos de escucha ni skills adicionales sin autorización; documentar versiones y licencias.
 - Revisar safe zones, subtítulos, branding, logo transparente y calidad en móvil.
+- No automatizar DMs, comentarios, seguidores ni interacciones.
 
 ## Entrega final obligatoria
 

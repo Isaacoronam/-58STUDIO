@@ -1,0 +1,38 @@
+[
+  {
+    "id": "2d3e2484-5518-4c9c-ab64-706e0297db6d",
+    "title": "Unpretentious Reveal (no drums)",
+    "creator": "Drakensson",
+    "license": "cc0",
+    "license_version": "1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "freesound",
+    "provider": "freesound",
+    "foreign_landing_url": "https://freesound.org/people/Drakensson/sounds/529381",
+    "url": "https://cdn.freesound.org/previews/529/529381_6628165-hq.mp3",
+    "filesize": 1445811,
+    "filetype": "mp3",
+    "attribution": "\"Unpretentious Reveal (no drums)\" by Drakensson is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+    "tags": [
+      "soundtrack",
+      "business",
+      "electronic",
+      "synthesizer",
+      "promo",
+      "presentation",
+      "drama",
+      "tv",
+      "music",
+      "advertising",
+      "technology",
+      "documentary",
+      "corporate",
+      "trailer"
+    ],
+    "local_file": "social/audio/library/music/unpretentious-reveal-no-drums.mp3",
+    "downloaded_at": "2026-12-15T10:47:30-0400",
+    "duration_ms": 59416,
+    "duration_seconds": 59.416,
+    "use": "Cama musical instrumental de fondo para la semana 1; se recorta y mezcla a bajo nivel con ducking bajo la voz."
+  }
+]

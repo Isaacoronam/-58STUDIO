@@ -171,3 +171,5 @@ Cada plantilla tiene espacios entre corchetes. Sustituye por tus datos reales. E
 - [ ] Los datos de negocio salen de `company-profile.md` y no hay cifras inventadas.
 - [ ] La prueba visual es propia o autorizada.
 - [ ] El tono es directo, cercano y profesional; sin humo de gurú.
+- [ ] El hook pasó `python social/tools/hookscore_es.py --hook "..."` (filtro de hooks flojos, no oráculo de vistas) y el guion se midió con `beats_es.py`.
+- [ ] La narración cabe en las escenas con voz sintética (`build_voice.py` sin márgenes negativos) y el caption pasa `caption_lint_es.py`.

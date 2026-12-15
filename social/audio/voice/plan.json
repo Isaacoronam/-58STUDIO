@@ -1,0 +1,401 @@
+{
+  "generated_by": "social/tools/build_voice_plan.js",
+  "config": {
+    "model": "es_MX-ald-medium",
+    "lengthScale": 0.95,
+    "lead": 0.12,
+    "sentenceSilence": 0.08
+  },
+  "videos": {
+    "2026-12-16-vendes-por-instagram": {
+      "duration": 29,
+      "title": "Vendes por Instagram y en Google no apareces",
+      "date": "2026-12-16",
+      "segments": [
+        {
+          "scene": 0,
+          "text": "Vendes por Instagram. Pero en Google no apareces.",
+          "captions": [
+            "Vendes por *Instagram*.\nPero en Google *no apareces*."
+          ],
+          "scene_start": 0,
+          "scene_end": 3.6
+        },
+        {
+          "scene": 1,
+          "text": "Tu negocio vive respondiendo mensajes: precios, horarios, cómo comprar.",
+          "captions": [
+            "Tu negocio vive respondiendo mensajes.",
+            "Precios, horarios, *cómo comprar*."
+          ],
+          "scene_start": 3.6,
+          "scene_end": 9.1
+        },
+        {
+          "scene": 2,
+          "text": "Una web propia ordena lo que repites: qué haces, tu carta o servicios y un botón claro para contactarte.",
+          "captions": [
+            "Una web propia ordena\nlo que *repites*.",
+            "Qué haces, tu carta o servicios\ny un *botón claro* para contactarte."
+          ],
+          "scene_start": 9.1,
+          "scene_end": 17.3
+        },
+        {
+          "scene": 3,
+          "text": "Así se ve en Ross Pastry: carta, galería y pasos de pedido claros.",
+          "captions": [
+            "Así se ve en *Ross Pastry*:\ncarta, galería y pasos de pedido claros."
+          ],
+          "scene_start": 17.3,
+          "scene_end": 22.5
+        },
+        {
+          "scene": 4,
+          "text": "Tu web no necesita ser enorme. Necesita ser clara. Hablemos de tu proyecto.",
+          "captions": [
+            "Tu web no necesita ser enorme.\nNecesita ser *clara*.",
+            "Hablemos de tu *proyecto*.\nmore58studio@gmail.com"
+          ],
+          "scene_start": 22.5,
+          "scene_end": 29
+        }
+      ]
+    },
+    "2026-12-17-de-pdf-a-web": {
+      "duration": 27.8,
+      "title": "De PDF corporativo a web local",
+      "date": "2026-12-17",
+      "segments": [
+        {
+          "scene": 0,
+          "text": "Teníamos un PDF corporativo. Lo convertimos en esta web.",
+          "captions": [
+            "Teníamos un *PDF corporativo*.\nLo convertimos en *esta web*."
+          ],
+          "scene_start": 0,
+          "scene_end": 5.2
+        },
+        {
+          "scene": 1,
+          "text": "Un PDF está pensado para imprimir, no para navegar en el celular.",
+          "captions": [
+            "Un PDF está pensado para imprimir,\nno para *navegar en el celular*."
+          ],
+          "scene_start": 5.2,
+          "scene_end": 10.1
+        },
+        {
+          "scene": 2,
+          "text": "Una portada que responde en tres segundos: quién eres, qué haces y cómo contactarte.",
+          "captions": [
+            "Una portada que responde\nen *3 segundos*.",
+            "Quién eres, qué haces\ny cómo *contactarte*."
+          ],
+          "scene_start": 10.1,
+          "scene_end": 16.4
+        },
+        {
+          "scene": 3,
+          "text": "Ordenamos, diseñamos, construimos y probamos. La web sigue en vista previa local.",
+          "captions": [
+            "Ordenamos, diseñamos,\nconstruimos y *probamos*.",
+            "La web sigue en *vista previa local*."
+          ],
+          "scene_start": 16.4,
+          "scene_end": 23.1
+        },
+        {
+          "scene": 4,
+          "text": "Si solo tienes un PDF o un perfil, hablemos de tu proyecto.",
+          "captions": [
+            "¿Solo tienes un PDF o un perfil?",
+            "Hablemos de tu *proyecto*.\nmore58studio@gmail.com"
+          ],
+          "scene_start": 23.1,
+          "scene_end": 27.8
+        }
+      ]
+    },
+    "2026-12-18-ia-o-formulario": {
+      "duration": 29.4,
+      "title": "¿Tu negocio necesita IA? Quizá primero ordenar un formulario",
+      "date": "2026-12-18",
+      "segments": [
+        {
+          "scene": 0,
+          "text": "¿Tu negocio necesita inteligencia artificial? Primero, ordena un formulario.",
+          "captions": [
+            "¿Tu negocio necesita *IA*?\nPrimero, ordena un *formulario*."
+          ],
+          "scene_start": 0,
+          "scene_end": 5.3
+        },
+        {
+          "scene": 1,
+          "text": "La inteligencia artificial no arregla el desorden: lo acelera.",
+          "captions": [
+            "La IA no arregla el desorden:\nlo *acelera*."
+          ],
+          "scene_start": 5.3,
+          "scene_end": 9.4
+        },
+        {
+          "scene": 2,
+          "text": "Captura el dato, guárdalo y avisa. Llega completo, a la persona correcta, sin copiar y pegar.",
+          "captions": [
+            "Captura el dato, guárdalo y *avisa*.",
+            "Llega completo, a la persona correcta,\nsin *copiar y pegar*."
+          ],
+          "scene_start": 9.4,
+          "scene_end": 16.3
+        },
+        {
+          "scene": 3,
+          "text": "Ordena el proceso: qué dato entra y quién recibe el aviso. Después evalúa si necesitas inteligencia artificial.",
+          "captions": [
+            "Ordena el proceso:\nqué dato entra y quién recibe el *aviso*.",
+            "Después evalúa si necesitas *IA*."
+          ],
+          "scene_start": 16.3,
+          "scene_end": 24.2
+        },
+        {
+          "scene": 4,
+          "text": "Si vives en hojas de cálculo y mensajes sueltos, hablemos de ordenarlo.",
+          "captions": [
+            "Si vives en hojas de cálculo\ny mensajes sueltos…",
+            "*Hablemos de ordenarlo*.\nmore58studio@gmail.com"
+          ],
+          "scene_start": 24.2,
+          "scene_end": 29.4
+        }
+      ]
+    },
+    "2026-12-19-ross-pastry-demo": {
+      "duration": 30,
+      "title": "Ross Pastry: una web pensada para pedir sin mil mensajes",
+      "date": "2026-12-19",
+      "segments": [
+        {
+          "scene": 0,
+          "text": "Así se ve una web pensada para pedir sin mil mensajes.",
+          "captions": [
+            "Así se ve una web pensada\npara *pedir sin mil mensajes*."
+          ],
+          "scene_start": 0,
+          "scene_end": 3.6
+        },
+        {
+          "scene": 1,
+          "text": "Ross Pastry, repostería artesanal en Coro, Falcón. Carta y galería para ver antes de escribir.",
+          "captions": [
+            "Ross Pastry, repostería artesanal\nen *Coro, Falcón*.",
+            "Carta y galería para ver\nantes de *escribir*."
+          ],
+          "scene_start": 3.6,
+          "scene_end": 10.8
+        },
+        {
+          "scene": 2,
+          "text": "El sitio guía el pedido: celebración, fecha, tema, tamaño o referencia.",
+          "captions": [
+            "El sitio guía el pedido:\ncelebración, fecha y tema.",
+            "Tamaño o *referencia*."
+          ],
+          "scene_start": 10.8,
+          "scene_end": 17.4
+        },
+        {
+          "scene": 3,
+          "text": "Botón de WhatsApp para iniciar el pedido, en la portada y en los puntos de contacto.",
+          "captions": [
+            "Botón de *WhatsApp*\npara iniciar el pedido,",
+            "en la portada y en los\n*puntos de contacto*."
+          ],
+          "scene_start": 17.4,
+          "scene_end": 23.1
+        },
+        {
+          "scene": 4,
+          "text": "Proyecto entregado por más cincuenta y ocho Studio. ¿Quieres una web así? Hablemos de tu proyecto.",
+          "captions": [
+            "Proyecto entregado por *+58Studio*.",
+            "¿Quieres una web así?\nHablemos de tu *proyecto*.",
+            "more58studio@gmail.com"
+          ],
+          "scene_start": 23.1,
+          "scene_end": 30
+        }
+      ]
+    },
+    "2026-12-20-web-bonita": {
+      "duration": 26.2,
+      "title": "Una web bonita que no explica qué vendes es solo un adorno",
+      "date": "2026-12-20",
+      "segments": [
+        {
+          "scene": 0,
+          "text": "Una web bonita que no explica qué vendes es solo un adorno.",
+          "captions": [
+            "Una web *bonita* que no explica\nqué vendes es solo un *adorno*."
+          ],
+          "scene_start": 0,
+          "scene_end": 4.4
+        },
+        {
+          "scene": 1,
+          "text": "Si no responde qué haces, para quién es y cómo contactarte, el cliente se va a otra parte.",
+          "captions": [
+            "Si tu web no responde qué haces,\npara quién es y cómo *contactarte*…",
+            "el cliente se va a *otra parte*."
+          ],
+          "scene_start": 4.4,
+          "scene_end": 11
+        },
+        {
+          "scene": 2,
+          "text": "Una web que trabaja tiene una promesa clara, prueba visual real y un solo botón para contactarte.",
+          "captions": [
+            "Una web que trabaja tiene\nuna promesa *clara*.",
+            "Prueba visual real y un solo botón\npara *contactarte*."
+          ],
+          "scene_start": 11,
+          "scene_end": 17.7
+        },
+        {
+          "scene": 3,
+          "text": "La diferencia no es más diseño: es claridad.",
+          "captions": [
+            "La diferencia no es más diseño:\nes *claridad*."
+          ],
+          "scene_start": 17.7,
+          "scene_end": 21.3
+        },
+        {
+          "scene": 4,
+          "text": "Si tu web no responde esas tres preguntas, hablemos de tu proyecto.",
+          "captions": [
+            "Si tu web no responde esas 3 preguntas…",
+            "*Hablemos* de tu proyecto.\nmore58studio@gmail.com"
+          ],
+          "scene_start": 21.3,
+          "scene_end": 26.2
+        }
+      ]
+    },
+    "2026-12-21-comardica-demo": {
+      "duration": 29.7,
+      "title": "COMARDICA: dos negocios, dos caminos claros en una web",
+      "date": "2026-12-21",
+      "segments": [
+        {
+          "scene": 0,
+          "text": "Dos negocios. Dos caminos claros en una sola web.",
+          "captions": [
+            "Dos negocios.\n*Dos caminos claros* en una sola web."
+          ],
+          "scene_start": 0,
+          "scene_end": 4.1
+        },
+        {
+          "scene": 1,
+          "text": "COMARDICA tiene dos divisiones: Construcción e Ingeniería y Crude Oil Brokers. El visitante sabe dónde entrar.",
+          "captions": [
+            "COMARDICA tiene dos divisiones:",
+            "Construcción e Ingeniería\ny *Crude Oil Brokers*.",
+            "El visitante sabe\n*dónde entrar*."
+          ],
+          "scene_start": 4.1,
+          "scene_end": 12.2
+        },
+        {
+          "scene": 2,
+          "text": "Bilingüe en español e inglés: ordena nosotros, proyectos, equipo y contacto.",
+          "captions": [
+            "Bilingüe *ES / EN*:\nnosotros, proyectos, equipo y *contacto*."
+          ],
+          "scene_start": 12.2,
+          "scene_end": 17.8
+        },
+        {
+          "scene": 3,
+          "text": "Así se ve la portada en escritorio. Proyecto entregado por más cincuenta y ocho Studio.",
+          "captions": [
+            "Así se ve la portada\nen *escritorio*.",
+            "Proyecto entregado por *+58Studio*."
+          ],
+          "scene_start": 17.8,
+          "scene_end": 24.1
+        },
+        {
+          "scene": 4,
+          "text": "¿Tu empresa necesita ordenar su presencia digital? Hablemos de tu proyecto.",
+          "captions": [
+            "¿Tu empresa necesita ordenar\nsu *presencia digital*?",
+            "Hablemos de tu *proyecto*.\nmore58studio@gmail.com"
+          ],
+          "scene_start": 24.1,
+          "scene_end": 29.7
+        }
+      ]
+    },
+    "2026-12-22-que-es-una-api": {
+      "duration": 26.7,
+      "title": "¿Qué es una API y cómo sirve a tu negocio?",
+      "date": "2026-12-22",
+      "segments": [
+        {
+          "scene": 0,
+          "text": "¿Qué es una API? Piensa en el mesero entre tu web y tu negocio.",
+          "captions": [
+            "¿Qué es una *API*?\nPiensa en el *mesero* entre tu web y tu negocio."
+          ],
+          "scene_start": 0,
+          "scene_end": 5.1
+        },
+        {
+          "scene": 1,
+          "text": "Cada vez que tu web conecta con otra herramienta, hay una API trabajando.",
+          "captions": [
+            "Cada vez que tu web conecta\ncon otra herramienta…",
+            "hay una *API* trabajando."
+          ],
+          "scene_start": 5.1,
+          "scene_end": 10
+        },
+        {
+          "scene": 2,
+          "text": "Alguien llena un formulario: la API envía los datos a tu registro y te llega un aviso ordenado.",
+          "captions": [
+            "Alguien llena un formulario:",
+            "La API envía los datos\na tu *registro*…",
+            "…y te llega un *aviso ordenado*."
+          ],
+          "scene_start": 10,
+          "scene_end": 16.1
+        },
+        {
+          "scene": 3,
+          "text": "No necesitas entender la jerga. Necesitas saber qué proceso quieres ordenar.",
+          "captions": [
+            "No necesitas entender la *jerga*.",
+            "Necesitas saber qué proceso\nquieres *ordenar*."
+          ],
+          "scene_start": 16.1,
+          "scene_end": 21.7
+        },
+        {
+          "scene": 4,
+          "text": "¿Tienes una idea para conectar tus herramientas? Hablemos de tu proyecto.",
+          "captions": [
+            "¿Tienes una idea para conectar\ntus *herramientas*?",
+            "Hablemos de tu *proyecto*.\nmore58studio@gmail.com"
+          ],
+          "scene_start": 21.7,
+          "scene_end": 26.7
+        }
+      ]
+    }
+  }
+}

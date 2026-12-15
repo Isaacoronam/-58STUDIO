@@ -2,15 +2,18 @@
 
 Repositorio de trabajo de **+58Studio** para desarrollar su presencia digital, su marca y su propuesta empresarial con **OpenCode**.
 
-Incluye la web corporativa local (todavía sin publicar), la skill `58studio-business-suite`, diez subagentes de OpenCode, las fuentes de contexto de la empresa, el kit de redes y el pipeline de video con audio licenciado.
+Incluye la web corporativa local (todavía sin publicar), la skill `58studio-business-suite`, la skill `social-growth-review`, diez subagentes de OpenCode, las fuentes de contexto de la empresa, el kit de redes y el pipeline de video con voz sintética local, música CC0 y SFX licenciados.
 
 ## Estructura
 
 - `web/`: sitio corporativo estático (HTML5, CSS y JavaScript mínimo, sin framework ni build). Ver `web/README.md`.
 - `social/`: kit de redes para `@more58studio` (perfiles, avatares, plan diario, guía de hooks, generador local, guiones, escenas Chamibot, borradores y videos). Ver `social/README.md`.
-- `social/audio/`: pipeline Earshot + Real SFX + Openverse, comandos, licencias, créditos y QA.
-- `social/tools/`: scripts reproducibles para generar Chamibot, renderizar escenas, construir cues de audio, mezclar y empaquetar borradores.
+- `social/audio/`: pipeline de voz Piper TTS + música CC0 + SFX con Real SFX/Openverse, comandos, licencias, créditos y QA.
+- `social/audio/voice/`: instalación local de Piper (fuera del repo), muestras de 3 voces, plan y reporte de narración.
+- `social/publisher/`: publicador local para APIs oficiales gratuitas de TikTok e Instagram (código y pruebas; sin apps/tokens conectados todavía), cola semanal, aprobaciones y programador de Windows.
+- `social/tools/`: scripts reproducibles para generar Chamibot, renderizar escenas, voz, música, cues, mezcla, borradores, cola, QA y herramientas de revisión en español (`hookscore_es.py`, `beats_es.py`, `caption_lint_es.py`, `estilo_es.py`).
 - `.opencode/skills/58studio-business-suite/SKILL.md`: skill de negocio, web, contenido y video para OpenCode.
+- `.opencode/skills/social-growth-review/SKILL.md`: skill de revisión de hooks, guiones, captions y auditoría orgánica A/B/C.
 - `.opencode/agents/`: diez subagentes adaptados a +58Studio (auditoría, análisis, arquitectura, diseño, modelado, desarrollo, pruebas, documentación, despliegue y soporte/seguridad).
 - `shared/58studio-growth/references/`:
   - `company-profile.md`: fuente de verdad del negocio.
@@ -54,31 +57,36 @@ Abre `http://127.0.0.1:8098/`. Páginas: `index.html`, `servicios.html`, `portaf
 - TikTok: `https://www.tiktok.com/@more58studio`
 - Handle personal confirmado del CEO: `@isaacoronam__`
 
-El usuario creó las cuentas y conserva el control de accesos, MFA, borradores y publicación. En `social/` están la guía de perfil con las bios finales, los avatares, el plan diario de contenido, la guía de neuroventas y hooks con su generador local, el estilo de video «Chamibot cinético», los guiones y videos de la semana 1 y la hoja de borradores manuales. Nada se publica ni se programa automáticamente.
+El usuario creó las cuentas y conserva el control de accesos, MFA, borradores y publicación. En `social/` están la guía de perfil con las bios finales, los avatares, el plan diario de contenido, la guía de neuroventas y hooks con su generador local, el estilo de video «Chamibot cinético», los guiones y videos de la semana 1 con voz sintética + música CC0 + SFX, la hoja de borradores y el publicador preparado. **Nada se publica ni se programa automáticamente todavía**: faltan las apps gratuitas, el OAuth del usuario y la aprobación humana.
 
 - **Estilo de video:** `social/videos/STYLE-GUIDE.md` (basado en el video de referencia aportado y en `creator-top-content.md`).
 - **Chamibot:** mascota original aprobada el 15-12-2026; ver `shared/58studio-growth/assets/brand/chamibot/` y `brand-guidelines.md`.
-- **Generador de hooks:** `social/herramientas/generador-hooks.html` (local, sin servidor) + `social/neuroventas-hooks.md`.
-- **Borradores manuales:** `social/drafts/semana-1.md` + videos y portadas en `social/exports/`.
+- **Generador de hooks:** `social/herramientas/generador-hooks.html` (local, sin servidor) + `social/neuroventas-hooks.md` + `social/tools/hooks_es.json`.
+- **Borradores y aprobaciones:** `social/drafts/semana-1.md`, `social/publisher/queue.json` y `social/publisher/approvals.json`; videos y portadas en `social/exports/`.
+- **Publicador oficial:** `social/publisher/README.md` (estado, pasos para TikTok/Meta, OAuth, pruebas en seco, Task Scheduler a las 19:00 America/Caracas).
+- **Guía de auditoría TikTok:** `social/tiktok-audit-guide.md` (evidencia A/B/C, plan 30 días, una CTA, sin MCP de pago).
 
 ## Audio y video
 
 Pipeline documentado en `social/audio/README.md`:
 
-- **Earshot** (`github.com/Leonxlnx/earshot`, MIT): fabrica sonidos, mide, escucha y audita; en la semana 1 quedó disponible para auditoría y la medición se hizo con FFmpeg.
-- **Real SFX** (`github.com/Clipwing/skills`): coloca sonidos reales en el fotograma exacto; incluye uisfx CC0 para interacción.
+- **Piper TTS 1.9.1** (`OHF-Voice/piper1-gpl`, MIT): voz sintética offline en español (`es_MX-ald-medium` por defecto), instalada fuera del repo (`C:\Users\nexxus\.local\piper-tts`, ~308 MB con 3 voces). Muestras para elegir en `social/audio/voice/muestras-voces.html`. No se clona ninguna voz real.
+- **Música CC0:** «Unpretentious Reveal (no drums)» de Drakensson (CC0 1.0), cama instrumental continua con ducking bajo la voz; manifiesto en `social/audio/library/music/manifest.json`.
+- **Real SFX** (`github.com/Clipwing/skills`): coloca sonidos reales en el fotograma exacto y mezcla voz + música + SFX; incluye uisfx CC0.
 - **Openverse** (`openverse.org`): búsqueda de audios con licencia abierta; el helper local filtra CC0, dominio público y CC BY, y rechaza NC, ND y SA.
+- **Earshot** (`github.com/Leonxlnx/earshot`, MIT): disponible para auditoría/medición.
 
-El render es 1080×1920, H.264/yuv420p, 30 fps, AAC 48 kHz estéreo. Las 7 piezas de la semana 1 están en `social/exports/` con efectos de sonido, portada y logo transparente. La mezcla solo-SFX mide −20,3 a −21,7 LUFS integrados y −1,2 a −1,4 dBTP; no se fuerza −14 LUFS para no destruir la dinámica de piezas con silencios. Los créditos están en `social/audio/CREDITS.md` y la medición en `social/audio/QA-15-12-2026.md`. No se usa música de YouTube ni audio sin licencia; si el usuario añade música al publicar, debe ser de la biblioteca oficial de la plataforma. No se conectó ninguna API de Instagram o TikTok: los borradores se suben manualmente.
+Render 1080×1920, H.264/yuv420p, 30 fps, AAC 48 kHz estéreo. Las 7 piezas de la semana 1 (26,2–30,0 s) están en `social/exports/` con portada y logo transparente; audio final **−14,0 a −14,1 LUFS, pico real −1,2 a −1,4 dBTP, sin silencios > 0,8 s**. Créditos en `social/audio/CREDITS.md`; QA en `social/audio/QA-15-12-2026.md`; guiones y reporte de voz en `social/audio/voice/report.json` y `social/videos/semana-1/`. No se usa música de YouTube ni audio sin licencia. La conexión a APIs oficiales está preparada en `social/publisher/` pero **no conectada**: faltan apps gratuitas, OAuth del usuario, aprobación humana y, en TikTok, auditoría para publicación pública directa.
 
 ## Uso en OpenCode
 
-Abre OpenCode en esta carpeta. La skill se descubre en `.opencode/skills/58studio-business-suite/SKILL.md` (ID `58studio-business-suite`) y los subagentes en `.opencode/agents/`.
+Abre OpenCode en esta carpeta. Las skills se descubren en `.opencode/skills/58studio-business-suite/SKILL.md` (ID `58studio-business-suite`) y `.opencode/skills/social-growth-review/SKILL.md` (ID `social-growth-review`); los subagentes en `.opencode/agents/`.
 
 Si la sesión no los detecta, recarga o reinicia OpenCode. Ejemplos:
 
 - “Usa la skill 58studio-business-suite en modo web y actualiza la web de +58Studio.”
 - “Usa la skill 58studio-business-suite en modo social-plan y prepara el calendario.”
+- “Usa social-growth-review para puntuar estos hooks y revisar los captions de la semana 1.”
 - “Delega la auditoría visual en unidad-02-diseno.”
 - “Audita los cambios con el subagente auditor.”
 
@@ -112,14 +120,15 @@ Para usar los agentes en todos los proyectos, copia los archivos de `.opencode/a
 ## Fuentes y límites
 
 - El PDF y los PNG originales se conservan como contexto; no se sube ningún repositorio de terceros ni se incorporan sus assets.
-- Los repos de Instagram/TikTok, Earshot, Real SFX, Remotion, HyperFrames e IT Reelsmaker se citan para inspección y patrones de flujo. Revisa licencias, cambios y versiones antes de instalar o reutilizar código.
+- Los repos de Instagram/TikTok, Earshot, Real SFX, Remotion, HyperFrames e IT Reelsmaker se citan para inspección y patrones de flujo. Las adaptaciones MIT de `Jakeschincariol/instagram-agent-skill` y `aronhy/tiktok-agent-skills` están atribuidas en `social/tools/THIRD-PARTY-NOTICES.md`; revisa licencias, cambios y versiones antes de instalar o reutilizar código.
 - `more58studio@gmail.com` es el contacto público confirmado y el correo de alta de redes.
 - No se añadió número de WhatsApp, dominio, teléfono, RIF, razón social, Google Analytics ID, cookies no esenciales ni datos legales inventados.
 - Los textos legales requieren datos reales y revisión jurídica en las jurisdicciones aplicables; no se crearon todavía y son bloqueo de lanzamiento.
-- La skill y los agentes preparan y verifican. No crean cuentas, no publican contenido y no despliegan automáticamente.
+- La skill y los agentes preparan y verifican. No crean cuentas, no publican contenido por iniciativa propia y no despliegan automáticamente. El publicador local solo actúa con aprobación humana explícita y OAuth oficial configurado por el usuario; no automatiza DMs, comentarios ni interacciones.
 
 ## Actualización
 
 - Referentes y canales verificados el 14-12-2026 en `shared/58studio-growth/references/creator-benchmark.md`; videos de mayor señal pública localizados y analizados el 15-12-2026 en `creator-top-content.md` (Instagram sin métricas verificables sin sesión; pendiente).
 - Chamibot fue aprobado por el usuario el 15-12-2026; guía de uso en `brand-guidelines.md`.
+- El 15-12-2026 se corrigió el audio de la semana 1 con voz sintética Piper TTS + cama musical CC0 + SFX, masterizado a ~−14 LUFS / ≤−1 dBTP, y se preparó el publicador oficial local (`social/publisher/`) sin conectar cuentas todavía. Se adaptaron herramientas de revisión en español con atribución MIT (`social/tools/THIRD-PARTY-NOTICES.md`).
 - Herramientas de audio y skills revisadas el 15-12-2026. Revalidar documentación oficial, licencias y versiones antes de tomar decisiones técnicas o de marketing.

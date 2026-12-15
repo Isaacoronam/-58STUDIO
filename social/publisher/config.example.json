@@ -1,0 +1,27 @@
+{
+  "timezone": "America/Caracas",
+  "tiktok": {
+    "client_key": "",
+    "redirect_uri": "https://localhost:8443/callback",
+    "scopes": [
+      "user.info.basic",
+      "video.publish"
+    ],
+    "privacy_level": "SELF_ONLY",
+    "comment_disabled": false,
+    "duet_disabled": true,
+    "stitch_disabled": true
+  },
+  "instagram": {
+    "app_id": "",
+    "redirect_uri": "https://localhost:8443/callback",
+    "scopes": [
+      "instagram_business_basic",
+      "instagram_business_content_publish"
+    ],
+    "api_version": "v27.0",
+    "upload_mode": "resumable",
+    "media_url_template": "",
+    "ig_user_id": ""
+  }
+}

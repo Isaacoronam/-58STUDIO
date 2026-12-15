@@ -3,7 +3,7 @@
 **Marca:** +58Studio / +58CODE
 **Canales:** Instagram `@more58studio` y TikTok `@more58studio`
 **Preparación:** 15 de diciembre de 2026.
-**Estado:** primera semana producida como borradores manuales; cada pieza requiere revisión humana, aprobación y publicación manual del usuario.
+**Estado:** primera semana producida como borradores con voz sintética + música CC0 + SFX; cada pieza requiere revisión humana, aprobación y publicación (manual o vía API oficial cuando se configure `social/publisher/`).
 
 ## 1. Objetivo y público
 
@@ -26,14 +26,14 @@
 
 ## 3. Cadencia y formato
 
-- **1 video por día, lunes a domingo** (7 piezas semanales). La producción se organiza por lotes semanales; se publica manualmente una pieza por día.
+- **1 video por día, lunes a domingo** (7 piezas semanales). La producción se organiza por lotes semanales; se publica una pieza por día a las 19:00 America/Caracas (UTC-4), manualmente o con la API oficial tras aprobar.
 - **Inicio:** miércoles 16-12-2026; el primer ciclo cubre miércoles 16 a martes 22.
-- **Duración:** 23–24,5 s; una sola idea por pieza.
-- **Formato:** vertical 1080×1920, H.264/yuv420p, 30 fps, AAC 48 kHz estéreo, con subtítulos cinéticos y Chamibot como anfitrión.
+- **Duración:** 26,2–30,0 s con voz sintética; una sola idea por pieza.
+- **Formato:** vertical 1080×1920, H.264/yuv420p, 30 fps, AAC 48 kHz estéreo, con subtítulos cinéticos, Chamibot como anfitrión y narración con voz sintética local.
 - **Estilo obligatorio:** `social/videos/STYLE-GUIDE.md`.
-- **Audio:** solo efectos de sonido con licencia documentada (`social/audio/CREDITS.md`); sin música de terceros dentro del archivo. Si el usuario añade música al publicar, debe ser de la biblioteca oficial de la plataforma.
+- **Audio:** voz sintética Piper TTS local (`es_MX-ald-medium`) + cama musical CC0 («Unpretentious Reveal (no drums)» de Drakensson) con ducking + SFX CC0/uisfx; mezcla a ~−14 LUFS y pico ≤ −1 dBTP, sin silencios largos. Créditos en `social/audio/CREDITS.md`; QA en `social/audio/QA-15-12-2026.md`.
 - **CTA único por pieza:** normalmente “Hablemos de tu proyecto” → `more58studio@gmail.com`; en piezas educativas puede usarse seguimiento, sin mezclar dos CTA.
-- **Publicación:** manual. El usuario sube el borrador, revisa y publica. Los captions y checklists están en `social/drafts/semana-1.md`.
+- **Publicación:** manual mientras no se completen apps/OAuth; `social/publisher/` deja preparada la API oficial gratuita de TikTok e Instagram con aprobación humana en `approvals.json`. Captions y checklists en `social/drafts/semana-1.md`.
 
 ## 4. Primera semana (16–22 dic 2026)
 
@@ -65,13 +65,13 @@ Cada semana se elige con el generador de hooks (`social/herramientas/generador-h
 
 1. Elegir tema, pilar, público y una oferta/beneficio real.
 2. Generar 10 hooks con el generador y seleccionar el más claro y verificable.
-3. Escribir guion visual, captions y datos en `social/videos/scenes/videos-data.js`.
+3. Escribir guion visual, narración hablada, subtítulos y captions en `social/videos/scenes/videos-data.js`.
 4. Renderizar con `social/tools/render_videos.js` (Playwright + Edge + FFmpeg).
-5. Generar cues con `social/tools/build_audio_cues.js` y mezclar con `social/tools/build_audio.py` (Real SFX + uisfx + biblioteca Openverse).
-6. Medir loudness, picos y sincronía; registrar créditos y QA.
-7. Actualizar captions y borradores con `social/tools/build_drafts.js`.
-8. Revisión humana: ver con sonido y sin sonido, revisar portada, ortografía, datos y CTA.
-9. Subida manual como borrador → aprobación → publicación manual → métricas.
+5. Generar cues (`build_audio_cues.js`), voz (`build_voice_plan.js` + `build_voice.py`), cama musical (`prepare_music.py`) y mezclar con `build_audio.py` (Real SFX + voz + música con ducking).
+6. Medir loudness, picos, silencios y sincronía; regenerar créditos y QA con `build_credits_qa.py`.
+7. Revisar hooks, tiempos y captions con `hookscore_es.py`, `beats_es.py`, `caption_lint_es.py` y `estilo_es.py`; actualizar borradores y cola con `build_drafts.js`.
+8. Revisión humana: escuchar con voz/música/SFX, ver con y sin sonido, revisar portada, ortografía, datos y CTA. Registrar aprobación en `social/publisher/approvals.json`.
+9. Subida manual como borrador o publicación vía API oficial tras configurar apps/OAuth; revisar métricas con evidencia A/B/C (`social/tiktok-audit-guide.md`).
 
 ## 7. Métricas y aprendizaje
 
@@ -101,4 +101,4 @@ Preguntas de análisis: ¿qué hook retuvo más?, ¿qué pieza generó guardados
 | 21-12 · COMARDICA | 1 | Pendiente | Borrador listo | | Revisión humana pendiente |
 | 22-12 · API | 1 | Pendiente | Borrador listo | | Revisión humana pendiente |
 
-Publicación, programación, respuestas a comentarios y mensajes directos: solo con acción explícita del usuario.
+Publicación, programación, respuestas a comentarios y mensajes directos: solo con acción explícita del usuario. El publicador `social/publisher/` no publica nada sin aprobación marcada y OAuth oficial completado por el usuario.

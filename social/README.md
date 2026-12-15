@@ -5,7 +5,7 @@ Cuentas oficiales creadas por el usuario el 14-12-2026 con el correo `more58stud
 - Instagram: `https://www.instagram.com/more58studio/`
 - TikTok: `https://www.tiktok.com/@more58studio`
 
-El usuario conserva el control de accesos, MFA, borradores y publicación. Este kit no guarda contraseñas, códigos OTP ni cookies de sesión. Nada se publica ni se programa automáticamente: cada pieza requiere revisión humana y subida manual.
+El usuario conserva el control de accesos, MFA, borradores y publicación. Este kit no guarda contraseñas, códigos OTP ni cookies de sesión. **Nada se publica ni se programa automáticamente todavía**: cada pieza requiere revisión humana. El publicador oficial local (`social/publisher/`) está preparado y probado en seco, pero faltan las apps gratuitas, el OAuth del usuario y las aprobaciones.
 
 ## Contenido del kit
 
@@ -13,22 +13,26 @@ El usuario conserva el control de accesos, MFA, borradores y publicación. Este 
 - `content-plan-30d.md`: pilares, cadencia diaria (lunes a domingo), primera semana 16–22 dic 2026, backlog y registro de aprobaciones.
 - `neuroventas-hooks.md`: guía de hooks de 3 segundos, disparadores psicológicos éticos, estructura de guion de 26 s, CTA y 10 plantillas rellenables.
 - `herramientas/generador-hooks.html`: herramienta local (sin servidor ni conexión) que convierte tus ideas en 10 hooks y guiones de 26 s. Ábrela desde la raíz con `python -m http.server 8099` o directamente en el navegador.
-- `drafts/semana-1.md`: hoja única para copiar/pegar captions de Instagram y TikTok, rutas de video/portada y checklist de borrador manual.
-- `videos/STYLE-GUIDE.md`: estilo visual «Chamibot cinético» basado en el video de referencia aportado y en el benchmark de referentes.
-- `videos/semana-1/`: guiones individuales de las 7 piezas del primer ciclo.
+- `drafts/semana-1.md`: hoja única para copiar/pegar captions de Instagram y TikTok, rutas de video/portada, horario objetivo y checklist; generada por `tools/build_drafts.js`.
+- `publisher/`: publicador local para APIs oficiales gratuitas de TikTok e Instagram (`publisher.py`, `queue.json`, `approvals.json`, `setup_scheduler.ps1`, pruebas y `README.md`). Sin tokens conectados todavía.
+- `tiktok-audit-guide.md`: auditoría orgánica con evidencia A/B/C, plan de 30 días y embudo de una sola CTA (adaptado de `aronhy/tiktok-agent-skills`, MIT, sin KSS MCP).
+- `tools/THIRD-PARTY-NOTICES.md`: atribución MIT de las herramientas adaptadas de Instagram/TikTok.
+- `videos/STYLE-GUIDE.md`: estilo visual y de audio «Chamibot cinético» (voz sintética + música CC0 + SFX).
+- `videos/semana-1/`: guiones individuales de las 7 piezas con narración hablada, subtítulos y checklists.
 - `videos/scenes/`: motor de escenas HTML/CSS/JS.
   - `scene.html`: reproductor de una pieza (`scene.html?v=<slug>`).
-  - `videos-data.js`: textos, escenas, animaciones y captions de las 7 piezas.
-  - `player.js`: motor determinista (`window.renderFrame(t)` y `window.DURATION`).
+  - `videos-data.js`: textos, escenas, animaciones, `VOICE_CONFIG`, narración y captions de las 7 piezas.
+  - `player.js`: motor determinista (`window.renderFrame(t)` y `window.DURATION`); deriva los subtítulos de `voice.segments`.
   - `video.css`: sistema visual, tipografía, tarjetas, Chamibot y subtítulos cinéticos.
 - `assets/avatar-58studio-cream-1080.png` y `assets/avatar-58studio-charcoal-1080.png`: avatares derivados del isotipo.
 - `assets/captures/`: capturas reales autorizadas de Ross Pastry y COMARDICA usadas en las piezas de demo.
 - `assets/screens/web-home-desktop.webp` y `web-home-mobile.webp`: capturas de la web local de +58Studio para la pieza «Construir en público».
-- `audio/README.md`: pipeline Earshot + Real SFX + Openverse, comandos, licencias y comandos de mezcla.
-- `audio/CREDITS.md`: créditos de los audios de terceros usados en la semana 1.
-- `audio/QA-15-12-2026.md`: medición técnica, hallazgos y checklist de revisión humana.
+- `audio/README.md`: pipeline Piper TTS + música CC0 + Real SFX/Openverse, comandos y licencias.
+- `audio/voice/`: notas de instalación de Piper (fuera del repo), muestras de 3 voces (`muestras-voces.html`), `plan.json` y `report.json`.
+- `audio/CREDITS.md`: créditos de voz, música y audios de terceros usados en la semana 1.
+- `audio/QA-15-12-2026.md`: medición técnica (LUFS, pico real, LRA, silencios, voz) y checklist de revisión humana.
 - `audio/cues/`: listas de eventos de sonido por pieza (entrada para Real SFX).
-- `audio/library/`: manifiestos de los audios Openverse (los MP3 no se versionan por ser CC0 de terceros).
+- `audio/library/`: manifiestos de audios Openverse y de la música CC0 (los MP3 no se versionan).
 - `exports/`: videos finales 1080×1920, H.264/yuv420p, 30 fps, AAC 48 kHz y portadas JPG.
 
 ## Primera semana (16–22 dic 2026)
@@ -43,11 +47,11 @@ El usuario conserva el control de accesos, MFA, borradores y publicación. Este 
 | 21-12 | Demostrar | COMARDICA: dos caminos claros en una web | `exports/2026-12-21-comardica-demo.mp4` | `exports/2026-12-21-comardica-demo-portada.jpg` |
 | 22-12 | Educar | ¿Qué es una API y cómo sirve a tu negocio? | `exports/2026-12-22-que-es-una-api.mp4` | `exports/2026-12-22-que-es-una-api-portada.jpg` |
 
-Las 7 piezas están renderizadas como borradores manuales. Su estado, mediciones y créditos se documentan en `audio/QA-15-12-2026.md` y `audio/CREDITS.md`. **No se publicaron.**
+Las 7 piezas están renderizadas como borradores con voz sintética local + música CC0 + SFX (26,2–30,0 s; ~−14 LUFS; pico ≤ −1 dBTP). Su estado, mediciones y créditos se documentan en `audio/QA-15-12-2026.md`, `audio/CREDITS.md` y `audio/voice/report.json`. **No se publicaron.**
 
 ## Cómo se regenera una pieza
 
-Requisitos locales: Python para servir el repositorio, Edge, `playwright-core` (instalado en el entorno de trabajo), FFmpeg 9.1 y Real SFX con Python 3.12.
+Requisitos locales: Python, Piper TTS instalado fuera del repo (`~/.local/piper-tts`), Edge, `playwright-core`, FFmpeg 9.1 y Real SFX. El detalle está en `audio/README.md`.
 
 ```powershell
 # 1. Servir la raíz del repositorio en 8099 (dejar corriendo)
@@ -58,18 +62,31 @@ $env:NODE_PATH = "C:\Users\nexxus\MisProyectos\FalconSYNC\projects\frontend\node
 $env:FFMPEG = "C:\Users\nexxus\AppData\Local\Microsoft\WinGet\Packages\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\ffmpeg-9.1-full_build\bin\ffmpeg.exe"
 node social/tools/render_videos.js
 
-# 3. Generar cues de audio
+# 3. Cues, plan de voz, voz, música y mezcla (voz + música con ducking + SFX)
 node social/tools/build_audio_cues.js
+node social/tools/build_voice_plan.js
+python social/tools/build_voice.py
+python social/tools/prepare_music.py
+python social/tools/build_audio.py
 
-# 4. Mezclar audio con Real SFX y exportar a social/exports/
-& "C:\Users\nexxus\.local\bin\python3.12.exe" social/tools/build_audio.py
-
-# 5. Regenerar guiones, hoja de borradores, créditos y QA
-node social/tools/build_drafts.js
+# 4. Regenerar guiones, borradores, cola, créditos y QA
 python social/tools/build_credits_qa.py
+node social/tools/build_drafts.js
 ```
 
-Para regenerar solo una pieza, añade su slug al final de `render_videos.js` o `build_audio.py`. El render completo tarda varios minutos.
+Para regenerar solo una pieza, añade su slug al final de `render_videos.js`, `build_voice.py`, `prepare_music.py` o `build_audio.py`. El render completo tarda varios minutos.
+
+## Revisión antes de publicar
+
+```powershell
+python social/tools/hookscore_es.py --hook "Vendes por Instagram. Pero en Google no apareces."
+python social/tools/beats_es.py guion.txt --target 29
+python social/tools/caption_lint_es.py caption.txt
+python social/tools/estilo_es.py caption.txt
+python social/publisher/publisher.py publish --due --dry-run --as-of "2026-12-16T23:05:00+00:00"
+```
+
+Los captions de la semana 1 pasan `caption_lint_es.py` en estado LISTO (máx. 5 hashtags, una CTA, correo `more58studio@gmail.com`, primera línea ≤125 caracteres). Las piezas siguen con aprobación humana en `false` hasta que el usuario las revise.
 
 ## Reglas editoriales
 
@@ -78,7 +95,7 @@ Para regenerar solo una pieza, añade su slug al final de `render_videos.js` o `
 - Marcas: +58Studio es la empresa, +58CODE la división activa y +58VISUAL una línea futura marcada “Próximamente”.
 - Chamibot es la mascota original aprobada el 15-12-2026; no sustituye al CEO ni promete resultados. Ver `brand-guidelines.md`.
 - Referentes: usar patrones de `creator-benchmark.md` y `creator-top-content.md`; no copiar guiones, edición, branding, voz, prompts, precios, métricas ni funnels.
-- Derechos: usar capturas propias autorizadas, recursos propios o material con licencia. No usar música de terceros dentro del video; la música opcional se añade al publicar desde la biblioteca oficial de la plataforma.
+- Derechos: usar capturas propias autorizadas, recursos propios o material con licencia permitida. La música de fondo debe ser CC0/PD/CC BY y documentarse; nunca YouTube, tendencias de TikTok ni canciones comerciales.
 - Audio de terceros: solo CC0, dominio público o CC BY; nunca NC, ND o SA. Registrar en `audio/CREDITS.md`.
 - CTA único por pieza: principalmente “Hablemos de tu proyecto” → `more58studio@gmail.com`. No hay WhatsApp empresarial ni web publicada todavía; no inventar enlaces.
-- Publicación manual: el usuario sube el video como borrador, elige portada, añade caption y publica tras aprobar. No conectar APIs ni pedir credenciales en esta etapa.
+- Publicación: manual mientras no se completen apps/OAuth; el publicador oficial (`social/publisher/`) solo publica piezas aprobadas en `approvals.json`, nunca por iniciativa del agente y sin pedir contraseñas, OTP ni cookies.

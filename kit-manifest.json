@@ -4,7 +4,8 @@
   "environment": "OpenCode",
   "skills": [
     ".opencode/skills/58studio-business-suite/SKILL.md",
-    ".opencode/skills/openverse-audio/SKILL.md"
+    ".opencode/skills/openverse-audio/SKILL.md",
+    ".opencode/skills/social-growth-review/SKILL.md"
   ],
   "agents": [
     ".opencode/agents/auditor.md",
@@ -84,13 +85,22 @@
     "player_engine": "social/videos/scenes/player.js",
     "video_css": "social/videos/scenes/video.css",
     "drafts": "social/drafts/semana-1.md",
+    "tiktok_audit_guide": "social/tiktok-audit-guide.md",
+    "third_party_notices": "social/tools/THIRD-PARTY-NOTICES.md",
     "tools": [
       "social/tools/build_chamibot.py",
       "social/tools/render_videos.js",
       "social/tools/build_audio_cues.js",
+      "social/tools/build_voice_plan.js",
+      "social/tools/build_voice.py",
+      "social/tools/prepare_music.py",
       "social/tools/build_audio.py",
       "social/tools/build_credits_qa.py",
-      "social/tools/build_drafts.js"
+      "social/tools/build_drafts.js",
+      "social/tools/hookscore_es.py",
+      "social/tools/beats_es.py",
+      "social/tools/caption_lint_es.py",
+      "social/tools/estilo_es.py"
     ],
     "exports": [
       "social/exports/2026-12-16-vendes-por-instagram.mp4",
@@ -130,8 +140,47 @@
       "FFmpeg 9.1-full_build",
       "Real SFX (Clipwing skills)",
       "uisfx CC0",
-      "Openverse API"
+      "Openverse API",
+      "Piper TTS 1.9.1 (local, fuera del repo)"
+    ],
+    "voice": {
+      "docs": "social/audio/voice/README.md",
+      "samples_page": "social/audio/voice/muestras-voces.html",
+      "samples_manifest": "social/audio/voice/samples/manifest.json",
+      "plan": "social/audio/voice/plan.json",
+      "report": "social/audio/voice/report.json",
+      "default_model": "es_MX-ald-medium",
+      "install_dir": "C:\\Users\\nexxus\\.local\\piper-tts",
+      "size_mb": 308.5
+    },
+    "music": {
+      "manifest": "social/audio/library/music/manifest.json",
+      "title": "Unpretentious Reveal (no drums)",
+      "creator": "Drakensson",
+      "license": "CC0 1.0",
+      "source": "https://freesound.org/people/Drakensson/sounds/529381",
+      "bed_lufs": -22.0
+    },
+    "adapted_tools": [
+      "hookscore_es.py",
+      "beats_es.py",
+      "caption_lint_es.py",
+      "estilo_es.py",
+      "hooks_es.json"
     ]
   },
-  "note": "Kit local para OpenCode. Los originales de marca no se modifican; los derivados transparentes, Chamibot y las reglas de uso se documentan en brand-guidelines.md. No incluye credenciales, CV ni datos privados. Los borradores son manuales y no se publicaron."
+  "publisher": {
+    "readme": "social/publisher/README.md",
+    "cli": "social/publisher/publisher.py",
+    "queue": "social/publisher/queue.json",
+    "approvals": "social/publisher/approvals.json",
+    "config_example": "social/publisher/config.example.json",
+    "scheduler_script": "social/publisher/setup_scheduler.ps1",
+    "tests": "social/publisher/tests/test_publisher.py",
+    "local_home": "%LOCALAPPDATA%\\58StudioPublisher",
+    "status": "preparado y probado en seco; sin apps, tokens, aprobaciones ni tarea instalada",
+    "timezone": "America/Caracas",
+    "publish_time": "19:00"
+  },
+  "note": "Kit local para OpenCode. Los originales de marca no se modifican; los derivados transparentes, Chamibot y las reglas de uso se documentan en brand-guidelines.md. No incluye credenciales, CV ni datos privados. Los borradores tienen voz sintética local + música CC0 + SFX y no se publicaron. El publicador oficial está preparado pero sin conectar cuentas."
 }

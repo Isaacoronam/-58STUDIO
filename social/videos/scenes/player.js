@@ -19,6 +19,40 @@
   const clamp01 = (v) => Math.max(0, Math.min(1, v));
   const easeOut = (p) => 1 - Math.pow(1 - p, 3);
 
+  // Los subtítulos se derivan de la narración por escena (video.voice) cuando
+  // existe; así el texto en pantalla coincide con la voz sintética y conserva
+  // la misma fuente de verdad. Se admite `captions` explícito por compatibilidad.
+  function buildCaptionCues(video) {
+    if (Array.isArray(video.captions) && video.captions.length) return video.captions;
+    const cues = [];
+    const voice = video.voice;
+    if (!voice || !Array.isArray(voice.segments)) return cues;
+    const lead = Number.isFinite(voice.lead) ? voice.lead : 0.12;
+    voice.segments.forEach(function (seg) {
+      const scene = video.scenes[seg.scene];
+      if (!scene) return;
+      const caps = Array.isArray(seg.captions) && seg.captions.length ? seg.captions : [seg.text];
+      const weights = caps.map(function (t) {
+        const words = t.replace(/\*/g, "").trim().split(/\s+/).filter(Boolean).length;
+        const emailBonus = /[\w.+-]+@[\w-]+\.[\w.-]+/.test(t) ? 4 : 0;
+        return Math.max(2, words + emailBonus);
+      });
+      const totalW = weights.reduce(function (a, b) { return a + b; }, 0);
+      const windowStart = scene.start + lead;
+      const windowEnd = Math.max(windowStart + 0.6, scene.end - 0.16);
+      let cursor = windowStart;
+      caps.forEach(function (text, i) {
+        const share = (windowEnd - windowStart) * (weights[i] / totalW);
+        const end = i === caps.length - 1 ? windowEnd : cursor + share - 0.04;
+        cues.push({ start: cursor, end: Math.max(cursor + 0.35, end), text: text });
+        cursor += share;
+      });
+    });
+    return cues.sort(function (a, b) { return a.start - b.start; });
+  }
+
+  const CAPTIONS = buildCaptionCues(VIDEO);
+
   document.title = (VIDEO.title || slug) + " — +58Studio";
 
   const scenes = VIDEO.scenes.map(function (sc, idx) {
@@ -136,8 +170,8 @@
     else if (theme === "red") captionEl.classList.add("caption--red");
 
     let cue = null;
-    for (let i = 0; i < VIDEO.captions.length; i++) {
-      const c = VIDEO.captions[i];
+    for (let i = 0; i < CAPTIONS.length; i++) {
+      const c = CAPTIONS[i];
       if (t >= c.start && t < c.end) { cue = c; break; }
     }
     if (cue !== currentCue) {
